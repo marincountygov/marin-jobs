@@ -186,6 +186,37 @@ def test_url_and_failure(browser, base):
     context.close()
 
 
+def test_batches(browser, base):
+    """A long list is drawn a batch at a time, a card's details are written when it is opened, and every match is still counted and exported."""
+    many = [{**FIXTURE[0], 'title': f'CLASS {n:03d}', 'job_class_code': f'{n:04d}'} for n in range(250)]
+    context = browser.new_context(bypass_csp=True, viewport={'width': 1200, 'height': 900}, accept_downloads=True)
+    page = context.new_page()
+    page.route('https://data.marincounty.gov/**', lambda route: route.fulfill(status=200, content_type='application/json', body=json.dumps(many)))
+    page.goto(base)
+    page.wait_for_function('document.getElementById("job-total").textContent === "250"')
+    require(page.locator('#job-results > li').count() == 100, 'The first batch is 100 cards')
+    require(page.locator('#job-results table').count() == 0, 'No card holds its pay steps until it is opened')
+    require(page.inner_text('#job-more').strip() == 'Show more (100 of 150 left)', page.inner_text('#job-more'))
+    require(page.locator('#job-more svg').count() == 1, 'The button keeps its icon')
+    require('250' in page.inner_text('#job-results-count'), 'The count is of every match')
+    page.locator('#job-results > li').first.locator('details.job-card-details > summary').click()
+    require(page.locator('#job-results > li').first.locator('table tbody tr').count() == 5, 'Opening a card writes its pay steps')
+    page.click('#job-more')
+    page.click('#job-more')
+    require(page.locator('#job-results > li').count() == 250 and not page.is_visible('#job-more'), 'Show more reaches the last class, then goes')
+    require(page.locator('#job-results table').count() == 1, 'Cards drawn later still hold no table until opened')
+    with page.expect_download() as download:
+        page.click('#job-export-csv')
+    rows = list(csv.reader(io.StringIO(Path(download.value.path()).read_text(encoding='utf-8-sig'))))
+    require(len(rows) == 251, f'The export holds every match, not only the cards drawn: {len(rows)}')
+    if page.locator('#job-classes-filter-panel').get_attribute('data-open') == 'false':
+        page.locator('#job-classes-filter-panel-toggle').click()
+    page.locator('#job-search-input').fill('CLASS 249')
+    page.wait_for_function('document.getElementById("job-results-count").textContent.startsWith("1 of 250")')
+    require(page.locator('#job-results > li').count() == 1 and not page.is_visible('#job-more'), 'A new filter starts again with only its matches')
+    context.close()
+
+
 def main():
     server = ThreadingHTTPServer(('127.0.0.1', 0), partial(Handler, directory=str(ROOT)))
     Thread(target=server.serve_forever, daemon=True).start()
@@ -197,6 +228,7 @@ def main():
             try:
                 test_lookup(browser, base)
                 test_url_and_failure(browser, base)
+                test_batches(browser, base)
             finally:
                 browser.close()
     finally:
