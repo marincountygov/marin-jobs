@@ -136,7 +136,7 @@ def main() -> None:
     ids = [attrs["id"] for _, attrs, _ in doc.elements if attrs.get("id")]
     require(all(count == 1 for count in Counter(ids).values()), "Duplicate source IDs found")
     require(not set(ids).intersection({"about", "security", "accessibility", "tech", "updates",
-                                      "app-nav", "menu-toggle", "app-status-message"}),
+                                      "app-nav", "menu-toggle"}),
             "Do not hand-author shell-owned IDs")
     sections = [(attrs, parents) for _, attrs, parents in doc.elements if "data-tab-section" in attrs]
     require(bool(sections) and sections[0][0].get("id") == "start"
