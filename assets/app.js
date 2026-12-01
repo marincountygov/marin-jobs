@@ -12,7 +12,10 @@
   const list = $("job-results");
   const countEl = $("job-results-count");
   const feedStatus = $("job-feed-status");
+  const PAGE = 100; // cards drawn at a time: all of them together made a page of about 28,000 elements
   let rows = [];
+  let view = []; // the rows that match the filters, in the chosen order; the list shows the first `shown` of them
+  let shown = PAGE;
   let rowsById = new Map();
   let selectedIds = new Set();
   let loading = false;
@@ -110,9 +113,9 @@
   function applyFilter() {
     if (!column?.setResults || !rows.length) return;
     const matching = new Set(column.filter(rows).map((row) => row.id));
-    list.querySelectorAll("[data-search-item]").forEach((item) => {
-      item.hidden = !matching.has(Number(item.dataset.jobId));
-    });
+    view = rows.filter((row) => matching.has(row.id));
+    shown = PAGE;
+    drawList();
     column.updateCounts(rows);
     column.setResults(matching.size, matching.size ? `${matching.size} of ${rows.length} job classes` : undefined);
   }
@@ -120,9 +123,7 @@
   function sortRows() {
     const key = $("job-sort").value;
     const direction = $("job-sort-direction").value === "desc" ? -1 : 1;
-    const sorted = [...list.querySelectorAll("[data-search-item]")].sort((a, b) => {
-      const first = rowsById.get(Number(a.dataset.jobId));
-      const second = rowsById.get(Number(b.dataset.jobId));
+    rows.sort((first, second) => {
       let compare;
       if (key === "title" || key === "job_class_code") {
         compare = first[key].localeCompare(second[key], undefined, { numeric: true });
@@ -138,7 +139,29 @@
       }
       return compare * direction || first.title.localeCompare(second.title);
     });
-    list.replaceChildren(...sorted);
+    // The order changed, so start the list again at the first batch.
+    if (column?.setResults) applyFilter();
+  }
+
+  /** Draws the first batch of the matching rows, or the next one when `more` is set, under what is already there. */
+  function drawList(more = false) {
+    const from = more ? shown - PAGE : 0;
+    const html = view.slice(from, shown).map(cardHtml).join("");
+    if (more) list.insertAdjacentHTML("beforeend", html);
+    else list.innerHTML = html;
+    const left = view.length - shown;
+    $("job-more-row").hidden = left <= 0;
+    if (left > 0) $("job-more-label").textContent = `Show more (${Math.min(PAGE, left)} of ${left.toLocaleString("en-US")} left)`;
+    refreshCompare();
+  }
+
+  /** The step table and the source record are written when a card is opened: every card holding both made the page too large. */
+  function fillDetails(details) {
+    const item = details.closest("[data-job-id]");
+    const row = rowsById.get(Number(item?.dataset.jobId));
+    if (!row || details.dataset.filled) return;
+    details.dataset.filled = "true";
+    details.insertAdjacentHTML("beforeend", `${stepTable(row)}<details><summary>Source JSON</summary><pre>${escapeHtml(JSON.stringify(row.raw, null, 2))}</pre></details>`);
   }
 
   function stepTable(row) {
@@ -157,15 +180,12 @@
   }
 
   function cardHtml(row) {
-    const rawJson = escapeHtml(JSON.stringify(row.raw, null, 2));
     const link = `${window.location.origin}${window.location.pathname}?q=${encodeURIComponent(row.job_class_code || row.title)}`;
     return `<li class="app-card" data-search-item data-job-id="${row.id}">
       <div class="job-card-header"><div><h3 class="job-card-title mm-card__title">${escapeHtml(row.title)}</h3><p class="job-card-code mm-card__byline">Class code: ${escapeHtml(row.job_class_code || "Not listed")}</p></div></div>
       <p class="job-card-pay">${escapeHtml(money(row.min_yearly))}–${escapeHtml(money(row.max_yearly))} per year</p>
       <p class="job-card-meta mm-card__byline">${escapeHtml(money(row.min_hourly, true))}–${escapeHtml(money(row.max_hourly, true))} per hour · ${escapeHtml(row.hours_per_period ?? "Unknown")} hours/period · ${escapeHtml(row.number_of_steps)} steps</p>
-      <details class="job-card-details"><summary aria-label="Pay steps and record details for ${escapeHtml(row.title)}">Pay steps and record details</summary>${stepTable(row)}
-        <details><summary>Source JSON</summary><pre>${rawJson}</pre></details>
-      </details>
+      <details class="job-card-details"><summary aria-label="Pay steps and record details for ${escapeHtml(row.title)}">Pay steps and record details</summary></details>
       <div class="job-card-actions"><label><input type="checkbox" class="job-compare-checkbox" data-compare-id="${row.id}" aria-label="Compare ${escapeHtml(row.title)}"> Compare</label>
         <button type="button" class="job-copy-link action-button" aria-label="Copy link to ${escapeHtml(row.title)}" data-copy-value="${escapeHtml(link)}" data-copy-announce="Copied job class link.">Copy link</button></div>
     </li>`;
@@ -183,7 +203,6 @@
     $("job-summary").hidden = false;
     $("job-exports").hidden = false;
     rows.forEach((row) => { row.searchText = searchTextFor(row); });
-    list.innerHTML = rows.map(cardHtml).join("");
 
     const offer = () => {
       column.setOptions("titlegroup", facetOptions("titlegroup", {}, [...Core.TITLE_GROUPS, "Other"]));
@@ -192,6 +211,7 @@
       column.setOptions("steps", facetOptions("number_of_steps", {}));
       applyFilter();
     };
+    view = rows.slice();
     sortRows();
     // The column is drawn once its own file has loaded, which can be before or after the rows arrive.
     if (column.setOptions) offer();
@@ -199,8 +219,9 @@
     refreshCompare();
   }
 
+  // Every match, drawn or not.
   function visibleRows() {
-    return [...list.querySelectorAll("[data-search-item]")].filter((item) => !item.hidden).map((item) => rowsById.get(Number(item.dataset.jobId)));
+    return view;
   }
 
   function downloadFiltered(format) {
@@ -260,6 +281,18 @@
   $("job-sort").addEventListener("change", sortRows);
   $("job-sort-direction").addEventListener("change", sortRows);
   column.addEventListener("marin-filter-change", applyFilter);
+  $("job-more").addEventListener("click", () => {
+    const from = shown;
+    shown += PAGE;
+    drawList(true);
+    // The button goes away with the last batch: move on to the first new class, not back to the top of the page.
+    if ($("job-more-row").hidden) list.children[from]?.querySelector(".job-card-title")?.closest("li")?.querySelector("summary")?.focus();
+  });
+  // A card's details are written the moment its summary is pressed (a click also covers Enter and Space), before they open.
+  list.addEventListener("click", (event) => {
+    const details = event.target.closest?.("summary")?.parentElement;
+    if (details?.matches("details.job-card-details")) fillDetails(details);
+  });
   $("job-clear-compare").addEventListener("click", () => { selectedIds.clear(); refreshCompare(); });
   list.addEventListener("change", (event) => {
     if (!event.target.matches(".job-compare-checkbox")) return;
