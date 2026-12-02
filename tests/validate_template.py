@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 VENDOR = ROOT / "vendor/marinos"
 COMPONENTS = (
     "marin-os-banner", "marin-app-header", "marin-app-info",
-    "marin-app-footer", "marin-app-feedback",
+    "marin-app-footer",
 )
 LEGACY = (
     "BRAND_VERSION", "shared/app-brand.css", "shared/app-shell.js",
