@@ -25,7 +25,7 @@ Keep this order in the document head:
 
 Place any application libraries before the script that consumes them, preserving deferred execution order. Do not load the old `shared/app-shell.js`, `shared/app-brand.css`, or a separate `vendor/pico.min.css` alongside the shell.
 
-The body contains the banner, header, `main#main`, footer, and Feedback components. Inside `main#main`, keep the app-owned `#start` section first and `<marin-app-info>` after it. Keep all component hosts in the initial HTML: shell version 1 initializes its shared behaviors once, not after later dynamic component insertion.
+The body contains the banner, header, `main#main`, and footer components; the footer draws the feedback link. An app with its own feedback form sets `feedback-url` on `marin-app-footer`; a page below the home page sets `app-url`. Inside `main#main`, keep the app-owned `#start` section first and `<marin-app-info>` after it. Keep all component hosts in the initial HTML: shell version 1 initializes its shared behaviors once, not after later dynamic component insertion.
 
 ### Application-owned content
 
