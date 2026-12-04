@@ -239,7 +239,11 @@ def run(screenshots: Path | None, in_memory: bool = False) -> None:
             require(page.locator("#accessibility h2").count() == 1, "Accessibility heading duplicated")
             page.locator(".app-footer__nav a[href='#updates']").click()
             route_is(page, "updates")
-            page.locator("[data-updates-list]").get_by_text("Shell integration smoke test", exact=True).wait_for()
+            # The commit title links to GitHub, another site, so the shell adds its icon and "(external site)" (App Shell 2.20.0).
+            commit = page.locator("[data-updates-list]").get_by_role("link", name="Shell integration smoke test (external site)", exact=True)
+            commit.wait_for()
+            require(commit.locator("svg[data-link-icon='end']").count() == 1, "Updates commit link has the external icon")
+            require(commit.get_attribute("target") is None, "Updates commit link opens in the same tab")
             repo = page.locator("marin-app-info").get_attribute("repo")
             full_repo = repo if "/" in repo else f"marincountygov/{repo}"
             feed_requests = page.evaluate("window.__fixtureRequests") if in_memory else external
