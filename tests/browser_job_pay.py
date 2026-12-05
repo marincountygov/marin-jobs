@@ -114,13 +114,13 @@ def test_lookup(browser, base):
     page.locator('#job-search-input').fill('037A')
     page.wait_for_function('document.getElementById("job-results-count").textContent.startsWith("1 of 5")')
     with page.expect_download() as download_event:
-        page.locator('#job-export-json').click()
+        page.locator('#job-actions [data-marin-action=download]').click(); page.locator('#job-actions [data-marin-action=download] + .menu-panel button[data-format=json]').click()
     download = download_event.value
     require(download.suggested_filename == 'marin-job-classes-pay.json', 'JSON filename')
     exported = json.loads(Path(download.path()).read_text(encoding='utf-8'))
     require(len(exported) == 1 and exported[0]['job_class_code'] == '037A', 'JSON export includes only filtered source records')
     with page.expect_download() as download_event:
-        page.locator('#job-export-csv').click()
+        page.locator('#job-actions [data-marin-action=download]').click(); page.locator('#job-actions [data-marin-action=download] + .menu-panel button[data-format=csv]').click()
     download = download_event.value
     rows = list(csv.reader(io.StringIO(Path(download.path()).read_text(encoding='utf-8-sig'))))
     require(len(rows) == 2 and rows[1][0] == 'ACCOUNTANT I', 'CSV export contains one filtered class')
@@ -129,14 +129,16 @@ def test_lookup(browser, base):
     page.locator('#job-search-input').fill('DANGEROUS')
     page.wait_for_function('document.getElementById("job-results-count").textContent.startsWith("1 of 5")')
     with page.expect_download() as download_event:
-        page.locator('#job-export-csv').click()
+        page.locator('#job-actions [data-marin-action=download]').click(); page.locator('#job-actions [data-marin-action=download] + .menu-panel button[data-format=csv]').click()
     risky = list(csv.reader(io.StringIO(Path(download_event.value.path()).read_text(encoding='utf-8-sig'))))
     require(risky[1][0].startswith("'=DANGEROUS()"), 'CSV protects against spreadsheet formulas')
 
-    # Copy link remains powered by the MarinOS shell.
+    # Each card's Share, Copy link comes from the shell's action buttons.
     page.locator('#job-classes-filter-panel .action-button').click()
-    page.locator('#job-results > li[data-job-id="0"] button.job-copy-link').click()
-    page.wait_for_function('document.getElementById("app-status-message").textContent.includes("Copied job class link")')
+    card = page.locator('#job-results > li[data-job-id="0"] marin-actions')
+    card.locator('[data-marin-action=share]').click()
+    card.locator('button[data-share=link]').click()
+    page.wait_for_function('document.querySelector("#job-actions .action-status").textContent.startsWith("Link to ")')
     copied = page.evaluate('navigator.clipboard.readText()')
     require('q=037A' in copied, 'Copy link points to selected class search')
 
@@ -206,7 +208,7 @@ def test_batches(browser, base):
     require(page.locator('#job-results > li').count() == 250 and not page.is_visible('#job-more'), 'Show more reaches the last class, then goes')
     require(page.locator('#job-results table').count() == 1, 'Cards drawn later still hold no table until opened')
     with page.expect_download() as download:
-        page.click('#job-export-csv')
+        page.locator('#job-actions [data-marin-action=download]').click(); page.locator('#job-actions [data-marin-action=download] + .menu-panel button[data-format=csv]').click()
     rows = list(csv.reader(io.StringIO(Path(download.value.path()).read_text(encoding='utf-8-sig'))))
     require(len(rows) == 251, f'The export holds every match, not only the cards drawn: {len(rows)}')
     if page.locator('#job-classes-filter-panel').get_attribute('data-open') == 'false':
