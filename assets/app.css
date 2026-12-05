@@ -6,7 +6,7 @@
 }
 
 /* The search panel and results layout are supplied by the shared MarinOS styles. */
-.job-tool-links, .job-exports, .job-inline-heading {
+.job-tool-links, .job-inline-heading {
   display: flex;
   flex-wrap: wrap;
   gap: .75rem;
@@ -38,7 +38,6 @@
 .job-compare { margin: 0 0 1rem; }
 .job-compare h2 { margin: 0; font-size: 1.1rem; }
 .job-compare table { min-width: 33rem; }
-.job-exports { padding: 1.25rem 0; }
 .job-about { margin-top: 2rem; }
 @media (max-width: 440px) {
   .job-card-header { flex-wrap: wrap; }

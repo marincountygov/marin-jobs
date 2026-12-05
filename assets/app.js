@@ -186,8 +186,8 @@
       <p class="job-card-pay">${escapeHtml(money(row.min_yearly))}–${escapeHtml(money(row.max_yearly))} per year</p>
       <p class="job-card-meta mm-card__byline">${escapeHtml(money(row.min_hourly, true))}–${escapeHtml(money(row.max_hourly, true))} per hour · ${escapeHtml(row.hours_per_period ?? "Unknown")} hours/period · ${escapeHtml(row.number_of_steps)} steps</p>
       <details class="job-card-details"><summary aria-label="Pay steps and record details for ${escapeHtml(row.title)}">Pay steps and record details</summary></details>
-      <div class="job-card-actions"><label><input type="checkbox" class="job-compare-checkbox" data-compare-id="${row.id}" aria-label="Compare ${escapeHtml(row.title)}"> Compare</label>
-        <button type="button" class="job-copy-link action-button" aria-label="Copy link to ${escapeHtml(row.title)}" data-copy-value="${escapeHtml(link)}" data-copy-announce="Copied job class link.">Copy link</button></div>
+      <div class="job-card-actions"><label><input type="checkbox" class="job-compare-checkbox" data-compare-id="${row.id}" aria-label="Compare ${escapeHtml(row.title)}"> Compare</label></div>
+      <marin-actions context="card" item="${escapeHtml(row.title)}" url="${escapeHtml(link)}"></marin-actions>
     </li>`;
   }
 
@@ -201,7 +201,6 @@
     const yearlyMaximums = rows.map((row) => row.max_yearly).filter((value) => value !== null);
     $("job-highest").textContent = yearlyMaximums.length ? money(Math.max(...yearlyMaximums)) : "Not published";
     $("job-summary").hidden = false;
-    $("job-exports").hidden = false;
     rows.forEach((row) => { row.searchText = searchTextFor(row); });
 
     const offer = () => {
@@ -224,29 +223,33 @@
     return view;
   }
 
-  function downloadFiltered(format) {
+  // Download CSV and JSON are the shell's action buttons (<marin-actions id="job-actions">): they hold the job classes that match.
+  const nothingToDownload = () => Object.assign(new Error("No matches"), { marinMessage: "No job classes match. Change the filters first." });
+  const jobJson = () => {
     const visible = visibleRows();
-    if (!visible.length) {
-      $("app-status-message").textContent = "No matching job classes to export.";
-      return;
-    }
-    if (format === "json") {
-      window.marinDownload({ content: JSON.stringify(visible.map((row) => row.raw), null, 2) + "\n", name: "marin-job-classes-pay.json" });
-    } else {
-      const headers = ["Title", "Job class code", "Hours per biweekly period", "Number of steps", "Min yearly", "Max yearly", "Min hourly", "Max hourly",
-        ...Array.from({ length: 5 }, (_, i) => `Hourly step ${i + 1}`), ...Array.from({ length: 5 }, (_, i) => `Yearly step ${i + 1}`)];
-      // County data is not trusted as spreadsheet instructions. Prevent formula evaluation in Excel.
-      const csvCell = (value) => {
-        const text = String(value ?? "");
-        const safe = /^[\s\u0000-\u001f]*[=+@-]/u.test(text) ? `'${text}` : text;
-        return `"${safe.replace(/"/g, '""')}"`;
-      };
-      const lines = visible.map((row) => [row.title, row.job_class_code, row.hours_per_period, row.number_of_steps, row.min_yearly, row.max_yearly, row.min_hourly, row.max_hourly,
-        ...Array.from({ length: 5 }, (_, i) => row.steps.find((step) => step.number === i + 1)?.hourly ?? ""),
-        ...Array.from({ length: 5 }, (_, i) => row.steps.find((step) => step.number === i + 1)?.yearly ?? "")].map(csvCell).join(","));
-      window.marinDownload({ content: [headers.map(csvCell).join(","), ...lines].join("\r\n") + "\r\n", name: "marin-job-classes-pay.csv" });
-    }
-    $("app-status-message").textContent = `Exported ${visible.length} job classes as ${format.toUpperCase()}.`;
+    if (!visible.length) throw nothingToDownload();
+    return JSON.stringify(visible.map((row) => row.raw), null, 2) + "\n";
+  };
+  const jobCsv = () => {
+    const visible = visibleRows();
+    if (!visible.length) throw nothingToDownload();
+    const headers = ["Title", "Job class code", "Hours per biweekly period", "Number of steps", "Min yearly", "Max yearly", "Min hourly", "Max hourly",
+      ...Array.from({ length: 5 }, (_, i) => `Hourly step ${i + 1}`), ...Array.from({ length: 5 }, (_, i) => `Yearly step ${i + 1}`)];
+    // County data is not trusted as spreadsheet instructions. Prevent formula evaluation in Excel.
+    const csvCell = (value) => {
+      const text = String(value ?? "");
+      const safe = /^[\s\u0000-\u001f]*[=+@-]/u.test(text) ? `'${text}` : text;
+      return `"${safe.replace(/"/g, '""')}"`;
+    };
+    const lines = visible.map((row) => [row.title, row.job_class_code, row.hours_per_period, row.number_of_steps, row.min_yearly, row.max_yearly, row.min_hourly, row.max_hourly,
+      ...Array.from({ length: 5 }, (_, i) => row.steps.find((step) => step.number === i + 1)?.hourly ?? ""),
+      ...Array.from({ length: 5 }, (_, i) => row.steps.find((step) => step.number === i + 1)?.yearly ?? "")].map(csvCell).join(","));
+    return [headers.map(csvCell).join(","), ...lines].join("\r\n") + "\r\n";
+  };
+  function wireJobActions() {
+    const wire = () => window.marinActions($("job-actions"), { formats: { csv: jobCsv, json: jobJson } });
+    if (window.marinActions) wire();
+    else document.addEventListener("DOMContentLoaded", wire, { once: true });
   }
 
   function refreshCompare() {
@@ -307,7 +310,6 @@
     } else selectedIds.delete(id);
     refreshCompare();
   });
-  $("job-export-csv").addEventListener("click", () => downloadFiltered("csv"));
-  $("job-export-json").addEventListener("click", () => downloadFiltered("json"));
+  wireJobActions();
   loadData();
 })();

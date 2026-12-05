@@ -19,6 +19,14 @@ RECORDS = json.loads((ROOT / 'tests/fixtures/job-pay-sample.json').read_text())
 FILTERS = json.loads((ROOT / 'filters.json').read_text())
 
 
+
+def download_text(page, fmt):
+    """Download a format from the results group and return the file's text."""
+    with page.expect_download() as event:
+        page.locator('#job-actions [data-marin-action=download]').click()
+        page.locator(f'#job-actions [data-marin-action=download] + .menu-panel button[data-format={fmt}]').click()
+    return Path(event.value.path()).read_text(encoding='utf-8-sig')
+
 def require(condition, message):
     if not condition:
         raise AssertionError(message)
@@ -35,20 +43,17 @@ def main():
         executable = os.environ.get('PLAYWRIGHT_CHROMIUM_EXECUTABLE')
         browser = pw.chromium.launch(executable_path=executable) if executable else pw.chromium.launch()
         try:
-            page = browser.new_page(viewport={'width': 1200, 'height': 900})
+            page = browser.new_page(viewport={'width': 1200, 'height': 900}, accept_downloads=True)
             errors = []
             page.on('pageerror', lambda exc: errors.append(str(exc)))
             page.set_content(markup)
             page.evaluate("""([records, filters]) => {
-                window.__downloads = [];
                 window.__lastURL = '';
                 window.history.replaceState = (state, title, url) => { window.__lastURL = url; };
-                window.marinDownload = (download) => { window.__downloads.push(download); };
                 window.fetch = async (url) => ({ ok: true, json: async () => (String(url).includes('filters.json') ? filters : records) });
             }""", [RECORDS, FILTERS])
             page.add_script_tag(content=(ROOT / 'vendor/marinos/marinos.js').read_text())
             # The shell defines its own download helper; the test records downloads instead of saving them.
-            page.evaluate("() => { window.marinDownload = (download) => { window.__downloads.push(download); }; }")
             for filename in ('job-pay-core.js', 'app.js'):
                 page.add_script_tag(content=(SCRIPTS / filename).read_text())
             page.wait_for_function("document.querySelector('#job-total').textContent === '5'")
@@ -83,17 +88,14 @@ def main():
             require(page.locator('#job-compare').is_hidden(), 'Comparison cleared')
             page.locator('#job-search-input').fill('037A')
             page.wait_for_function("document.querySelector('#job-results-count').textContent.startsWith('1 of 5')")
-            page.locator('#job-export-json').click()
-            page.locator('#job-export-csv').click()
-            downloads = page.evaluate('window.__downloads')
-            require(len(downloads) == 2, 'Both exports produced')
-            require(json.loads(downloads[0]['content'])[0]['job_class_code'] == '037A', 'JSON contains filtered source record')
-            require(downloads[1]['content'].count('\r\n') == 2 and '"41.09"' in downloads[1]['content'], 'CSV contains salary step')
+            exported_json = download_text(page, 'json')
+            exported_csv = download_text(page, 'csv')
+            require(json.loads(exported_json)[0]['job_class_code'] == '037A', 'JSON contains filtered source record')
+            require(exported_csv.count('\n') == 2 and '"41.09"' in exported_csv, 'CSV contains salary step')
             page.locator('#job-classes-filter-panel .action-button').click()
             page.locator('#job-search-input').fill('DANGEROUS')
             page.wait_for_function("document.querySelector('#job-results-count').textContent.startsWith('1 of 5')")
-            page.locator('#job-export-csv').click()
-            risky_csv = page.evaluate('window.__downloads.at(-1).content')
+            risky_csv = download_text(page, 'csv')
             require('"\'=DANGEROUS()' in risky_csv, 'CSV formula injection blocked')
             require(not errors, 'No JavaScript exceptions: ' + repr(errors))
             page.close()
