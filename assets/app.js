@@ -120,24 +120,16 @@
     column.setResults(matching.size, matching.size ? `${matching.size} of ${rows.length} job classes` : undefined);
   }
 
+  // The shell's Sort buttons: job title (az, za) or maximum yearly pay (high, low).
   function sortRows() {
-    const key = $("job-sort").value;
-    const direction = $("job-sort-direction").value === "desc" ? -1 : 1;
+    const choice = $("job-sort").value || "az";
+    const direction = choice === "za" || choice === "high" ? -1 : 1;
     rows.sort((first, second) => {
-      let compare;
-      if (key === "title" || key === "job_class_code") {
-        compare = first[key].localeCompare(second[key], undefined, { numeric: true });
-      } else {
-        const va = first[key], vb = second[key];
-        // Unpublished pay values sort last in either direction.
-        if (va === null || vb === null) {
-          if (va === null && vb !== null) return 1;
-          if (vb === null && va !== null) return -1;
-          return first.title.localeCompare(second.title);
-        }
-        compare = va - vb;
-      }
-      return compare * direction || first.title.localeCompare(second.title);
+      if (choice === "az" || choice === "za") return first.title.localeCompare(second.title, undefined, { numeric: true }) * direction;
+      const va = first.max_yearly, vb = second.max_yearly;
+      // Unpublished pay values sort last in either direction.
+      if (va === null || vb === null) return (va === null) - (vb === null) || first.title.localeCompare(second.title);
+      return (va - vb) * direction || first.title.localeCompare(second.title);
     });
     // The order changed, so start the list again at the first batch.
     if (column?.setResults) applyFilter();
@@ -281,8 +273,7 @@
 
   // User controls; local state is never sent to the County data service.
   $("job-retry").addEventListener("click", () => loadData(true));
-  $("job-sort").addEventListener("change", sortRows);
-  $("job-sort-direction").addEventListener("change", sortRows);
+  $("job-sort").addEventListener("marin-sort", sortRows);
   column.addEventListener("marin-filter-change", applyFilter);
   $("job-more").addEventListener("click", () => {
     const from = shown;

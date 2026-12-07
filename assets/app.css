@@ -14,9 +14,6 @@
 }
 .job-tool-links { margin: 0 0 1.5rem; }
 .job-tool-links a { font-weight: 650; }
-.job-sort-controls { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin-bottom: 1rem; }
-.job-sort-controls label { margin: 0; font-size: .9rem; font-weight: 700; }
-.job-sort-controls select { width: auto; margin: 0; }
 .job-summary {
   display: flex;
   flex-wrap: wrap;

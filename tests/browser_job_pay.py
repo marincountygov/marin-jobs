@@ -94,11 +94,9 @@ def test_lookup(browser, base):
     require(visible_titles(page) == ['ASSISTANT COUNTY COUNSEL'], 'Step-count facet filters classes')
     page.locator('#job-classes-filter-panel .action-button').click()
 
-    page.locator('#job-sort').select_option('max_yearly')
-    page.locator('#job-sort-direction').select_option('desc')
+    page.locator('#job-sort [aria-label="Maximum yearly pay, high to low"]').click()
     require(visible_titles(page)[0] == 'ASSISTANT COUNTY COUNSEL', 'Descending annual maximum sorts classes')
-    page.locator('#job-sort').select_option('title')
-    page.locator('#job-sort-direction').select_option('asc')
+    page.locator('#job-sort [aria-label="Name, A to Z"]').click()
 
     # Comparison is capped at three job classes and can be cleared.
     page.locator('#job-results > li[data-job-id="0"] .job-compare-checkbox').check()
