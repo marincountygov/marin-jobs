@@ -131,8 +131,6 @@
       if (va === null || vb === null) return (va === null) - (vb === null) || first.title.localeCompare(second.title);
       return (va - vb) * direction || first.title.localeCompare(second.title);
     });
-    // The order changed, so start the list again at the first batch.
-    if (column?.setResults) applyFilter();
   }
 
   /** Draws the first batch of the matching rows, or the next one when `more` is set, under what is already there. */
@@ -202,8 +200,8 @@
       column.setOptions("steps", facetOptions("number_of_steps", {}));
       applyFilter();
     };
-    view = rows.slice();
     sortRows();
+    view = rows.slice();
     // The column is drawn once its own file has loaded, which can be before or after the rows arrive.
     if (column.setOptions) offer();
     else column.addEventListener("marin-filter-ready", offer, { once: true });
@@ -273,7 +271,8 @@
 
   // User controls; local state is never sent to the County data service.
   $("job-retry").addEventListener("click", () => loadData(true));
-  $("job-sort").addEventListener("marin-sort", sortRows);
+  // The order changed, so start the list again at the first batch.
+  $("job-sort").addEventListener("marin-sort", () => { sortRows(); applyFilter(); });
   column.addEventListener("marin-filter-change", applyFilter);
   $("job-more").addEventListener("click", () => {
     const from = shown;

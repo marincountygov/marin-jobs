@@ -191,9 +191,17 @@ def test_batches(browser, base):
     many = [{**FIXTURE[0], 'title': f'CLASS {n:03d}', 'job_class_code': f'{n:04d}'} for n in range(250)]
     context = browser.new_context(bypass_csp=True, viewport={'width': 1200, 'height': 900}, accept_downloads=True)
     page = context.new_page()
-    page.route('https://data.marincounty.gov/**', lambda route: route.fulfill(status=200, content_type='application/json', body=json.dumps(many)))
+    # The feed is held until the filter column is ready, the usual order on the live site.
+    held = []
+    page.route('https://data.marincounty.gov/**', lambda route: held.append(route))
+    # Count every card put in the list, so a second draw on load shows up.
+    page.add_init_script('window.cardsDrawn = 0; new MutationObserver((changes) => changes.forEach((change) => { if (change.target.id === "job-results") window.cardsDrawn += change.addedNodes.length && [...change.addedNodes].filter((node) => node.nodeName === "LI").length; })).observe(document, { childList: true, subtree: true });')
     page.goto(base)
+    page.wait_for_function('!!document.querySelector("[data-filter-column]").setResults')
+    held[0].fulfill(status=200, content_type='application/json', body=json.dumps(many))
     page.wait_for_function('document.getElementById("job-total").textContent === "250"')
+    page.wait_for_function('document.querySelectorAll("#job-results > li").length === 100')
+    require(page.evaluate('window.cardsDrawn') == 100, f'The list is drawn once on load: {page.evaluate("window.cardsDrawn")} cards')
     require(page.locator('#job-results > li').count() == 100, 'The first batch is 100 cards')
     require(page.locator('#job-results table').count() == 0, 'No card holds its pay steps until it is opened')
     require(page.inner_text('#job-more').strip() == 'Show more (100 of 150 left)', page.inner_text('#job-more'))
