@@ -36,7 +36,6 @@
       <div id="app-status-message" role="status" aria-live="polite"></div>
       <!-- Keep the primary workflow first; the shell uses it as the default view. -->
       <section id="start" data-tab-section="start" aria-label="Marin Jobs">
-        <marin-actions context="page"></marin-actions>
     
     
     
@@ -52,8 +51,10 @@
           <p id="job-feed-status" class="app-help-text" hidden></p>
           <div id="job-summary" class="job-summary" hidden><span><strong id="job-total">0</strong> job classes</span><span><strong id="job-pay-schedules">0</strong> biweekly schedules</span><span><strong id="job-step-patterns">0</strong> step patterns</span><span><strong id="job-highest">—</strong> highest yearly maximum</span></div>
           <section id="job-compare" class="app-card job-compare" aria-labelledby="job-compare-title" hidden><div class="job-inline-heading"><h2 id="job-compare-title">Compare selected job classes</h2><button type="button" id="job-clear-compare" class="action-button">Clear comparison</button></div><p id="job-compare-summary" class="app-help-text" role="status" aria-live="polite"></p><div id="job-compare-table" class="app-table-wrap"></div></section>
-          <div class="job-sort-controls"><label for="job-sort">Sort by</label><select id="job-sort"><option value="title">Title</option><option value="job_class_code">Class code</option><option value="min_yearly">Minimum yearly pay</option><option value="max_yearly">Maximum yearly pay</option><option value="min_hourly">Minimum hourly pay</option><option value="max_hourly">Maximum hourly pay</option><option value="hours_per_period">Hours per biweekly period</option><option value="number_of_steps">Number of steps</option></select><label for="job-sort-direction">Direction</label><select id="job-sort-direction"><option value="asc">A to Z / Low to high</option><option value="desc">Z to A / High to low</option></select></div>
-          <marin-actions id="job-actions" context="results" for="#job-results" actions="download share bookmark" download="csv json" file-name="marin-job-classes-pay"></marin-actions>
+          <div class="action-toolbar">
+            <marin-sort id="job-sort" for="#job-results" choices="az za high low" field="Maximum yearly pay"></marin-sort>
+            <marin-actions id="job-actions" context="page" for="#job-results" actions="download share bookmark print" download="csv json" file-name="marin-job-classes-pay"></marin-actions>
+          </div>
           <ul id="job-results" class="search-results-list" aria-label="Job classifications"></ul>
           <p id="job-more-row" hidden><button type="button" class="action-button" id="job-more" data-icon="chevron-down"><span id="job-more-label">Show more</span></button></p>
         </div>
