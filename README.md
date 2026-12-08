@@ -14,6 +14,10 @@ Marin Jobs lets County of Marin staff search and compare County of Marin job cla
 
 This app used to be a tool inside Marin Docs. Its old address there forwards here.
 
+## MarinOS search
+
+`search-index.json` is the list MarinOS search reads (the `searchIndex` of this app's catalog entry in `marin-os`): every job class, with its class code. Each result opens this app with the name in the search box. The list is a saved copy of the dataset's names, so run `node scripts/build-search-index.js` to update it when the dataset changes. `scripts/check.sh` checks the file without the network.
+
 ## Run locally
 
 From this folder, run `python3 -m http.server 8765 --bind 127.0.0.1` and open `http://127.0.0.1:8765/`.
