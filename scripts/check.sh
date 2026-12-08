@@ -45,6 +45,7 @@ if command -v node >/dev/null 2>&1; then
   node --check "$ROOT_DIR/vendor/marinos/marinos.js"
   node --check "$ROOT_DIR/assets/job-pay-core.js"
   node --check "$ROOT_DIR/assets/app.js"
+  node "$ROOT_DIR/scripts/build-search-index.js" --check
   node "$ROOT_DIR/tests/test_job_pay.js"
   printf 'JavaScript syntax: PASS\n'
 else
