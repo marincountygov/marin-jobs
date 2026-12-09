@@ -1,5 +1,7 @@
 # Marin Jobs
 
+Search County job classes and pay rates
+
 Marin Jobs lets County of Marin staff search and compare County of Marin job classifications and their published pay rates. It reads the County's public [Job Classifications and Pay Rates](https://data.marincounty.gov/d/w7uw-fvda) dataset in the browser. Nothing is stored on a server.
 
 ## Structure
