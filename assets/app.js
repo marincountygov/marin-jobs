@@ -55,7 +55,7 @@
     $("job-loading").hidden = true;
     $("job-error").hidden = false;
     $("job-error-text").textContent = text;
-    countEl.textContent = "Unable to load job classes and pay rates.";
+    countEl.message?.("Unable to load job classes and pay rates.");
   }
 
   async function loadData(force = false) {
@@ -71,7 +71,7 @@
         return;
       } catch { /* A malformed cache should not prevent a fresh fetch. */ }
     }
-    countEl.textContent = "Loading job classes and pay rates…";
+    countEl.message?.(window.MarinAppShell.loadingMessage());
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 10000);
     try {
@@ -124,7 +124,7 @@
     shown = PAGE;
     drawList();
     column.updateCounts(rows);
-    column.setResults(matching.size, matching.size ? `${matching.size} of ${rows.length} job classes` : undefined);
+    column.setResults(matching.size);
   }
 
   // The shell's Sort buttons: job title (az, za) or maximum yearly pay (high, low).

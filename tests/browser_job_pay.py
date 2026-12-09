@@ -72,7 +72,7 @@ def test_lookup(browser, base):
     if page.locator('#job-classes-filter-panel').get_attribute('data-open') == 'false':
         page.locator('#job-classes-filter-panel-toggle').click()
     page.locator('#job-search-input').fill('037A')
-    page.wait_for_function('document.getElementById("job-results-count").textContent.startsWith("1 of 5")')
+    page.wait_for_function('() => document.getElementById("job-results-count")?.lineText?.()?.startsWith("1 result")')
     require(visible_titles(page) == ['Accountant I'], 'Search finds class by code')
     require('q=037A' in page.url, 'Search can be shared by query parameter')
     page.locator('#job-classes-filter-panel .action-button').click()
@@ -99,7 +99,7 @@ def test_lookup(browser, base):
 
     # JSON/CSV export contains only filtered rows and CSV treats source as data, never as formulas.
     page.locator('#job-search-input').fill('037A')
-    page.wait_for_function('document.getElementById("job-results-count").textContent.startsWith("1 of 5")')
+    page.wait_for_function('() => document.getElementById("job-results-count")?.lineText?.()?.startsWith("1 result")')
     with page.expect_download() as download_event:
         page.locator('#job-actions [data-marin-action=download]').click(); page.locator('#job-actions [data-marin-action=download] + .menu-panel button[data-format=json]').click()
     download = download_event.value
@@ -114,7 +114,7 @@ def test_lookup(browser, base):
     require(rows[1][1] == '037A' and rows[1][8] == '41.09', 'CSV includes original step data')
     page.locator('#job-classes-filter-panel .action-button').click()
     page.locator('#job-search-input').fill('DANGEROUS')
-    page.wait_for_function('document.getElementById("job-results-count").textContent.startsWith("1 of 5")')
+    page.wait_for_function('() => document.getElementById("job-results-count")?.lineText?.()?.startsWith("1 result")')
     with page.expect_download() as download_event:
         page.locator('#job-actions [data-marin-action=download]').click(); page.locator('#job-actions [data-marin-action=download] + .menu-panel button[data-format=csv]').click()
     risky = list(csv.reader(io.StringIO(Path(download_event.value.path()).read_text(encoding='utf-8-sig'))))
@@ -296,7 +296,7 @@ def test_batches(browser, base):
     require(page.locator('#job-results > li').count() == 100, 'The first batch is 100 cards')
     require(page.inner_text('#job-more').strip() == 'Show more (100 of 150 left)', page.inner_text('#job-more'))
     require(page.locator('#job-more svg').count() == 1, 'The button keeps its icon')
-    require('250' in page.inner_text('#job-results-count'), 'The count is of every match')
+    require(page.evaluate('document.getElementById("job-results-count").lineText()').startswith('250 results'), 'The count is of every match')
     page.set_viewport_size({'width': 320, 'height': 800})
     page.evaluate('document.documentElement.style.fontSize = "200%"')
     page.wait_for_timeout(150)
@@ -315,7 +315,7 @@ def test_batches(browser, base):
     if page.locator('#job-classes-filter-panel').get_attribute('data-open') == 'false':
         page.locator('#job-classes-filter-panel-toggle').click()
     page.locator('#job-search-input').fill('CLASS 249')
-    page.wait_for_function('document.getElementById("job-results-count").textContent.startsWith("1 of 250")')
+    page.wait_for_function('() => document.getElementById("job-results-count")?.lineText?.()?.startsWith("1 result")')
     require(page.locator('#job-results > li').count() == 1 and not page.is_visible('#job-more'), 'A new filter starts again with only its matches')
     context.close()
 
