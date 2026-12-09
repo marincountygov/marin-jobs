@@ -628,6 +628,7 @@ input[type="radio"] {
 
 .app-title-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 1rem;
 }
@@ -681,6 +682,7 @@ a.app-title-row {
 }
 
 .app-title-copy {
+  flex: 1 1 8rem; /* goes under the icon when large text leaves it less than this */
   min-width: 0;
   padding-left: 1rem;
   border-left: 0.375rem solid var(--marin-gold);
@@ -2692,7 +2694,7 @@ marin-search {
   stroke-linejoin: round;
 }
 
-/* Marin App Shell 3.1.1: component integration only.
+/* Marin App Shell 3.1.2: component integration only.
    General visual rules come from the locked, unmodified Marin UI input. */
 marin-os-banner,
 marin-app-header,
