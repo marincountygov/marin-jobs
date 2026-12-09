@@ -12,7 +12,9 @@ This is a static, zero-build MarinOS app made from marin-app-template. It uses t
 - Preserve the app's fonts, security configuration, reporting contacts, and `.nojekyll` unless a separately scoped task changes them. Do not claim a security or accessibility review just because the shell renders those sections.
 - Keep the CSP/referrer meta block static and before resource-loading elements. After a reviewed change to `security.json`, run `python3 scripts/sync-security-meta.py --write`; never inject policies at runtime or claim header-only protection via meta tags.
 
-- Keep the page small. The list draws 100 job classes at a time ("Show more", `PAGE` in `assets/app.js`), and a card's pay steps and source record are written when it is opened. Drawing every class with its details made about 28,000 elements. Counts, Compare and the CSV and JSON exports use every match, drawn or not.
+- Keep the page small. The list draws 100 job classes at a time ("Show more", `PAGE` in `assets/app.js`). Drawing every class with its details made about 28,000 elements. Counts and the CSV and JSON exports use every match, drawn or not.
+- The shell draws the cards (`marinCard`), and a job class's page (`?job=` and its class code) and the comparison (`marinRecordPage`); `cardOf`, `jobPageOf` and `COMPARE_FIELDS` in `assets/app.js` say what is on each. Their layout is Marin UI's ("The page of a thing" in its `docs/components.md`): change it there, not here. Do not draw the list again on Back, or the card loses focus.
+- Titles show as `row.name` (`displayName` in `assets/job-pay-core.js`). Downloads keep `row.title`, the dataset's own words.
 
 ## Before finishing
 

@@ -1,8 +1,10 @@
-/* Job-class and published pay explorer, using public County Open Data only. */
+/* Job-class and published pay explorer, using public County Open Data only.
+   The shell draws the cards (marinCard), and a job class's page (?job=) and the comparison (?compare=) (marinRecordPage). */
 (() => {
   "use strict";
   const Core = window.MarinJobPayCore;
   const API_URL = "https://data.marincounty.gov/resource/w7uw-fvda.json?$limit=5000";
+  const SOURCE = { text: "Job Classifications and Pay Rates, Marin County open data", href: "https://data.marincounty.gov/d/w7uw-fvda" };
   const CACHE_KEY = "marin-jobs-cache-v1";
   const CACHE_TTL_MS = 6 * 60 * 60 * 1000;
   const usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 0, maximumFractionDigits: 0 });
@@ -11,21 +13,23 @@
   const $ = (id) => document.getElementById(id);
   const list = $("job-results");
   const countEl = $("job-results-count");
+  const jobList = $("job-list");
+  const jobPage = $("job-page");
   const feedStatus = $("job-feed-status");
   const PAGE = 100; // cards drawn at a time: all of them together made a page of about 28,000 elements
   let rows = [];
   let view = []; // the rows that match the filters, in the chosen order; the list shows the first `shown` of them
   let shown = PAGE;
-  let rowsById = new Map();
-  let selectedIds = new Set();
+  let drawn = false; // the list on the page matches the filters and the sort
+  let pages = null; // the job class's page and the comparison, once the rows have loaded
   let loading = false;
-
-  function escapeHtml(value) {
-    return String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
-  }
 
   function money(value, cents = false) {
     return Number.isFinite(value) ? (cents ? usdCents.format(value) : usd.format(value)) : "Not published";
+  }
+
+  function payRange(low, high, cents = false) {
+    return low === high ? money(low, cents) : `${money(low, cents)}–${money(high, cents)}`;
   }
 
   function readCache(allowStale = false) {
@@ -48,6 +52,7 @@
   }
 
   function reportError(text) {
+    $("job-loading").hidden = true;
     $("job-error").hidden = false;
     $("job-error-text").textContent = text;
     countEl.textContent = "Unable to load job classes and pay rates.";
@@ -57,6 +62,7 @@
     if (loading) return;
     loading = true;
     $("job-error").hidden = true;
+    $("job-loading").hidden = !jobList.hidden; // the list has its own line
     const cache = force ? null : readCache();
     if (cache) {
       try {
@@ -111,7 +117,8 @@
 
   // The column does the matching: filters.json names the row field each group looks at and the fields the search reads.
   function applyFilter() {
-    if (!column?.setResults || !rows.length) return;
+    drawn = Boolean(column?.setResults) && rows.length > 0 && !jobList.hidden;
+    if (!drawn) return; // a job class's page is on show, or the column is not ready: the list is drawn when it is
     const matching = new Set(column.filter(rows).map((row) => row.id));
     view = rows.filter((row) => matching.has(row.id));
     shown = PAGE;
@@ -136,28 +143,80 @@
   /** Draws the first batch of the matching rows, or the next one when `more` is set, under what is already there. */
   function drawList(more = false) {
     const from = more ? shown - PAGE : 0;
-    const html = view.slice(from, shown).map(cardHtml).join("");
+    const html = view.slice(from, shown).map((row) => window.marinCard(cardOf(row), { compare: view.length > 1 && Boolean(row.job_class_code) })).join("");
     if (more) list.insertAdjacentHTML("beforeend", html);
     else list.innerHTML = html;
     const left = view.length - shown;
     $("job-more-row").hidden = left <= 0;
     if (left > 0) $("job-more-label").textContent = `Show more (${Math.min(PAGE, left)} of ${left.toLocaleString("en-US")} left)`;
-    refreshCompare();
   }
 
-  /** The step table and the source record are written when a card is opened: every card holding both made the page too large. */
-  function fillDetails(details) {
-    const item = details.closest("[data-job-id]");
-    const row = rowsById.get(Number(item?.dataset.jobId));
-    if (!row || details.dataset.filled) return;
-    details.dataset.filled = "true";
-    details.insertAdjacentHTML("beforeend", `${stepTable(row)}<details><summary>Source JSON</summary><pre>${escapeHtml(JSON.stringify(row.raw, null, 2))}</pre></details>`);
+  function cardOf(row) {
+    return {
+      id: row.id,
+      name: row.name,
+      href: row.job_class_code ? `?job=${encodeURIComponent(row.job_class_code)}` : "",
+      detail: row.job_class_code ? `Class code ${row.job_class_code}` : "",
+      figures: [["Yearly pay", payRange(row.min_yearly, row.max_yearly)]],
+    };
   }
 
-  function stepTable(row) {
-    if (!row.steps.length) return "<p>No salary steps published for this class.</p>";
-    const contents = row.steps.map((step) => `<tr><th scope="row">Step ${step.number}</th><td>${escapeHtml(money(step.hourly, true))}</td><td>${escapeHtml(money(step.yearly))}</td></tr>`).join("");
-    return `<div class="app-table-wrap"><table><caption>Published salary steps for ${escapeHtml(row.title)}</caption><thead><tr><th scope="col">Pay step</th><th scope="col">Hourly</th><th scope="col">Yearly</th></tr></thead><tbody>${contents}</tbody></table></div>`;
+  // What is on a job class's page; the shell draws it.
+  function jobPageOf(row) {
+    const record = document.createElement("pre");
+    record.className = "job-record";
+    record.textContent = JSON.stringify(row.raw, null, 2);
+    return {
+      name: row.name,
+      facts: [
+        ["Class code", row.job_class_code],
+        ["Yearly pay", payRange(row.min_yearly, row.max_yearly)],
+        ["Hourly pay", payRange(row.min_hourly, row.max_hourly, true)],
+        ["Biweekly hours", row.hours_per_period],
+        ["Pay steps", row.number_of_steps],
+      ],
+      sections: [
+        row.steps.length
+          ? { heading: "Pay steps", table: { head: ["Pay step", "Hourly", "Yearly"], rows: row.steps.map((step) => [`Step ${step.number}`, money(step.hourly, true), money(step.yearly)]) } }
+          : { heading: "Pay steps", content: "No salary steps published for this class." },
+        { heading: "Record", content: record },
+      ],
+      source: SOURCE,
+      fileName: `marin-job-class-${row.job_class_code}`,
+      download: ["csv", "json", "text", "html", "markdown"],
+      formats: { csv: () => csvOf([row]), json: () => jsonOf([row]) },
+    };
+  }
+
+  const stepOf = (row, number) => row.steps.find((step) => step.number === number);
+  const COMPARE_FIELDS = [
+    ["Class code", (row) => row.job_class_code],
+    ["Biweekly hours", (row) => row.hours_per_period ?? "Not published"],
+    ["Pay steps", (row) => row.number_of_steps],
+    ["Minimum yearly", (row) => money(row.min_yearly)],
+    ["Maximum yearly", (row) => money(row.max_yearly)],
+    ["Minimum hourly", (row) => money(row.min_hourly, true)],
+    ["Maximum hourly", (row) => money(row.max_hourly, true)],
+    ...[1, 2, 3, 4, 5].map((number) => [`Step ${number} hourly`, (row) => money(stepOf(row, number)?.hourly ?? null, true)]),
+    ...[1, 2, 3, 4, 5].map((number) => [`Step ${number} yearly`, (row) => money(stepOf(row, number)?.yearly ?? null)]),
+  ];
+
+  // The shell shows the list, a job class's page or the comparison, and says which. The list stays as it was behind a page,
+  // so Back finds the same cards; it is drawn here only when the visit began on a page.
+  function startPages() {
+    if (pages) return;
+    jobPage.addEventListener("marin-record-page", (event) => {
+      if (event.detail.id === null && !event.detail.compare.length && !drawn) applyFilter();
+    });
+    pages = window.marinRecordPage({
+      list: jobList,
+      page: jobPage,
+      param: "job",
+      noun: ["job class", "job classes"],
+      find: (id) => rows.find((row) => row.job_class_code === id),
+      draw: jobPageOf,
+      compare: { name: (row) => row.name, fields: COMPARE_FIELDS },
+    });
   }
 
   // Everything the search can find in a class, lowercased: its words and its pay, as numbers and as formatted dollars.
@@ -169,22 +228,9 @@
       .join(" ").toLowerCase();
   }
 
-  function cardHtml(row) {
-    const link = `${window.location.origin}${window.location.pathname}?q=${encodeURIComponent(row.job_class_code || row.title)}`;
-    return `<li class="app-card" data-search-item data-job-id="${row.id}">
-      <div class="job-card-header"><div><h3 class="job-card-title mm-card__title">${escapeHtml(row.title)}</h3><p class="job-card-code mm-card__byline">Class code: ${escapeHtml(row.job_class_code || "Not listed")}</p></div></div>
-      <p class="job-card-pay">${escapeHtml(money(row.min_yearly))}–${escapeHtml(money(row.max_yearly))} per year</p>
-      <p class="job-card-meta mm-card__byline">${escapeHtml(money(row.min_hourly, true))}–${escapeHtml(money(row.max_hourly, true))} per hour · ${escapeHtml(row.hours_per_period ?? "Unknown")} hours/period · ${escapeHtml(row.number_of_steps)} steps</p>
-      <details class="job-card-details"><summary aria-label="Pay steps and record details for ${escapeHtml(row.title)}">Pay steps and record details</summary></details>
-      <div class="job-card-actions"><label><input type="checkbox" class="job-compare-checkbox" data-compare-id="${row.id}" aria-label="Compare ${escapeHtml(row.title)}"> Compare</label></div>
-      <marin-actions context="card" item="${escapeHtml(row.title)}" url="${escapeHtml(link)}"></marin-actions>
-    </li>`;
-  }
-
   function renderRows(parsed) {
     rows = parsed;
-    rowsById = new Map(rows.map((row) => [row.id, row]));
-    selectedIds = new Set([...selectedIds].filter((id) => rowsById.has(id)));
+    $("job-loading").hidden = true;
     $("job-total").textContent = numberFormat.format(rows.length);
     $("job-pay-schedules").textContent = new Set(rows.map((row) => row.hours_per_period).filter((value) => value !== null)).size;
     $("job-step-patterns").textContent = new Set(rows.map((row) => row.number_of_steps)).size;
@@ -205,24 +251,17 @@
     // The column is drawn once its own file has loaded, which can be before or after the rows arrive.
     if (column.setOptions) offer();
     else column.addEventListener("marin-filter-ready", offer, { once: true });
-    refreshCompare();
-  }
-
-  // Every match, drawn or not.
-  function visibleRows() {
-    return view;
+    startPages();
   }
 
   // Download CSV and JSON are the shell's action buttons (<marin-actions id="job-actions">): they hold the job classes that match.
   const nothingToDownload = () => Object.assign(new Error("No matches"), { marinMessage: "No job classes match. Change the filters first." });
-  const jobJson = () => {
-    const visible = visibleRows();
-    if (!visible.length) throw nothingToDownload();
-    return JSON.stringify(visible.map((row) => row.raw), null, 2) + "\n";
+  const matches = () => {
+    if (!view.length) throw nothingToDownload();
+    return view; // every match, drawn or not
   };
-  const jobCsv = () => {
-    const visible = visibleRows();
-    if (!visible.length) throw nothingToDownload();
+  const jsonOf = (records) => JSON.stringify(records.map((row) => row.raw), null, 2) + "\n";
+  const csvOf = (records) => {
     const headers = ["Title", "Job class code", "Hours per biweekly period", "Number of steps", "Min yearly", "Max yearly", "Min hourly", "Max hourly",
       ...Array.from({ length: 5 }, (_, i) => `Hourly step ${i + 1}`), ...Array.from({ length: 5 }, (_, i) => `Yearly step ${i + 1}`)];
     // County data is not trusted as spreadsheet instructions. Prevent formula evaluation in Excel.
@@ -231,42 +270,15 @@
       const safe = /^[\s\u0000-\u001f]*[=+@-]/u.test(text) ? `'${text}` : text;
       return `"${safe.replace(/"/g, '""')}"`;
     };
-    const lines = visible.map((row) => [row.title, row.job_class_code, row.hours_per_period, row.number_of_steps, row.min_yearly, row.max_yearly, row.min_hourly, row.max_hourly,
-      ...Array.from({ length: 5 }, (_, i) => row.steps.find((step) => step.number === i + 1)?.hourly ?? ""),
-      ...Array.from({ length: 5 }, (_, i) => row.steps.find((step) => step.number === i + 1)?.yearly ?? "")].map(csvCell).join(","));
+    const lines = records.map((row) => [row.title, row.job_class_code, row.hours_per_period, row.number_of_steps, row.min_yearly, row.max_yearly, row.min_hourly, row.max_hourly,
+      ...Array.from({ length: 5 }, (_, i) => stepOf(row, i + 1)?.hourly ?? ""),
+      ...Array.from({ length: 5 }, (_, i) => stepOf(row, i + 1)?.yearly ?? "")].map(csvCell).join(","));
     return [headers.map(csvCell).join(","), ...lines].join("\r\n") + "\r\n";
   };
   function wireJobActions() {
-    const wire = () => window.marinActions($("job-actions"), { formats: { csv: jobCsv, json: jobJson } });
+    const wire = () => window.marinActions($("job-actions"), { formats: { csv: () => csvOf(matches()), json: () => jsonOf(matches()) } });
     if (window.marinActions) wire();
     else document.addEventListener("DOMContentLoaded", wire, { once: true });
-  }
-
-  function refreshCompare() {
-    const selected = [...selectedIds].map((id) => rowsById.get(id)).filter(Boolean);
-    const panel = $("job-compare");
-    panel.hidden = selected.length === 0;
-    $("job-compare-summary").textContent = `${selected.length} of 3 classes selected.`;
-    list.querySelectorAll("[data-compare-id]").forEach((input) => {
-      input.checked = selectedIds.has(Number(input.dataset.compareId));
-      input.disabled = selected.length >= 3 && !input.checked;
-    });
-    if (!selected.length) {
-      $("job-compare-table").replaceChildren();
-      return;
-    }
-    const fields = [
-      ["Class code", (row) => row.job_class_code],
-      ["Hours per period", (row) => row.hours_per_period ?? "Not published"],
-      ["Number of steps", (row) => row.number_of_steps],
-      ["Minimum yearly", (row) => money(row.min_yearly)],
-      ["Maximum yearly", (row) => money(row.max_yearly)],
-      ["Minimum hourly", (row) => money(row.min_hourly, true)],
-      ["Maximum hourly", (row) => money(row.max_hourly, true)],
-      ...Array.from({ length: 5 }, (_, i) => [`Step ${i + 1} hourly`, (row) => money(row.steps.find((step) => step.number === i + 1)?.hourly ?? null, true)]),
-      ...Array.from({ length: 5 }, (_, i) => [`Step ${i + 1} yearly`, (row) => money(row.steps.find((step) => step.number === i + 1)?.yearly ?? null)]),
-    ];
-    $("job-compare-table").innerHTML = `<table><caption>Comparison of selected job classes</caption><thead><tr><th scope="col">Pay detail</th>${selected.map((row) => `<th scope="col">${escapeHtml(row.title)}</th>`).join("")}</tr></thead><tbody>${fields.map(([label, get]) => `<tr><th scope="row">${escapeHtml(label)}</th>${selected.map((row) => `<td>${escapeHtml(get(row))}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
   }
 
   // User controls; local state is never sent to the County data service.
@@ -279,27 +291,14 @@
     shown += PAGE;
     drawList(true);
     // The button goes away with the last batch: move on to the first new class, not back to the top of the page.
-    if ($("job-more-row").hidden) list.children[from]?.querySelector(".job-card-title")?.closest("li")?.querySelector("summary")?.focus();
-  });
-  // A card's details are written the moment its summary is pressed (a click also covers Enter and Space), before they open.
-  list.addEventListener("click", (event) => {
-    const details = event.target.closest?.("summary")?.parentElement;
-    if (details?.matches("details.job-card-details")) fillDetails(details);
-  });
-  $("job-clear-compare").addEventListener("click", () => { selectedIds.clear(); refreshCompare(); });
-  list.addEventListener("change", (event) => {
-    if (!event.target.matches(".job-compare-checkbox")) return;
-    const id = Number(event.target.dataset.compareId);
-    if (event.target.checked) {
-      if (selectedIds.size >= 3) {
-        event.target.checked = false;
-        $("app-status-message").textContent = "Compare up to 3 job classes.";
-        return;
-      }
-      selectedIds.add(id);
-    } else selectedIds.delete(id);
-    refreshCompare();
+    if ($("job-more-row").hidden) list.children[from]?.querySelector("h3 a")?.focus();
   });
   wireJobActions();
-  loadData();
+
+  // A link to a job class or a comparison does not show the list while the rows load.
+  const asked = new URLSearchParams(window.location.search);
+  jobList.hidden = asked.has("job") || asked.has("compare");
+  // The shell draws the header first: the page of a job class changes the header's h1.
+  if (document.readyState === "complete") loadData();
+  else document.addEventListener("DOMContentLoaded", () => loadData(), { once: true });
 })();
