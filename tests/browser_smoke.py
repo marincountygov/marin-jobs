@@ -207,9 +207,9 @@ def run(screenshots: Path | None, in_memory: bool = False) -> None:
             require(page.locator("#app-nav a").count() == 0,
                     "The header holds only the app's own tabs; About and Updates are in the footer")
             require(not page.locator("#menu-toggle").is_visible(), "An app with no tabs of its own has no Menu button")
-            require(page.locator(".app-footer__local a").all_text_contents()
+            require(page.locator(".app-footer__list a").all_text_contents()
                     == ["About", "Security", "Accessibility", "Tech", "Updates"], "Footer links differ")
-            require(page.locator(".app-footer__local .app-footer__app-name").evaluate("el => el.tagName") == "SPAN",
+            require(page.locator(".app-footer__group .app-footer__app-name").evaluate("el => el.tagName") == "SPAN",
                     "Footer app name should remain plain text")
             require(page.locator(".app-icon svg").count() >= 1, "The app icon did not render")
             home = page.locator(".app-title-row h1 > a.app-title__link[href='./']")
