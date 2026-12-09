@@ -33,7 +33,10 @@ const alternate = Core.normalize({
   "Job Title": "STAFF ENGINEER", "Class Code": "0101", "Hours Per Pay Period": 80,
   "Hourly Step 3": "$72.55", "Yearly Step 3": "$150,904", "Minimum Yearly": "$150,904",
 }, 7);
-assert.equal(alternate.id, 7);
+assert.equal(alternate.id, "0101", "the class code is the id");
+assert.equal(Core.normalize({ title: "NO CODE" }, 7).id, "row-7");
+for (const [title, name] of [["ACCOUNTANT II", "Accountant II"], ["AG COMM/DIRECTOR OF W&M", "Ag Comm/Director of W&M"], ["ASSISTANT CLERK TO BOS", "Assistant Clerk to BOS"],
+  ["SHERIFF'S SERGEANT", "Sheriff's Sergeant"], ["BUSINESS/ERP ANALYST", "Business/ERP Analyst"], ["SHERIFF-CORONER", "Sheriff-Coroner"]]) assert.equal(Core.displayName(title), name);
 assert.equal(alternate.job_class_code, "0101");
 assert.equal(alternate.hours_per_period, 80);
 assert.equal(alternate.min_yearly, 150904);

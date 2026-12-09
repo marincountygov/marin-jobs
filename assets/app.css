@@ -6,14 +6,6 @@
 }
 
 /* The search panel and results layout are supplied by the shared MarinOS styles. */
-.job-tool-links, .job-inline-heading {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .75rem;
-  align-items: center;
-}
-.job-tool-links { margin: 0 0 1.5rem; }
-.job-tool-links a { font-weight: 650; }
 .job-summary {
   display: flex;
   flex-wrap: wrap;
@@ -23,19 +15,7 @@
   color: var(--app-muted);
 }
 .job-summary strong { color: var(--app-text); }
-.job-card-header, .job-inline-heading { justify-content: space-between; align-items: start; }
-.job-card-pay { margin: .5rem 0; font-weight: 650; }
-.job-card-actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; margin-top: .65rem; }
-.job-card-actions label { display: flex; align-items: center; gap: .35rem; margin: 0; font-size: .9rem; }
-.job-card-actions input { margin: 0; }
-.job-card-details { border-top: 1px solid var(--app-border); padding-top: .65rem; margin-top: .65rem; }
-.job-card-details summary { font-weight: 700; cursor: pointer; }
-.job-card-details table { font-size: .875rem; }
-.job-card-details pre { max-height: 17rem; overflow: auto; font-size: .78rem; }
-.job-compare { margin: 0 0 1rem; }
-.job-compare h2 { margin: 0; font-size: 1.1rem; }
-.job-compare table { min-width: 33rem; }
-.job-about { margin-top: 2rem; }
-@media (max-width: 440px) {
-  .job-card-header { flex-wrap: wrap; }
-}
+/* The record on a job class's page wraps, so nothing scrolls sideways. */
+.job-record { padding: .75rem 1rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+/* Large text on a narrow screen: the button's words wrap. */
+#job-more { max-width: 100%; white-space: normal; }

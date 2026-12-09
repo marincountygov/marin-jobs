@@ -13,6 +13,18 @@
   ];
   const TITLE_GROUPS = ["A–E", "F–J", "K–O", "P–T", "U–Z"];
 
+  // The dataset writes titles in capitals. On the page each word has one capital, the short words are in lower case, and these stay in capitals.
+  const CAPITALS = new Set(["II", "III", "IV", "ARCC", "BHRS", "BOS", "CCS", "DA", "DOF", "DPW", "ECC", "ERP", "ESL", "FOH", "GIS", "HHS", "HS", "IST", "MCERA", "SIU", "WIC", "ZWM"]);
+  const SMALL_WORDS = new Set(["a", "an", "and", "at", "by", "for", "in", "of", "on", "the", "to"]);
+
+  function displayName(title) {
+    return String(title).trim().replace(/\s+/g, " ").toLowerCase().split(/([\s\-/&]+)/).map((word, index) => {
+      if (CAPITALS.has(word.toUpperCase()) || /\d/.test(word)) return word.toUpperCase();
+      if (index > 0 && SMALL_WORDS.has(word)) return word;
+      return word.charAt(0).toUpperCase() + word.slice(1);
+    }).join("");
+  }
+
   function canonicalKey(key) {
     return String(key).replace(/([a-z])([A-Z])/g, "$1_$2").replace(/[^a-zA-Z0-9]+/g, "_").replace(/^_|_$/g, "").toLowerCase();
   }
@@ -68,8 +80,10 @@
     const sourceMaxYearly = positive(field(fields, "max_yearly", "maximum_yearly"));
     const hours = positive(field(fields, "hours_per_period", "hours_per_biweekly_period", "hours_per_bi_weekly_period", "biweekly_hours", "hours_per_pay_period"));
     return {
-      id: index,
+      // The class code is the row's permanent id. A row with none has no page of its own.
+      id: code || `row-${index}`,
       title,
+      name: displayName(title),
       job_class_code: code,
       hours_per_period: hours,
       number_of_steps: positive(field(fields, "number_of_steps", "num_steps", "steps")) ?? steps.length,
@@ -89,5 +103,5 @@
     return rawRows.map(normalize).filter(Boolean);
   }
 
-  return { PAY_BANDS, TITLE_GROUPS, normalize, normalizeRows, numeric, groupForTitle, payBand };
+  return { PAY_BANDS, TITLE_GROUPS, normalize, normalizeRows, displayName, numeric, groupForTitle, payBand };
 });

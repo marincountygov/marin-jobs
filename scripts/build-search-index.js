@@ -15,24 +15,24 @@ const BASE = "https://marincountygov.github.io/marin-jobs/";
 const API_URL = fs.readFileSync(path.join(__dirname, "..", "assets", "app.js"), "utf8").match(/const API_URL = "([^"]+)"/)[1];
 const LIMIT = Number(new URL(API_URL).searchParams.get("$limit"));
 
-// Opens the page with the name in its search box, like a card's Share link.
-const address = (name) => `?q=${encodeURIComponent(name)}`;
+// Opens the job class's page. The class code is its id, so every class needs its own.
+const address = (code) => `?job=${encodeURIComponent(code)}`;
 
 function entriesFrom(rows) {
   return Core.normalizeRows(rows)
-    .map((row) => ({ k: "Job class", n: row.title, ...(row.job_class_code ? { c: row.job_class_code } : {}), h: address(row.title) }))
-    .sort((a, b) => a.n.localeCompare(b.n, "en", { numeric: true }) || (a.c || "").localeCompare(b.c || "", "en"));
+    .map((row) => ({ k: "Job class", n: row.name, c: row.job_class_code, h: address(row.job_class_code) }))
+    .sort((a, b) => a.n.localeCompare(b.n, "en", { numeric: true }) || a.c.localeCompare(b.c, "en"));
 }
 
 function check(doc) {
   const problems = [];
   if (doc.base !== BASE) problems.push(`base is not ${BASE}`);
   if (!Array.isArray(doc.entries) || !doc.entries.length) problems.push("there are no entries");
-  const names = new Set();
+  const codes = new Set();
   for (const entry of doc.entries || []) {
-    if (entry.k !== "Job class" || !entry.n || entry.h !== address(entry.n)) problems.push(`bad entry: ${JSON.stringify(entry)}`);
-    if (names.has(`${entry.n} ${entry.c || ""}`)) problems.push(`listed twice: ${entry.n}`);
-    names.add(`${entry.n} ${entry.c || ""}`);
+    if (entry.k !== "Job class" || !entry.n || !entry.c || entry.h !== address(entry.c)) problems.push(`bad entry: ${JSON.stringify(entry)}`);
+    if (codes.has(entry.c)) problems.push(`class code used twice: ${entry.c}`);
+    codes.add(entry.c);
   }
   return problems;
 }

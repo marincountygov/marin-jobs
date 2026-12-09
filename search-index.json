@@ -5,3867 +5,3867 @@
  "entries": [
   {
    "k": "Job class",
-   "n": "ACCOUNTANT I",
+   "n": "Accountant I",
    "c": "037A",
-   "h": "?q=ACCOUNTANT%20I"
+   "h": "?job=037A"
   },
   {
    "k": "Job class",
-   "n": "ACCOUNTANT II",
+   "n": "Accountant II",
    "c": "0370",
-   "h": "?q=ACCOUNTANT%20II"
+   "h": "?job=0370"
   },
   {
    "k": "Job class",
-   "n": "ACCOUNTING ASSISTANT",
+   "n": "Accounting Assistant",
    "c": "1409",
-   "h": "?q=ACCOUNTING%20ASSISTANT"
+   "h": "?job=1409"
   },
   {
    "k": "Job class",
-   "n": "ACCOUNTING TECHNICIAN",
+   "n": "Accounting Technician",
    "c": "1404",
-   "h": "?q=ACCOUNTING%20TECHNICIAN"
+   "h": "?job=1404"
   },
   {
    "k": "Job class",
-   "n": "ACCOUNTING UNIT MANAGER",
+   "n": "Accounting Unit Manager",
    "c": "0379",
-   "h": "?q=ACCOUNTING%20UNIT%20MANAGER"
+   "h": "?job=0379"
   },
   {
    "k": "Job class",
-   "n": "ADMIN SERVICES ASSOCIATE",
+   "n": "Admin Services Associate",
    "c": "0319",
-   "h": "?q=ADMIN%20SERVICES%20ASSOCIATE"
+   "h": "?job=0319"
   },
   {
    "k": "Job class",
-   "n": "ADMIN SERVICES ASSOCIATE CONF",
+   "n": "Admin Services Associate Conf",
    "c": "0297",
-   "h": "?q=ADMIN%20SERVICES%20ASSOCIATE%20CONF"
+   "h": "?job=0297"
   },
   {
    "k": "Job class",
-   "n": "ADMIN SERVICES DIRECTOR",
+   "n": "Admin Services Director",
    "c": "0396",
-   "h": "?q=ADMIN%20SERVICES%20DIRECTOR"
+   "h": "?job=0396"
   },
   {
    "k": "Job class",
-   "n": "ADMIN SERVICES MANAGER",
+   "n": "Admin Services Manager",
    "c": "0313",
-   "h": "?q=ADMIN%20SERVICES%20MANAGER"
+   "h": "?job=0313"
   },
   {
    "k": "Job class",
-   "n": "ADMIN SERVICES OFFICER",
+   "n": "Admin Services Officer",
    "c": "0309",
-   "h": "?q=ADMIN%20SERVICES%20OFFICER"
+   "h": "?job=0309"
   },
   {
    "k": "Job class",
-   "n": "ADMIN SERVICES OFFICER CONF",
+   "n": "Admin Services Officer Conf",
    "c": "0317",
-   "h": "?q=ADMIN%20SERVICES%20OFFICER%20CONF"
+   "h": "?job=0317"
   },
   {
    "k": "Job class",
-   "n": "ADMIN SERVICES SPECIALIST CONF",
+   "n": "Admin Services Specialist Conf",
    "c": "1366",
-   "h": "?q=ADMIN%20SERVICES%20SPECIALIST%20CONF"
+   "h": "?job=1366"
   },
   {
    "k": "Job class",
-   "n": "ADMIN SERVICES TECHNICIAN",
+   "n": "Admin Services Technician",
    "c": "0318",
-   "h": "?q=ADMIN%20SERVICES%20TECHNICIAN"
+   "h": "?job=0318"
   },
   {
    "k": "Job class",
-   "n": "ADMIN SERVICES TECHNICIAN CONF",
+   "n": "Admin Services Technician Conf",
    "c": "0320",
-   "h": "?q=ADMIN%20SERVICES%20TECHNICIAN%20CONF"
+   "h": "?job=0320"
   },
   {
    "k": "Job class",
-   "n": "ADMINISTRATIVE ANALYST I",
+   "n": "Administrative Analyst I",
    "c": "030A",
-   "h": "?q=ADMINISTRATIVE%20ANALYST%20I"
+   "h": "?job=030A"
   },
   {
    "k": "Job class",
-   "n": "ADMINISTRATIVE ANALYST II",
+   "n": "Administrative Analyst II",
    "c": "0302",
-   "h": "?q=ADMINISTRATIVE%20ANALYST%20II"
+   "h": "?job=0302"
   },
   {
    "k": "Job class",
-   "n": "ADMINISTRATIVE ANALYST III",
+   "n": "Administrative Analyst III",
    "c": "0300",
-   "h": "?q=ADMINISTRATIVE%20ANALYST%20III"
+   "h": "?job=0300"
   },
   {
    "k": "Job class",
-   "n": "ADMINISTRATIVE ASSISTANT I",
+   "n": "Administrative Assistant I",
    "c": "1507",
-   "h": "?q=ADMINISTRATIVE%20ASSISTANT%20I"
+   "h": "?job=1507"
   },
   {
    "k": "Job class",
-   "n": "ADMINISTRATIVE ASSISTANT II",
+   "n": "Administrative Assistant II",
    "c": "1506",
-   "h": "?q=ADMINISTRATIVE%20ASSISTANT%20II"
+   "h": "?job=1506"
   },
   {
    "k": "Job class",
-   "n": "ADMINISTRATIVE ASSISTANT III",
+   "n": "Administrative Assistant III",
    "c": "1502",
-   "h": "?q=ADMINISTRATIVE%20ASSISTANT%20III"
+   "h": "?job=1502"
   },
   {
    "k": "Job class",
-   "n": "ADMINISTRATIVE ASST I CONF",
+   "n": "Administrative Asst I Conf",
    "c": "1508",
-   "h": "?q=ADMINISTRATIVE%20ASST%20I%20CONF"
+   "h": "?job=1508"
   },
   {
    "k": "Job class",
-   "n": "ADMINISTRATIVE SECRETARY LEGAL",
+   "n": "Administrative Secretary Legal",
    "c": "1501",
-   "h": "?q=ADMINISTRATIVE%20SECRETARY%20LEGAL"
+   "h": "?job=1501"
   },
   {
    "k": "Job class",
-   "n": "ADULT OFFENDER WORK PROG COORD",
+   "n": "Adult Offender Work Prog Coord",
    "c": "1281",
-   "h": "?q=ADULT%20OFFENDER%20WORK%20PROG%20COORD"
+   "h": "?job=1281"
   },
   {
    "k": "Job class",
-   "n": "ADVANCED SYSTEMS ENGINEER",
+   "n": "Advanced Systems Engineer",
    "c": "0962",
-   "h": "?q=ADVANCED%20SYSTEMS%20ENGINEER"
+   "h": "?job=0962"
   },
   {
    "k": "Job class",
-   "n": "AG COMM/DIRECTOR OF W&M",
+   "n": "Ag Comm/Director of W&M",
    "c": "0241",
-   "h": "?q=AG%20COMM%2FDIRECTOR%20OF%20W%26M"
+   "h": "?job=0241"
   },
   {
    "k": "Job class",
-   "n": "AG W&M INSPECTOR I",
+   "n": "Ag W&M Inspector I",
    "c": "0826",
-   "h": "?q=AG%20W%26M%20INSPECTOR%20I"
+   "h": "?job=0826"
   },
   {
    "k": "Job class",
-   "n": "AG W&M INSPECTOR II",
+   "n": "Ag W&M Inspector II",
    "c": "0827",
-   "h": "?q=AG%20W%26M%20INSPECTOR%20II"
+   "h": "?job=0827"
   },
   {
    "k": "Job class",
-   "n": "AG W&M INSPECTOR III",
+   "n": "Ag W&M Inspector III",
    "c": "0828",
-   "h": "?q=AG%20W%26M%20INSPECTOR%20III"
+   "h": "?job=0828"
   },
   {
    "k": "Job class",
-   "n": "AG W&M INSPECTOR TRAINEE",
+   "n": "Ag W&M Inspector Trainee",
    "c": "0825",
-   "h": "?q=AG%20W%26M%20INSPECTOR%20TRAINEE"
+   "h": "?job=0825"
   },
   {
    "k": "Job class",
-   "n": "AIRPORT ATTENDANT",
+   "n": "Airport Attendant",
    "c": "1169",
-   "h": "?q=AIRPORT%20ATTENDANT"
+   "h": "?job=1169"
   },
   {
    "k": "Job class",
-   "n": "AIRPORT MANAGER",
+   "n": "Airport Manager",
    "c": "1168",
-   "h": "?q=AIRPORT%20MANAGER"
+   "h": "?job=1168"
   },
   {
    "k": "Job class",
-   "n": "APPRAISER AIDE",
+   "n": "Appraiser Aide",
    "c": "0423",
-   "h": "?q=APPRAISER%20AIDE"
+   "h": "?job=0423"
   },
   {
    "k": "Job class",
-   "n": "APPRAISER I",
+   "n": "Appraiser I",
    "c": "035A",
-   "h": "?q=APPRAISER%20I"
+   "h": "?job=035A"
   },
   {
    "k": "Job class",
-   "n": "APPRAISER II",
+   "n": "Appraiser II",
    "c": "0358",
-   "h": "?q=APPRAISER%20II"
+   "h": "?job=0358"
   },
   {
    "k": "Job class",
-   "n": "APPRAISER III",
+   "n": "Appraiser III",
    "c": "0357",
-   "h": "?q=APPRAISER%20III"
+   "h": "?job=0357"
   },
   {
    "k": "Job class",
-   "n": "ARCC SYSTEMS COORDINATOR",
+   "n": "ARCC Systems Coordinator",
    "c": "0349",
-   "h": "?q=ARCC%20SYSTEMS%20COORDINATOR"
+   "h": "?job=0349"
   },
   {
    "k": "Job class",
-   "n": "ASSESS RECORD CNTY CLK TECH I",
+   "n": "Assess Record Cnty Clk Tech I",
    "c": "034A",
-   "h": "?q=ASSESS%20RECORD%20CNTY%20CLK%20TECH%20I"
+   "h": "?job=034A"
   },
   {
    "k": "Job class",
-   "n": "ASSESS RECORD CNTY CLK TECH II",
+   "n": "Assess Record Cnty Clk Tech II",
    "c": "0344",
-   "h": "?q=ASSESS%20RECORD%20CNTY%20CLK%20TECH%20II"
+   "h": "?job=0344"
   },
   {
    "k": "Job class",
-   "n": "ASSESS RECORDING SUPERVISOR",
+   "n": "Assess Recording Supervisor",
    "c": "0345",
-   "h": "?q=ASSESS%20RECORDING%20SUPERVISOR"
+   "h": "?job=0345"
   },
   {
    "k": "Job class",
-   "n": "ASSESSOR-RECORDER-COUNTY CLERK",
+   "n": "Assessor-Recorder-County Clerk",
    "c": "0104",
-   "h": "?q=ASSESSOR-RECORDER-COUNTY%20CLERK"
+   "h": "?job=0104"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT AG COMM/ASST DIR W&M",
+   "n": "Assistant Ag Comm/Asst Dir W&M",
    "c": "0240",
-   "h": "?q=ASSISTANT%20AG%20COMM%2FASST%20DIR%20W%26M"
+   "h": "?job=0240"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT ASSESS-REC-CNTY CLK",
+   "n": "Assistant Assess-Rec-Cnty Clk",
    "c": "0105",
-   "h": "?q=ASSISTANT%20ASSESS-REC-CNTY%20CLK"
+   "h": "?job=0105"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT ASSESSOR-VALUATION",
+   "n": "Assistant Assessor-Valuation",
    "c": "0106",
-   "h": "?q=ASSISTANT%20ASSESSOR-VALUATION"
+   "h": "?job=0106"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT BUILDING OFFICIAL",
+   "n": "Assistant Building Official",
    "c": "0817",
-   "h": "?q=ASSISTANT%20BUILDING%20OFFICIAL"
+   "h": "?job=0817"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT CLERK TO BOS",
+   "n": "Assistant Clerk to BOS",
    "c": "1522",
-   "h": "?q=ASSISTANT%20CLERK%20TO%20BOS"
+   "h": "?job=1522"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT COUNTY COUNSEL",
+   "n": "Assistant County Counsel",
    "c": "0210",
-   "h": "?q=ASSISTANT%20COUNTY%20COUNSEL"
+   "h": "?job=0210"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT DISTRICT ATTORNEY",
+   "n": "Assistant District Attorney",
    "c": "0121",
-   "h": "?q=ASSISTANT%20DISTRICT%20ATTORNEY"
+   "h": "?job=0121"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT FOH MANAGER",
+   "n": "Assistant FOH Manager",
    "c": "1189",
-   "h": "?q=ASSISTANT%20FOH%20MANAGER"
+   "h": "?job=1189"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT HARBORMASTER",
+   "n": "Assistant Harbormaster",
    "c": "1171",
-   "h": "?q=ASSISTANT%20HARBORMASTER"
+   "h": "?job=1171"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT LANDSCAPE DESIGNER",
+   "n": "Assistant Landscape Designer",
    "c": "0622",
-   "h": "?q=ASSISTANT%20LANDSCAPE%20DESIGNER"
+   "h": "?job=0622"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT OPEN SPACE PLANNER",
+   "n": "Assistant Open Space Planner",
    "c": "0597",
-   "h": "?q=ASSISTANT%20OPEN%20SPACE%20PLANNER"
+   "h": "?job=0597"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT PLANNER",
+   "n": "Assistant Planner",
    "c": "060A",
-   "h": "?q=ASSISTANT%20PLANNER"
+   "h": "?job=060A"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT PUBLIC DEFENDER",
+   "n": "Assistant Public Defender",
    "c": "0214",
-   "h": "?q=ASSISTANT%20PUBLIC%20DEFENDER"
+   "h": "?job=0214"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT REGISTRAR OF VOTERS",
+   "n": "Assistant Registrar of Voters",
    "c": "0133",
-   "h": "?q=ASSISTANT%20REGISTRAR%20OF%20VOTERS"
+   "h": "?job=0133"
   },
   {
    "k": "Job class",
-   "n": "ASSISTANT RETIREMENT ADMIN",
+   "n": "Assistant Retirement Admin",
    "c": "0254",
-   "h": "?q=ASSISTANT%20RETIREMENT%20ADMIN"
+   "h": "?job=0254"
   },
   {
    "k": "Job class",
-   "n": "ASSOCIATE ARCHITECT",
+   "n": "Associate Architect",
    "c": "0640",
-   "h": "?q=ASSOCIATE%20ARCHITECT"
+   "h": "?job=0640"
   },
   {
    "k": "Job class",
-   "n": "ASST CHIEF FISCAL OFFICER H&HS",
+   "n": "Asst Chief Fiscal Officer H&HS",
    "c": "1406",
-   "h": "?q=ASST%20CHIEF%20FISCAL%20OFFICER%20H%26HS"
+   "h": "?job=1406"
   },
   {
    "k": "Job class",
-   "n": "ASST CHIEF PROBATION OFFICER",
+   "n": "Asst Chief Probation Officer",
    "c": "0217",
-   "h": "?q=ASST%20CHIEF%20PROBATION%20OFFICER"
+   "h": "?job=0217"
   },
   {
    "k": "Job class",
-   "n": "ASST COMM DISPATCH MANAGER",
+   "n": "Asst Comm Dispatch Manager",
    "c": "0898",
-   "h": "?q=ASST%20COMM%20DISPATCH%20MANAGER"
+   "h": "?job=0898"
   },
   {
    "k": "Job class",
-   "n": "ASST COUNTY EXECUTIVE",
+   "n": "Asst County Executive",
    "c": "0202",
-   "h": "?q=ASST%20COUNTY%20EXECUTIVE"
+   "h": "?job=0202"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR CHILD SUPPORT",
+   "n": "Asst Director Child Support",
    "c": "0116",
-   "h": "?q=ASST%20DIRECTOR%20CHILD%20SUPPORT"
+   "h": "?job=0116"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR COMMUNITY DEV",
+   "n": "Asst Director Community Dev",
    "c": "0114",
-   "h": "?q=ASST%20DIRECTOR%20COMMUNITY%20DEV"
+   "h": "?job=0114"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR FINANCE",
+   "n": "Asst Director Finance",
    "c": "0144",
-   "h": "?q=ASST%20DIRECTOR%20FINANCE"
+   "h": "?job=0144"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR H&HS BHRS",
+   "n": "Asst Director H&HS BHRS",
    "c": "0265",
-   "h": "?q=ASST%20DIRECTOR%20H%26HS%20BHRS"
+   "h": "?job=0265"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR H&HS PUBLIC HLTH",
+   "n": "Asst Director H&HS Public Hlth",
    "c": "0244",
-   "h": "?q=ASST%20DIRECTOR%20H%26HS%20PUBLIC%20HLTH"
+   "h": "?job=0244"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR H&HS SOCIAL SVCS",
+   "n": "Asst Director H&HS Social Svcs",
    "c": "0237",
-   "h": "?q=ASST%20DIRECTOR%20H%26HS%20SOCIAL%20SVCS"
+   "h": "?job=0237"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR HUMAN RESOURCES",
+   "n": "Asst Director Human Resources",
    "c": "0209",
-   "h": "?q=ASST%20DIRECTOR%20HUMAN%20RESOURCES"
+   "h": "?job=0209"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR IST",
+   "n": "Asst Director IST",
    "c": "0212",
-   "h": "?q=ASST%20DIRECTOR%20IST"
+   "h": "?job=0212"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR LIBRARY PUB SVCS",
+   "n": "Asst Director Library Pub Svcs",
    "c": "0251",
-   "h": "?q=ASST%20DIRECTOR%20LIBRARY%20PUB%20SVCS"
+   "h": "?job=0251"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR LIBRARY SUP SVCS",
+   "n": "Asst Director Library Sup Svcs",
    "c": "0222",
-   "h": "?q=ASST%20DIRECTOR%20LIBRARY%20SUP%20SVCS"
+   "h": "?job=0222"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR PARKS OPEN SPACE",
+   "n": "Asst Director Parks Open Space",
    "c": "0257",
-   "h": "?q=ASST%20DIRECTOR%20PARKS%20OPEN%20SPACE"
+   "h": "?job=0257"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR PUB WORKS BUS SV",
+   "n": "Asst Director Pub Works Bus Sv",
    "c": "0233",
-   "h": "?q=ASST%20DIRECTOR%20PUB%20WORKS%20BUS%20SV"
+   "h": "?job=0233"
   },
   {
    "k": "Job class",
-   "n": "ASST DIRECTOR PUB WORKS ENGG",
+   "n": "Asst Director Pub Works Engg",
    "c": "0230",
-   "h": "?q=ASST%20DIRECTOR%20PUB%20WORKS%20ENGG"
+   "h": "?job=0230"
   },
   {
    "k": "Job class",
-   "n": "ASST EMERGENCY SVCS MANAGER",
+   "n": "Asst Emergency Svcs Manager",
    "c": "1021",
-   "h": "?q=ASST%20EMERGENCY%20SVCS%20MANAGER"
+   "h": "?job=1021"
   },
   {
    "k": "Job class",
-   "n": "ASST TO THE COUNTY EXEC",
+   "n": "Asst to the County Exec",
    "c": "1509",
-   "h": "?q=ASST%20TO%20THE%20COUNTY%20EXEC"
+   "h": "?job=1509"
   },
   {
    "k": "Job class",
-   "n": "AUDIT MANAGER",
+   "n": "Audit Manager",
    "c": "0372",
-   "h": "?q=AUDIT%20MANAGER"
+   "h": "?job=0372"
   },
   {
    "k": "Job class",
-   "n": "AUDITOR APPRAISER I",
+   "n": "Auditor Appraiser I",
    "c": "036A",
-   "h": "?q=AUDITOR%20APPRAISER%20I"
+   "h": "?job=036A"
   },
   {
    "k": "Job class",
-   "n": "AUDITOR APPRAISER II",
+   "n": "Auditor Appraiser II",
    "c": "0360",
-   "h": "?q=AUDITOR%20APPRAISER%20II"
+   "h": "?job=0360"
   },
   {
    "k": "Job class",
-   "n": "AUDITOR I",
+   "n": "Auditor I",
    "c": "037B",
-   "h": "?q=AUDITOR%20I"
+   "h": "?job=037B"
   },
   {
    "k": "Job class",
-   "n": "AUDITOR II",
+   "n": "Auditor II",
    "c": "0375",
-   "h": "?q=AUDITOR%20II"
+   "h": "?job=0375"
   },
   {
    "k": "Job class",
-   "n": "BEHAVIORAL HEALTH CARE ASST",
+   "n": "Behavioral Health Care Asst",
    "c": "0993",
-   "h": "?q=BEHAVIORAL%20HEALTH%20CARE%20ASST"
+   "h": "?job=0993"
   },
   {
    "k": "Job class",
-   "n": "BEHAVIORAL HEALTH PRAC",
+   "n": "Behavioral Health Prac",
    "c": "1089",
-   "h": "?q=BEHAVIORAL%20HEALTH%20PRAC"
+   "h": "?job=1089"
   },
   {
    "k": "Job class",
-   "n": "BEHAVIORAL HEALTH PRAC BIL",
+   "n": "Behavioral Health Prac Bil",
    "c": "1090",
-   "h": "?q=BEHAVIORAL%20HEALTH%20PRAC%20BIL"
+   "h": "?job=1090"
   },
   {
    "k": "Job class",
-   "n": "BHRS DIVISION DIRECTOR",
+   "n": "BHRS Division Director",
    "c": "0272",
-   "h": "?q=BHRS%20DIVISION%20DIRECTOR"
+   "h": "?job=0272"
   },
   {
    "k": "Job class",
-   "n": "BHRS PEER COUNSELOR I",
+   "n": "BHRS Peer Counselor I",
    "c": "099A",
-   "h": "?q=BHRS%20PEER%20COUNSELOR%20I"
+   "h": "?job=099A"
   },
   {
    "k": "Job class",
-   "n": "BHRS PEER COUNSELOR II",
+   "n": "BHRS Peer Counselor II",
    "c": "0995",
-   "h": "?q=BHRS%20PEER%20COUNSELOR%20II"
+   "h": "?job=0995"
   },
   {
    "k": "Job class",
-   "n": "BHRS PEER PROGRAM COORDINATOR",
+   "n": "BHRS Peer Program Coordinator",
    "c": "0428",
-   "h": "?q=BHRS%20PEER%20PROGRAM%20COORDINATOR"
+   "h": "?job=0428"
   },
   {
    "k": "Job class",
-   "n": "BHRS PROGRAM MANAGER",
+   "n": "BHRS Program Manager",
    "c": "0271",
-   "h": "?q=BHRS%20PROGRAM%20MANAGER"
+   "h": "?job=0271"
   },
   {
    "k": "Job class",
-   "n": "BHRS UNIT SUPERVISOR",
+   "n": "BHRS Unit Supervisor",
    "c": "0277",
-   "h": "?q=BHRS%20UNIT%20SUPERVISOR"
+   "h": "?job=0277"
   },
   {
    "k": "Job class",
-   "n": "BOARD AIDE",
+   "n": "Board Aide",
    "c": "1523",
-   "h": "?q=BOARD%20AIDE"
+   "h": "?job=1523"
   },
   {
    "k": "Job class",
-   "n": "BOX OFFICE ASSISTANT",
+   "n": "Box Office Assistant",
    "c": "1191",
-   "h": "?q=BOX%20OFFICE%20ASSISTANT"
+   "h": "?job=1191"
   },
   {
    "k": "Job class",
-   "n": "BOX OFFICE COORDINATOR",
+   "n": "Box Office Coordinator",
    "c": "1192",
-   "h": "?q=BOX%20OFFICE%20COORDINATOR"
+   "h": "?job=1192"
   },
   {
    "k": "Job class",
-   "n": "BUDGET DIRECTOR",
+   "n": "Budget Director",
    "c": "0303",
-   "h": "?q=BUDGET%20DIRECTOR"
+   "h": "?job=0303"
   },
   {
    "k": "Job class",
-   "n": "BUILD MAINTENANCE SUPERVISOR",
+   "n": "Build Maintenance Supervisor",
    "c": "1123",
-   "h": "?q=BUILD%20MAINTENANCE%20SUPERVISOR"
+   "h": "?job=1123"
   },
   {
    "k": "Job class",
-   "n": "BUILDING & MAINTENANCE MANAGER",
+   "n": "Building & Maintenance Manager",
    "c": "1129",
-   "h": "?q=BUILDING%20%26%20MAINTENANCE%20MANAGER"
+   "h": "?job=1129"
   },
   {
    "k": "Job class",
-   "n": "BUILDING INSPECTION SUPERVISOR",
+   "n": "Building Inspection Supervisor",
    "c": "0810",
-   "h": "?q=BUILDING%20INSPECTION%20SUPERVISOR"
+   "h": "?job=0810"
   },
   {
    "k": "Job class",
-   "n": "BUILDING INSPECTOR I",
+   "n": "Building Inspector I",
    "c": "081A",
-   "h": "?q=BUILDING%20INSPECTOR%20I"
+   "h": "?job=081A"
   },
   {
    "k": "Job class",
-   "n": "BUILDING INSPECTOR II",
+   "n": "Building Inspector II",
    "c": "0814",
-   "h": "?q=BUILDING%20INSPECTOR%20II"
+   "h": "?job=0814"
   },
   {
    "k": "Job class",
-   "n": "BUILDING MAINTENANCE WRK I",
+   "n": "Building Maintenance Wrk I",
    "c": "113A",
-   "h": "?q=BUILDING%20MAINTENANCE%20WRK%20I"
+   "h": "?job=113A"
   },
   {
    "k": "Job class",
-   "n": "BUILDING MAINTENANCE WRK II",
+   "n": "Building Maintenance Wrk II",
    "c": "1133",
-   "h": "?q=BUILDING%20MAINTENANCE%20WRK%20II"
+   "h": "?job=1133"
   },
   {
    "k": "Job class",
-   "n": "BUILDING MAINTENANCE WRK III",
+   "n": "Building Maintenance Wrk III",
    "c": "1138",
-   "h": "?q=BUILDING%20MAINTENANCE%20WRK%20III"
+   "h": "?job=1138"
   },
   {
    "k": "Job class",
-   "n": "BUILDING MAINTENANCE WRK TRAIN",
+   "n": "Building Maintenance Wrk Train",
    "c": "117T",
-   "h": "?q=BUILDING%20MAINTENANCE%20WRK%20TRAIN"
+   "h": "?job=117T"
   },
   {
    "k": "Job class",
-   "n": "BUILDING PERMIT TECHNICIAN I",
+   "n": "Building Permit Technician I",
    "c": "083A",
-   "h": "?q=BUILDING%20PERMIT%20TECHNICIAN%20I"
+   "h": "?job=083A"
   },
   {
    "k": "Job class",
-   "n": "BUILDING PERMIT TECHNICIAN II",
+   "n": "Building Permit Technician II",
    "c": "0833",
-   "h": "?q=BUILDING%20PERMIT%20TECHNICIAN%20II"
+   "h": "?job=0833"
   },
   {
    "k": "Job class",
-   "n": "BUILDING PLANS EXAMINER",
+   "n": "Building Plans Examiner",
    "c": "0605",
-   "h": "?q=BUILDING%20PLANS%20EXAMINER"
+   "h": "?job=0605"
   },
   {
    "k": "Job class",
-   "n": "BUSINESS SYSTEMS ANALYST",
+   "n": "Business Systems Analyst",
    "c": "0339",
-   "h": "?q=BUSINESS%20SYSTEMS%20ANALYST"
+   "h": "?job=0339"
   },
   {
    "k": "Job class",
-   "n": "BUSINESS/ERP SYSTEMS ANALYST",
+   "n": "Business/ERP Systems Analyst",
    "c": "0340",
-   "h": "?q=BUSINESS%2FERP%20SYSTEMS%20ANALYST"
+   "h": "?job=0340"
   },
   {
    "k": "Job class",
-   "n": "C&M SERVICES COORDINATOR",
+   "n": "C&M Services Coordinator",
    "c": "1274",
-   "h": "?q=C%26M%20SERVICES%20COORDINATOR"
+   "h": "?job=1274"
   },
   {
    "k": "Job class",
-   "n": "CADASTRAL MAPPING TECHNICAN I",
+   "n": "Cadastral Mapping Technican I",
    "c": "061A",
-   "h": "?q=CADASTRAL%20MAPPING%20TECHNICAN%20I"
+   "h": "?job=061A"
   },
   {
    "k": "Job class",
-   "n": "CADASTRAL MAPPING TECHNICAN II",
+   "n": "Cadastral Mapping Technican II",
    "c": "0619",
-   "h": "?q=CADASTRAL%20MAPPING%20TECHNICAN%20II"
+   "h": "?job=0619"
   },
   {
    "k": "Job class",
-   "n": "CAP PLANNING & PROJ MGR I",
+   "n": "Cap Planning & Proj Mgr I",
    "c": "0643",
-   "h": "?q=CAP%20PLANNING%20%26%20PROJ%20MGR%20I"
+   "h": "?job=0643"
   },
   {
    "k": "Job class",
-   "n": "CAP PLANNING & PROJ MGR II",
+   "n": "Cap Planning & Proj Mgr II",
    "c": "0642",
-   "h": "?q=CAP%20PLANNING%20%26%20PROJ%20MGR%20II"
+   "h": "?job=0642"
   },
   {
    "k": "Job class",
-   "n": "CAP PLANNING & PROJ MGR III",
+   "n": "Cap Planning & Proj Mgr III",
    "c": "0639",
-   "h": "?q=CAP%20PLANNING%20%26%20PROJ%20MGR%20III"
+   "h": "?job=0639"
   },
   {
    "k": "Job class",
-   "n": "CAPITAL IMPROVEMENT PROG MGR",
+   "n": "Capital Improvement Prog Mgr",
    "c": "0644",
-   "h": "?q=CAPITAL%20IMPROVEMENT%20PROG%20MGR"
+   "h": "?job=0644"
   },
   {
    "k": "Job class",
-   "n": "CHIEF ASSISTANT DIRECTOR DPW",
+   "n": "Chief Assistant Director DPW",
    "c": "0260",
-   "h": "?q=CHIEF%20ASSISTANT%20DIRECTOR%20DPW"
+   "h": "?job=0260"
   },
   {
    "k": "Job class",
-   "n": "CHIEF ASSISTANT DIRECTOR H&HS",
+   "n": "Chief Assistant Director H&HS",
    "c": "0236",
-   "h": "?q=CHIEF%20ASSISTANT%20DIRECTOR%20H%26HS"
+   "h": "?job=0236"
   },
   {
    "k": "Job class",
-   "n": "CHIEF ASSISTANT DIRECTOR IST",
+   "n": "Chief Assistant Director IST",
    "c": "0226",
-   "h": "?q=CHIEF%20ASSISTANT%20DIRECTOR%20IST"
+   "h": "?job=0226"
   },
   {
    "k": "Job class",
-   "n": "CHIEF DA INVESTIGATOR",
+   "n": "Chief DA Investigator",
    "c": "0517",
-   "h": "?q=CHIEF%20DA%20INVESTIGATOR"
+   "h": "?job=0517"
   },
   {
    "k": "Job class",
-   "n": "CHIEF DEPUTY CORONER",
+   "n": "Chief Deputy Coroner",
    "c": "0514",
-   "h": "?q=CHIEF%20DEPUTY%20CORONER"
+   "h": "?job=0514"
   },
   {
    "k": "Job class",
-   "n": "CHIEF DEPUTY COUNTY COUNSEL",
+   "n": "Chief Deputy County Counsel",
    "c": "0534",
-   "h": "?q=CHIEF%20DEPUTY%20COUNTY%20COUNSEL"
+   "h": "?job=0534"
   },
   {
    "k": "Job class",
-   "n": "CHIEF DEPUTY DISTRICT ATTORNEY",
+   "n": "Chief Deputy District Attorney",
    "c": "0520",
-   "h": "?q=CHIEF%20DEPUTY%20DISTRICT%20ATTORNEY"
+   "h": "?job=0520"
   },
   {
    "k": "Job class",
-   "n": "CHIEF DEPUTY PUBLIC ADMIN",
+   "n": "Chief Deputy Public Admin",
    "c": "0526",
-   "h": "?q=CHIEF%20DEPUTY%20PUBLIC%20ADMIN"
+   "h": "?job=0526"
   },
   {
    "k": "Job class",
-   "n": "CHIEF DEPUTY PUBLIC DEFENDER",
+   "n": "Chief Deputy Public Defender",
    "c": "0501",
-   "h": "?q=CHIEF%20DEPUTY%20PUBLIC%20DEFENDER"
+   "h": "?job=0501"
   },
   {
    "k": "Job class",
-   "n": "CHIEF DEPUTY RECORDER-CTY CLRK",
+   "n": "Chief Deputy Recorder-Cty Clrk",
    "c": "0348",
-   "h": "?q=CHIEF%20DEPUTY%20RECORDER-CTY%20CLRK"
+   "h": "?job=0348"
   },
   {
    "k": "Job class",
-   "n": "CHIEF FINANCIAL OFFICER MCERA",
+   "n": "Chief Financial Officer MCERA",
    "c": "0270",
-   "h": "?q=CHIEF%20FINANCIAL%20OFFICER%20MCERA"
+   "h": "?job=0270"
   },
   {
    "k": "Job class",
-   "n": "CHIEF FISCAL OFFICER H&HS",
+   "n": "Chief Fiscal Officer H&HS",
    "c": "1400",
-   "h": "?q=CHIEF%20FISCAL%20OFFICER%20H%26HS"
+   "h": "?job=1400"
   },
   {
    "k": "Job class",
-   "n": "CHIEF INFO SECURITY OFFICER",
+   "n": "Chief Info Security Officer",
    "c": "0970",
-   "h": "?q=CHIEF%20INFO%20SECURITY%20OFFICER"
+   "h": "?job=0970"
   },
   {
    "k": "Job class",
-   "n": "CHIEF INFORMATION OFFICER",
+   "n": "Chief Information Officer",
    "c": "0224",
-   "h": "?q=CHIEF%20INFORMATION%20OFFICER"
+   "h": "?job=0224"
   },
   {
    "k": "Job class",
-   "n": "CHIEF INVESTIGATOR SIU",
+   "n": "Chief Investigator SIU",
    "c": "1382",
-   "h": "?q=CHIEF%20INVESTIGATOR%20SIU"
+   "h": "?job=1382"
   },
   {
    "k": "Job class",
-   "n": "CHIEF NATURAL RES & SCIENCE",
+   "n": "Chief Natural Res & Science",
    "c": "0688",
-   "h": "?q=CHIEF%20NATURAL%20RES%20%26%20SCIENCE"
+   "h": "?job=0688"
   },
   {
    "k": "Job class",
-   "n": "CHIEF OF ADMIN SERVICES",
+   "n": "Chief of Admin Services",
    "c": "0119",
-   "h": "?q=CHIEF%20OF%20ADMIN%20SERVICES"
+   "h": "?job=0119"
   },
   {
    "k": "Job class",
-   "n": "CHIEF OF ASSESSMENT STANDARDS",
+   "n": "Chief of Assessment Standards",
    "c": "0347",
-   "h": "?q=CHIEF%20OF%20ASSESSMENT%20STANDARDS"
+   "h": "?job=0347"
   },
   {
    "k": "Job class",
-   "n": "CHIEF OF INSPECTIONS",
+   "n": "Chief of Inspections",
    "c": "0637",
-   "h": "?q=CHIEF%20OF%20INSPECTIONS"
+   "h": "?job=0637"
   },
   {
    "k": "Job class",
-   "n": "CHIEF PARK RANGER",
+   "n": "Chief Park Ranger",
    "c": "1155",
-   "h": "?q=CHIEF%20PARK%20RANGER"
+   "h": "?job=1155"
   },
   {
    "k": "Job class",
-   "n": "CHIEF PROBATION OFFICER",
+   "n": "Chief Probation Officer",
    "c": "0216",
-   "h": "?q=CHIEF%20PROBATION%20OFFICER"
+   "h": "?job=0216"
   },
   {
    "k": "Job class",
-   "n": "CHIEF PUBLIC DEF INVESTIGATOR",
+   "n": "Chief Public Def Investigator",
    "c": "0511",
-   "h": "?q=CHIEF%20PUBLIC%20DEF%20INVESTIGATOR"
+   "h": "?job=0511"
   },
   {
    "k": "Job class",
-   "n": "CHIEF THERAPIST",
+   "n": "Chief Therapist",
    "c": "1016",
-   "h": "?q=CHIEF%20THERAPIST"
+   "h": "?job=1016"
   },
   {
    "k": "Job class",
-   "n": "CHILD SUPPORT OFFICER I",
+   "n": "Child Support Officer I",
    "c": "135A",
-   "h": "?q=CHILD%20SUPPORT%20OFFICER%20I"
+   "h": "?job=135A"
   },
   {
    "k": "Job class",
-   "n": "CHILD SUPPORT OFFICER I BIL",
+   "n": "Child Support Officer I Bil",
    "c": "135B",
-   "h": "?q=CHILD%20SUPPORT%20OFFICER%20I%20BIL"
+   "h": "?job=135B"
   },
   {
    "k": "Job class",
-   "n": "CHILD SUPPORT OFFICER II",
+   "n": "Child Support Officer II",
    "c": "1355",
-   "h": "?q=CHILD%20SUPPORT%20OFFICER%20II"
+   "h": "?job=1355"
   },
   {
    "k": "Job class",
-   "n": "CHILD SUPPORT OFFICER II BIL",
+   "n": "Child Support Officer II Bil",
    "c": "1354",
-   "h": "?q=CHILD%20SUPPORT%20OFFICER%20II%20BIL"
+   "h": "?job=1354"
   },
   {
    "k": "Job class",
-   "n": "CHILD SUPPORT OFFICER III",
+   "n": "Child Support Officer III",
    "c": "1356",
-   "h": "?q=CHILD%20SUPPORT%20OFFICER%20III"
+   "h": "?job=1356"
   },
   {
    "k": "Job class",
-   "n": "CHILD WELFARE WORKER I",
+   "n": "Child Welfare Worker I",
    "c": "1242",
-   "h": "?q=CHILD%20WELFARE%20WORKER%20I"
+   "h": "?job=1242"
   },
   {
    "k": "Job class",
-   "n": "CHILD WELFARE WORKER I BIL",
+   "n": "Child Welfare Worker I Bil",
    "c": "1244",
-   "h": "?q=CHILD%20WELFARE%20WORKER%20I%20BIL"
+   "h": "?job=1244"
   },
   {
    "k": "Job class",
-   "n": "CHILD WELFARE WORKER II",
+   "n": "Child Welfare Worker II",
    "c": "1243",
-   "h": "?q=CHILD%20WELFARE%20WORKER%20II"
+   "h": "?job=1243"
   },
   {
    "k": "Job class",
-   "n": "CHILD WELFARE WORKER II BIL",
+   "n": "Child Welfare Worker II Bil",
    "c": "1246",
-   "h": "?q=CHILD%20WELFARE%20WORKER%20II%20BIL"
+   "h": "?job=1246"
   },
   {
    "k": "Job class",
-   "n": "CIVIL ENGINEER",
+   "n": "Civil Engineer",
    "c": "0626",
-   "h": "?q=CIVIL%20ENGINEER"
+   "h": "?job=0626"
   },
   {
    "k": "Job class",
-   "n": "CIVIL LEGAL SPECIALIST",
+   "n": "Civil Legal Specialist",
    "c": "1357",
-   "h": "?q=CIVIL%20LEGAL%20SPECIALIST"
+   "h": "?job=1357"
   },
   {
    "k": "Job class",
-   "n": "CLINIC REGISTERED NURSE I",
+   "n": "Clinic Registered Nurse I",
    "c": "101A",
-   "h": "?q=CLINIC%20REGISTERED%20NURSE%20I"
+   "h": "?job=101A"
   },
   {
    "k": "Job class",
-   "n": "CLINIC REGISTERED NURSE I BIL",
+   "n": "Clinic Registered Nurse I Bil",
    "c": "103A",
-   "h": "?q=CLINIC%20REGISTERED%20NURSE%20I%20BIL"
+   "h": "?job=103A"
   },
   {
    "k": "Job class",
-   "n": "CLINIC REGISTERED NURSE II",
+   "n": "Clinic Registered Nurse II",
    "c": "1010",
-   "h": "?q=CLINIC%20REGISTERED%20NURSE%20II"
+   "h": "?job=1010"
   },
   {
    "k": "Job class",
-   "n": "CLINIC REGISTERED NURSE II BIL",
+   "n": "Clinic Registered Nurse II Bil",
    "c": "1036",
-   "h": "?q=CLINIC%20REGISTERED%20NURSE%20II%20BIL"
+   "h": "?job=1036"
   },
   {
    "k": "Job class",
-   "n": "CLINICAL PSYCHOLOGIST I",
+   "n": "Clinical Psychologist I",
    "c": "108A",
-   "h": "?q=CLINICAL%20PSYCHOLOGIST%20I"
+   "h": "?job=108A"
   },
   {
    "k": "Job class",
-   "n": "CLINICAL PSYCHOLOGIST I BIL",
+   "n": "Clinical Psychologist I Bil",
    "c": "108B",
-   "h": "?q=CLINICAL%20PSYCHOLOGIST%20I%20BIL"
+   "h": "?job=108B"
   },
   {
    "k": "Job class",
-   "n": "CLINICAL PSYCHOLOGIST II",
+   "n": "Clinical Psychologist II",
    "c": "1083",
-   "h": "?q=CLINICAL%20PSYCHOLOGIST%20II"
+   "h": "?job=1083"
   },
   {
    "k": "Job class",
-   "n": "CLINICAL PSYCHOLOGIST II BIL",
+   "n": "Clinical Psychologist II Bil",
    "c": "1088",
-   "h": "?q=CLINICAL%20PSYCHOLOGIST%20II%20BIL"
+   "h": "?job=1088"
   },
   {
    "k": "Job class",
-   "n": "CODE COMPLIANCE SPECIALIST I",
+   "n": "Code Compliance Specialist I",
    "c": "068A",
-   "h": "?q=CODE%20COMPLIANCE%20SPECIALIST%20I"
+   "h": "?job=068A"
   },
   {
    "k": "Job class",
-   "n": "CODE COMPLIANCE SPECIALIST II",
+   "n": "Code Compliance Specialist II",
    "c": "0681",
-   "h": "?q=CODE%20COMPLIANCE%20SPECIALIST%20II"
+   "h": "?job=0681"
   },
   {
    "k": "Job class",
-   "n": "COLLECTIONS MANAGER",
+   "n": "Collections Manager",
    "c": "0332",
-   "h": "?q=COLLECTIONS%20MANAGER"
+   "h": "?job=0332"
   },
   {
    "k": "Job class",
-   "n": "COLLECTIONS OFFICER I",
+   "n": "Collections Officer I",
    "c": "033A",
-   "h": "?q=COLLECTIONS%20OFFICER%20I"
+   "h": "?job=033A"
   },
   {
    "k": "Job class",
-   "n": "COLLECTIONS OFFICER II",
+   "n": "Collections Officer II",
    "c": "0336",
-   "h": "?q=COLLECTIONS%20OFFICER%20II"
+   "h": "?job=0336"
   },
   {
    "k": "Job class",
-   "n": "COMM DISPATCH MANAGER",
+   "n": "Comm Dispatch Manager",
    "c": "0899",
-   "h": "?q=COMM%20DISPATCH%20MANAGER"
+   "h": "?job=0899"
   },
   {
    "k": "Job class",
-   "n": "COMM DISPATCHER",
+   "n": "Comm Dispatcher",
    "c": "0906",
-   "h": "?q=COMM%20DISPATCHER"
+   "h": "?job=0906"
   },
   {
    "k": "Job class",
-   "n": "COMM DISPATCHER TRAINEE",
+   "n": "Comm Dispatcher Trainee",
    "c": "090T",
-   "h": "?q=COMM%20DISPATCHER%20TRAINEE"
+   "h": "?job=090T"
   },
   {
    "k": "Job class",
-   "n": "COMMUNICATIONS DIRECTOR",
+   "n": "Communications Director",
    "c": "0296",
-   "h": "?q=COMMUNICATIONS%20DIRECTOR"
+   "h": "?job=0296"
   },
   {
    "k": "Job class",
-   "n": "COMMUNICATIONS MANAGER",
+   "n": "Communications Manager",
    "c": "0900",
-   "h": "?q=COMMUNICATIONS%20MANAGER"
+   "h": "?job=0900"
   },
   {
    "k": "Job class",
-   "n": "COMMUNICATIONS NETWORK ANALYST",
+   "n": "Communications Network Analyst",
    "c": "0912",
-   "h": "?q=COMMUNICATIONS%20NETWORK%20ANALYST"
+   "h": "?job=0912"
   },
   {
    "k": "Job class",
-   "n": "COMMUNICATIONS TECHNICIAN",
+   "n": "Communications Technician",
    "c": "0902",
-   "h": "?q=COMMUNICATIONS%20TECHNICIAN"
+   "h": "?job=0902"
   },
   {
    "k": "Job class",
-   "n": "COMMUNITY DEVELOPMENT TECH I",
+   "n": "Community Development Tech I",
    "c": "083B",
-   "h": "?q=COMMUNITY%20DEVELOPMENT%20TECH%20I"
+   "h": "?job=083B"
   },
   {
    "k": "Job class",
-   "n": "COMMUNITY DEVELOPMENT TECH II",
+   "n": "Community Development Tech II",
    "c": "0836",
-   "h": "?q=COMMUNITY%20DEVELOPMENT%20TECH%20II"
+   "h": "?job=0836"
   },
   {
    "k": "Job class",
-   "n": "COMMUNITY LIBRARY SPECIALIST",
+   "n": "Community Library Specialist",
    "c": "1370",
-   "h": "?q=COMMUNITY%20LIBRARY%20SPECIALIST"
+   "h": "?job=1370"
   },
   {
    "k": "Job class",
-   "n": "COMPLIANCE AND PRIVACY OFFICER",
+   "n": "Compliance and Privacy Officer",
    "c": "0341",
-   "h": "?q=COMPLIANCE%20AND%20PRIVACY%20OFFICER"
+   "h": "?job=0341"
   },
   {
    "k": "Job class",
-   "n": "COOK",
+   "n": "Cook",
    "c": "1147",
-   "h": "?q=COOK"
+   "h": "?job=1147"
   },
   {
    "k": "Job class",
-   "n": "CORONER FORENSIC TECHNICIAN",
+   "n": "Coroner Forensic Technician",
    "c": "0509",
-   "h": "?q=CORONER%20FORENSIC%20TECHNICIAN"
+   "h": "?job=0509"
   },
   {
    "k": "Job class",
-   "n": "CORONERS INVESTIGATOR",
+   "n": "Coroners Investigator",
    "c": "0515",
-   "h": "?q=CORONERS%20INVESTIGATOR"
+   "h": "?job=0515"
   },
   {
    "k": "Job class",
-   "n": "COUNTY ADMINISTRATOR",
+   "n": "County Administrator",
    "c": "0201",
-   "h": "?q=COUNTY%20ADMINISTRATOR"
+   "h": "?job=0201"
   },
   {
    "k": "Job class",
-   "n": "COUNTY COUNSEL",
+   "n": "County Counsel",
    "c": "0208",
-   "h": "?q=COUNTY%20COUNSEL"
+   "h": "?job=0208"
   },
   {
    "k": "Job class",
-   "n": "COUNTY COUNSEL I",
+   "n": "County Counsel I",
    "c": "254A",
-   "h": "?q=COUNTY%20COUNSEL%20I"
+   "h": "?job=254A"
   },
   {
    "k": "Job class",
-   "n": "COUNTY COUNSEL II",
+   "n": "County Counsel II",
    "c": "2542",
-   "h": "?q=COUNTY%20COUNSEL%20II"
+   "h": "?job=2542"
   },
   {
    "k": "Job class",
-   "n": "COUNTY COUNSEL III",
+   "n": "County Counsel III",
    "c": "2543",
-   "h": "?q=COUNTY%20COUNSEL%20III"
+   "h": "?job=2543"
   },
   {
    "k": "Job class",
-   "n": "COUNTY COUNSEL IV",
+   "n": "County Counsel IV",
    "c": "2544",
-   "h": "?q=COUNTY%20COUNSEL%20IV"
+   "h": "?job=2544"
   },
   {
    "k": "Job class",
-   "n": "COUNTY EXECUTIVE",
+   "n": "County Executive",
    "c": "0190",
-   "h": "?q=COUNTY%20EXECUTIVE"
+   "h": "?job=0190"
   },
   {
    "k": "Job class",
-   "n": "COUNTY PUBLIC HEALTH OFFICER",
+   "n": "County Public Health Officer",
    "c": "0242",
-   "h": "?q=COUNTY%20PUBLIC%20HEALTH%20OFFICER"
+   "h": "?job=0242"
   },
   {
    "k": "Job class",
-   "n": "COUNTY SERVICES WORKER I",
+   "n": "County Services Worker I",
    "c": "3007",
-   "h": "?q=COUNTY%20SERVICES%20WORKER%20I"
+   "h": "?job=3007"
   },
   {
    "k": "Job class",
-   "n": "COUNTY SERVICES WORKER II",
+   "n": "County Services Worker II",
    "c": "3008",
-   "h": "?q=COUNTY%20SERVICES%20WORKER%20II"
+   "h": "?job=3008"
   },
   {
    "k": "Job class",
-   "n": "COUNTY SUPERVISOR",
+   "n": "County Supervisor",
    "c": "0151",
-   "h": "?q=COUNTY%20SUPERVISOR"
+   "h": "?job=0151"
   },
   {
    "k": "Job class",
-   "n": "COUNTY TRAINEE",
+   "n": "County Trainee",
    "c": "2600",
-   "h": "?q=COUNTY%20TRAINEE"
+   "h": "?job=2600"
   },
   {
    "k": "Job class",
-   "n": "CRISIS SPECIALIST",
+   "n": "Crisis Specialist",
    "c": "1488",
-   "h": "?q=CRISIS%20SPECIALIST"
+   "h": "?job=1488"
   },
   {
    "k": "Job class",
-   "n": "CRISIS SPECIALIST III",
+   "n": "Crisis Specialist III",
    "c": "1485",
-   "h": "?q=CRISIS%20SPECIALIST%20III"
+   "h": "?job=1485"
   },
   {
    "k": "Job class",
-   "n": "CULTURAL SVCS TECHNICAL COORD",
+   "n": "Cultural Svcs Technical Coord",
    "c": "1199",
-   "h": "?q=CULTURAL%20SVCS%20TECHNICAL%20COORD"
+   "h": "?job=1199"
   },
   {
    "k": "Job class",
-   "n": "CUSTODIAL SUPERVISOR",
+   "n": "Custodial Supervisor",
    "c": "1139",
-   "h": "?q=CUSTODIAL%20SUPERVISOR"
+   "h": "?job=1139"
   },
   {
    "k": "Job class",
-   "n": "CUSTODIAN",
+   "n": "Custodian",
    "c": "1140",
-   "h": "?q=CUSTODIAN"
+   "h": "?job=1140"
   },
   {
    "k": "Job class",
-   "n": "DA ADMINISTRATOR",
+   "n": "DA Administrator",
    "c": "0122",
-   "h": "?q=DA%20ADMINISTRATOR"
+   "h": "?job=0122"
   },
   {
    "k": "Job class",
-   "n": "DENTAL HYGIENIST",
+   "n": "Dental Hygienist",
    "c": "1078",
-   "h": "?q=DENTAL%20HYGIENIST"
+   "h": "?job=1078"
   },
   {
    "k": "Job class",
-   "n": "DEP CHILD SUPPORT ATTORNEY I",
+   "n": "Dep Child Support Attorney I",
    "c": "255A",
-   "h": "?q=DEP%20CHILD%20SUPPORT%20ATTORNEY%20I"
+   "h": "?job=255A"
   },
   {
    "k": "Job class",
-   "n": "DEP CHILD SUPPORT ATTORNEY II",
+   "n": "Dep Child Support Attorney II",
    "c": "2552",
-   "h": "?q=DEP%20CHILD%20SUPPORT%20ATTORNEY%20II"
+   "h": "?job=2552"
   },
   {
    "k": "Job class",
-   "n": "DEP CHILD SUPPORT ATTORNEY III",
+   "n": "Dep Child Support Attorney III",
    "c": "2553",
-   "h": "?q=DEP%20CHILD%20SUPPORT%20ATTORNEY%20III"
+   "h": "?job=2553"
   },
   {
    "k": "Job class",
-   "n": "DEP CHILD SUPPORT ATTORNEY IV",
+   "n": "Dep Child Support Attorney IV",
    "c": "2554",
-   "h": "?q=DEP%20CHILD%20SUPPORT%20ATTORNEY%20IV"
+   "h": "?job=2554"
   },
   {
    "k": "Job class",
-   "n": "DEP DIRECTOR BUILDING & SAFETY",
+   "n": "Dep Director Building & Safety",
    "c": "0140",
-   "h": "?q=DEP%20DIRECTOR%20BUILDING%20%26%20SAFETY"
+   "h": "?job=0140"
   },
   {
    "k": "Job class",
-   "n": "DEP DIRECTOR CULTURAL SERVICES",
+   "n": "Dep Director Cultural Services",
    "c": "0232",
-   "h": "?q=DEP%20DIRECTOR%20CULTURAL%20SERVICES"
+   "h": "?job=0232"
   },
   {
    "k": "Job class",
-   "n": "DEP DIRECTOR ENVIRON HEALTH",
+   "n": "Dep Director Environ Health",
    "c": "0141",
-   "h": "?q=DEP%20DIRECTOR%20ENVIRON%20HEALTH"
+   "h": "?job=0141"
   },
   {
    "k": "Job class",
-   "n": "DEP DIRECTOR HOUSING & GRANTS",
+   "n": "Dep Director Housing & Grants",
    "c": "0142",
-   "h": "?q=DEP%20DIRECTOR%20HOUSING%20%26%20GRANTS"
+   "h": "?job=0142"
   },
   {
    "k": "Job class",
-   "n": "DEP DIRECTOR HUMAN RESOURCES",
+   "n": "Dep Director Human Resources",
    "c": "0322",
-   "h": "?q=DEP%20DIRECTOR%20HUMAN%20RESOURCES"
+   "h": "?job=0322"
   },
   {
    "k": "Job class",
-   "n": "DEP DIRECTOR IST",
+   "n": "Dep Director IST",
    "c": "0211",
-   "h": "?q=DEP%20DIRECTOR%20IST"
+   "h": "?job=0211"
   },
   {
    "k": "Job class",
-   "n": "DEP DIRECTOR PARKS ADMIN",
+   "n": "Dep Director Parks Admin",
    "c": "0258",
-   "h": "?q=DEP%20DIRECTOR%20PARKS%20ADMIN"
+   "h": "?job=0258"
   },
   {
    "k": "Job class",
-   "n": "DEP DIRECTOR PLANNING SERVICES",
+   "n": "Dep Director Planning Services",
    "c": "0143",
-   "h": "?q=DEP%20DIRECTOR%20PLANNING%20SERVICES"
+   "h": "?job=0143"
   },
   {
    "k": "Job class",
-   "n": "DEP DIRECTOR PUBLIC WORKS",
+   "n": "Dep Director Public Works",
    "c": "0261",
-   "h": "?q=DEP%20DIRECTOR%20PUBLIC%20WORKS"
+   "h": "?job=0261"
   },
   {
    "k": "Job class",
-   "n": "DEP PROBATION OFFICER I",
+   "n": "Dep Probation Officer I",
    "c": "129A",
-   "h": "?q=DEP%20PROBATION%20OFFICER%20I"
+   "h": "?job=129A"
   },
   {
    "k": "Job class",
-   "n": "DEP PROBATION OFFICER I BIL",
+   "n": "Dep Probation Officer I Bil",
    "c": "129B",
-   "h": "?q=DEP%20PROBATION%20OFFICER%20I%20BIL"
+   "h": "?job=129B"
   },
   {
    "k": "Job class",
-   "n": "DEP PROBATION OFFICER II",
+   "n": "Dep Probation Officer II",
    "c": "1294",
-   "h": "?q=DEP%20PROBATION%20OFFICER%20II"
+   "h": "?job=1294"
   },
   {
    "k": "Job class",
-   "n": "DEP PROBATION OFFICER II BIL",
+   "n": "Dep Probation Officer II Bil",
    "c": "1296",
-   "h": "?q=DEP%20PROBATION%20OFFICER%20II%20BIL"
+   "h": "?job=1296"
   },
   {
    "k": "Job class",
-   "n": "DEP PUBLIC GUARD/CONSV/INV I",
+   "n": "Dep Public Guard/Consv/Inv I",
    "c": "127A",
-   "h": "?q=DEP%20PUBLIC%20GUARD%2FCONSV%2FINV%20I"
+   "h": "?job=127A"
   },
   {
    "k": "Job class",
-   "n": "DEP PUBLIC GUARD/CONSV/INV II",
+   "n": "Dep Public Guard/Consv/Inv II",
    "c": "1275",
-   "h": "?q=DEP%20PUBLIC%20GUARD%2FCONSV%2FINV%20II"
+   "h": "?job=1275"
   },
   {
    "k": "Job class",
-   "n": "DEPARTMENT ANALYST I",
+   "n": "Department Analyst I",
    "c": "039A",
-   "h": "?q=DEPARTMENT%20ANALYST%20I"
+   "h": "?job=039A"
   },
   {
    "k": "Job class",
-   "n": "DEPARTMENT ANALYST II",
+   "n": "Department Analyst II",
    "c": "0390",
-   "h": "?q=DEPARTMENT%20ANALYST%20II"
+   "h": "?job=0390"
   },
   {
    "k": "Job class",
-   "n": "DEPT TECH & SUPPORT SPECIALIST",
+   "n": "Dept Tech & Support Specialist",
    "c": "0918",
-   "h": "?q=DEPT%20TECH%20%26%20SUPPORT%20SPECIALIST"
+   "h": "?job=0918"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY CLERK TO BOS I",
+   "n": "Deputy Clerk to BOS I",
    "c": "152A",
-   "h": "?q=DEPUTY%20CLERK%20TO%20BOS%20I"
+   "h": "?job=152A"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY CLERK TO BOS II",
+   "n": "Deputy Clerk to BOS II",
    "c": "1520",
-   "h": "?q=DEPUTY%20CLERK%20TO%20BOS%20II"
+   "h": "?job=1520"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY CLERK TO BOS III",
+   "n": "Deputy Clerk to BOS III",
    "c": "1521",
-   "h": "?q=DEPUTY%20CLERK%20TO%20BOS%20III"
+   "h": "?job=1521"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY COUNTY EXECUTIVE",
+   "n": "Deputy County Executive",
    "c": "0205",
-   "h": "?q=DEPUTY%20COUNTY%20EXECUTIVE"
+   "h": "?job=0205"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY DISTRICT ATTORNEY I",
+   "n": "Deputy District Attorney I",
    "c": "252A",
-   "h": "?q=DEPUTY%20DISTRICT%20ATTORNEY%20I"
+   "h": "?job=252A"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY DISTRICT ATTORNEY II",
+   "n": "Deputy District Attorney II",
    "c": "2522",
-   "h": "?q=DEPUTY%20DISTRICT%20ATTORNEY%20II"
+   "h": "?job=2522"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY DISTRICT ATTORNEY III",
+   "n": "Deputy District Attorney III",
    "c": "2523",
-   "h": "?q=DEPUTY%20DISTRICT%20ATTORNEY%20III"
+   "h": "?job=2523"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY DISTRICT ATTORNEY IV",
+   "n": "Deputy District Attorney IV",
    "c": "2524",
-   "h": "?q=DEPUTY%20DISTRICT%20ATTORNEY%20IV"
+   "h": "?job=2524"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY FIRE CHIEF",
+   "n": "Deputy Fire Chief",
    "c": "0225",
-   "h": "?q=DEPUTY%20FIRE%20CHIEF"
+   "h": "?job=0225"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY FIRE CHIEF ADMIN",
+   "n": "Deputy Fire Chief Admin",
    "c": "0215",
-   "h": "?q=DEPUTY%20FIRE%20CHIEF%20ADMIN"
+   "h": "?job=0215"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY PUBLIC ADMINISTRATOR I",
+   "n": "Deputy Public Administrator I",
    "c": "051A",
-   "h": "?q=DEPUTY%20PUBLIC%20ADMINISTRATOR%20I"
+   "h": "?job=051A"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY PUBLIC ADMINISTRATOR II",
+   "n": "Deputy Public Administrator II",
    "c": "0516",
-   "h": "?q=DEPUTY%20PUBLIC%20ADMINISTRATOR%20II"
+   "h": "?job=0516"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY PUBLIC DEFENDER I",
+   "n": "Deputy Public Defender I",
    "c": "253A",
-   "h": "?q=DEPUTY%20PUBLIC%20DEFENDER%20I"
+   "h": "?job=253A"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY PUBLIC DEFENDER II",
+   "n": "Deputy Public Defender II",
    "c": "2532",
-   "h": "?q=DEPUTY%20PUBLIC%20DEFENDER%20II"
+   "h": "?job=2532"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY PUBLIC DEFENDER III",
+   "n": "Deputy Public Defender III",
    "c": "2533",
-   "h": "?q=DEPUTY%20PUBLIC%20DEFENDER%20III"
+   "h": "?job=2533"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY PUBLIC DEFENDER IV",
+   "n": "Deputy Public Defender IV",
    "c": "2534",
-   "h": "?q=DEPUTY%20PUBLIC%20DEFENDER%20IV"
+   "h": "?job=2534"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY PUBLIC HEALTH OFFICER",
+   "n": "Deputy Public Health Officer",
    "c": "0228",
-   "h": "?q=DEPUTY%20PUBLIC%20HEALTH%20OFFICER"
+   "h": "?job=0228"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY SHERIFF",
+   "n": "Deputy Sheriff",
    "c": "0719",
-   "h": "?q=DEPUTY%20SHERIFF"
+   "h": "?job=0719"
   },
   {
    "k": "Job class",
-   "n": "DEPUTY SHERIFF TRAINEE",
+   "n": "Deputy Sheriff Trainee",
    "c": "070T",
-   "h": "?q=DEPUTY%20SHERIFF%20TRAINEE"
+   "h": "?job=070T"
   },
   {
    "k": "Job class",
-   "n": "DETENTION LICENSED VOC NURSE",
+   "n": "Detention Licensed Voc Nurse",
    "c": "1472",
-   "h": "?q=DETENTION%20LICENSED%20VOC%20NURSE"
+   "h": "?job=1472"
   },
   {
    "k": "Job class",
-   "n": "DETENTION NURSE PRACTITIONER",
+   "n": "Detention Nurse Practitioner",
    "c": "1467",
-   "h": "?q=DETENTION%20NURSE%20PRACTITIONER"
+   "h": "?job=1467"
   },
   {
    "k": "Job class",
-   "n": "DETENTION REGISTERED NURSE",
+   "n": "Detention Registered Nurse",
    "c": "1468",
-   "h": "?q=DETENTION%20REGISTERED%20NURSE"
+   "h": "?job=1468"
   },
   {
    "k": "Job class",
-   "n": "DIR EMERGENCY MANAGEMENT",
+   "n": "Dir Emergency Management",
    "c": "0218",
-   "h": "?q=DIR%20EMERGENCY%20MANAGEMENT"
+   "h": "?job=0218"
   },
   {
    "k": "Job class",
-   "n": "DIRECTOR CHILD SUPPORT SVCS",
+   "n": "Director Child Support Svcs",
    "c": "0115",
-   "h": "?q=DIRECTOR%20CHILD%20SUPPORT%20SVCS"
+   "h": "?job=0115"
   },
   {
    "k": "Job class",
-   "n": "DIRECTOR COMMUNITY DEV",
+   "n": "Director Community Dev",
    "c": "0139",
-   "h": "?q=DIRECTOR%20COMMUNITY%20DEV"
+   "h": "?job=0139"
   },
   {
    "k": "Job class",
-   "n": "DIRECTOR COUNTY LIBRARY SVCS",
+   "n": "Director County Library Svcs",
    "c": "0248",
-   "h": "?q=DIRECTOR%20COUNTY%20LIBRARY%20SVCS"
+   "h": "?job=0248"
   },
   {
    "k": "Job class",
-   "n": "DIRECTOR CULTURAL SERVICES",
+   "n": "Director Cultural Services",
    "c": "0231",
-   "h": "?q=DIRECTOR%20CULTURAL%20SERVICES"
+   "h": "?job=0231"
   },
   {
    "k": "Job class",
-   "n": "DIRECTOR FINANCE",
+   "n": "Director Finance",
    "c": "0125",
-   "h": "?q=DIRECTOR%20FINANCE"
+   "h": "?job=0125"
   },
   {
    "k": "Job class",
-   "n": "DIRECTOR H&HS - ASST CNTY EXEC",
+   "n": "Director H&HS - Asst Cnty Exec",
    "c": "0238",
-   "h": "?q=DIRECTOR%20H%26HS%20-%20ASST%20CNTY%20EXEC"
+   "h": "?job=0238"
   },
   {
    "k": "Job class",
-   "n": "DIRECTOR HUMAN RESOURCES",
+   "n": "Director Human Resources",
    "c": "0204",
-   "h": "?q=DIRECTOR%20HUMAN%20RESOURCES"
+   "h": "?job=0204"
   },
   {
    "k": "Job class",
-   "n": "DIRECTOR PARKS & OPEN SPACE",
+   "n": "Director Parks & Open Space",
    "c": "0227",
-   "h": "?q=DIRECTOR%20PARKS%20%26%20OPEN%20SPACE"
+   "h": "?job=0227"
   },
   {
    "k": "Job class",
-   "n": "DIRECTOR PUBLIC WORKS",
+   "n": "Director Public Works",
    "c": "0229",
-   "h": "?q=DIRECTOR%20PUBLIC%20WORKS"
+   "h": "?job=0229"
   },
   {
    "k": "Job class",
-   "n": "DISABILITY ACCESS MANAGER",
+   "n": "Disability Access Manager",
    "c": "0289",
-   "h": "?q=DISABILITY%20ACCESS%20MANAGER"
+   "h": "?job=0289"
   },
   {
    "k": "Job class",
-   "n": "DISABILITY ACCESS SPEC I",
+   "n": "Disability Access Spec I",
    "c": "029A",
-   "h": "?q=DISABILITY%20ACCESS%20SPEC%20I"
+   "h": "?job=029A"
   },
   {
    "k": "Job class",
-   "n": "DISABILITY ACCESS SPEC II",
+   "n": "Disability Access Spec II",
    "c": "0292",
-   "h": "?q=DISABILITY%20ACCESS%20SPEC%20II"
+   "h": "?job=0292"
   },
   {
    "k": "Job class",
-   "n": "DISTRICT ATTORNEY",
+   "n": "District Attorney",
    "c": "0120",
-   "h": "?q=DISTRICT%20ATTORNEY"
+   "h": "?job=0120"
   },
   {
    "k": "Job class",
-   "n": "DISTRICT ATTORNEY INVESTIGATOR",
+   "n": "District Attorney Investigator",
    "c": "0518",
-   "h": "?q=DISTRICT%20ATTORNEY%20INVESTIGATOR"
+   "h": "?job=0518"
   },
   {
    "k": "Job class",
-   "n": "DOCUMENTARY SERVICES MANAGER",
+   "n": "Documentary Services Manager",
    "c": "1358",
-   "h": "?q=DOCUMENTARY%20SERVICES%20MANAGER"
+   "h": "?job=1358"
   },
   {
    "k": "Job class",
-   "n": "DOF DIVISION CHIEF",
+   "n": "DOF Division Chief",
    "c": "0363",
-   "h": "?q=DOF%20DIVISION%20CHIEF"
+   "h": "?job=0363"
   },
   {
    "k": "Job class",
-   "n": "ECC ASST DIRECTOR TECH MANAGER",
+   "n": "ECC Asst Director Tech Manager",
    "c": "0765",
-   "h": "?q=ECC%20ASST%20DIRECTOR%20TECH%20MANAGER"
+   "h": "?job=0765"
   },
   {
    "k": "Job class",
-   "n": "ECON VITALITY MUNI SVCS DIR",
+   "n": "Econ Vitality Muni Svcs Dir",
    "c": "0195",
-   "h": "?q=ECON%20VITALITY%20MUNI%20SVCS%20DIR"
+   "h": "?job=0195"
   },
   {
    "k": "Job class",
-   "n": "ELECTIONS TECHNICIAN I",
+   "n": "Elections Technician I",
    "c": "132A",
-   "h": "?q=ELECTIONS%20TECHNICIAN%20I"
+   "h": "?job=132A"
   },
   {
    "k": "Job class",
-   "n": "ELECTIONS TECHNICIAN II",
+   "n": "Elections Technician II",
    "c": "1323",
-   "h": "?q=ELECTIONS%20TECHNICIAN%20II"
+   "h": "?job=1323"
   },
   {
    "k": "Job class",
-   "n": "ELECTIONS TECHNICIAN III",
+   "n": "Elections Technician III",
    "c": "1319",
-   "h": "?q=ELECTIONS%20TECHNICIAN%20III"
+   "h": "?job=1319"
   },
   {
    "k": "Job class",
-   "n": "ELIGIBILITY ASSISTANT",
+   "n": "Eligibility Assistant",
    "c": "1396",
-   "h": "?q=ELIGIBILITY%20ASSISTANT"
+   "h": "?job=1396"
   },
   {
    "k": "Job class",
-   "n": "ELIGIBILITY PROGRAM SPECIALIST",
+   "n": "Eligibility Program Specialist",
    "c": "1395",
-   "h": "?q=ELIGIBILITY%20PROGRAM%20SPECIALIST"
+   "h": "?job=1395"
   },
   {
    "k": "Job class",
-   "n": "ELIGIBILITY SPECIALIST",
+   "n": "Eligibility Specialist",
    "c": "1399",
-   "h": "?q=ELIGIBILITY%20SPECIALIST"
+   "h": "?job=1399"
   },
   {
    "k": "Job class",
-   "n": "ELIGIBILITY SUPERVISOR",
+   "n": "Eligibility Supervisor",
    "c": "1381",
-   "h": "?q=ELIGIBILITY%20SUPERVISOR"
+   "h": "?job=1381"
   },
   {
    "k": "Job class",
-   "n": "ELIGIBILITY WORKER I",
+   "n": "Eligibility Worker I",
    "c": "138A",
-   "h": "?q=ELIGIBILITY%20WORKER%20I"
+   "h": "?job=138A"
   },
   {
    "k": "Job class",
-   "n": "ELIGIBILITY WORKER I BIL",
+   "n": "Eligibility Worker I Bil",
    "c": "138B",
-   "h": "?q=ELIGIBILITY%20WORKER%20I%20BIL"
+   "h": "?job=138B"
   },
   {
    "k": "Job class",
-   "n": "ELIGIBILITY WORKER II",
+   "n": "Eligibility Worker II",
    "c": "1386",
-   "h": "?q=ELIGIBILITY%20WORKER%20II"
+   "h": "?job=1386"
   },
   {
    "k": "Job class",
-   "n": "ELIGIBILITY WORKER II BIL",
+   "n": "Eligibility Worker II Bil",
    "c": "1388",
-   "h": "?q=ELIGIBILITY%20WORKER%20II%20BIL"
+   "h": "?job=1388"
   },
   {
    "k": "Job class",
-   "n": "ELIGIBILITY WORKER III",
+   "n": "Eligibility Worker III",
    "c": "1385",
-   "h": "?q=ELIGIBILITY%20WORKER%20III"
+   "h": "?job=1385"
   },
   {
    "k": "Job class",
-   "n": "ELIGIBILITY WORKER III BIL",
+   "n": "Eligibility Worker III Bil",
    "c": "1393",
-   "h": "?q=ELIGIBILITY%20WORKER%20III%20BIL"
+   "h": "?job=1393"
   },
   {
    "k": "Job class",
-   "n": "EMERGENCY MANAGEMENT COORD",
+   "n": "Emergency Management Coord",
    "c": "0760",
-   "h": "?q=EMERGENCY%20MANAGEMENT%20COORD"
+   "h": "?job=0760"
   },
   {
    "k": "Job class",
-   "n": "EMERGENCY MEDICAL SVCS ADMIN",
+   "n": "Emergency Medical Svcs Admin",
    "c": "1040",
-   "h": "?q=EMERGENCY%20MEDICAL%20SVCS%20ADMIN"
+   "h": "?job=1040"
   },
   {
    "k": "Job class",
-   "n": "EMERGENCY MEDICAL SVCS SPEC",
+   "n": "Emergency Medical Svcs Spec",
    "c": "1041",
-   "h": "?q=EMERGENCY%20MEDICAL%20SVCS%20SPEC"
+   "h": "?job=1041"
   },
   {
    "k": "Job class",
-   "n": "EMERGENCY SERVICES COORDINATOR",
+   "n": "Emergency Services Coordinator",
    "c": "1035",
-   "h": "?q=EMERGENCY%20SERVICES%20COORDINATOR"
+   "h": "?job=1035"
   },
   {
    "k": "Job class",
-   "n": "EMERGENCY SERVICES MANAGER",
+   "n": "Emergency Services Manager",
    "c": "1022",
-   "h": "?q=EMERGENCY%20SERVICES%20MANAGER"
+   "h": "?job=1022"
   },
   {
    "k": "Job class",
-   "n": "EMPLOYEE & LABOR RELATIONS DIR",
+   "n": "Employee & Labor Relations Dir",
    "c": "0234",
-   "h": "?q=EMPLOYEE%20%26%20LABOR%20RELATIONS%20DIR"
+   "h": "?job=0234"
   },
   {
    "k": "Job class",
-   "n": "EMPLOYEE BENEFITS MANAGER",
+   "n": "Employee Benefits Manager",
    "c": "0323",
-   "h": "?q=EMPLOYEE%20BENEFITS%20MANAGER"
+   "h": "?job=0323"
   },
   {
    "k": "Job class",
-   "n": "EMPLOYMENT DEV COUNSELOR",
+   "n": "Employment Dev Counselor",
    "c": "1223",
-   "h": "?q=EMPLOYMENT%20DEV%20COUNSELOR"
+   "h": "?job=1223"
   },
   {
    "k": "Job class",
-   "n": "EMPLOYMENT DEV COUNSELOR BIL",
+   "n": "Employment Dev Counselor Bil",
    "c": "1228",
-   "h": "?q=EMPLOYMENT%20DEV%20COUNSELOR%20BIL"
+   "h": "?job=1228"
   },
   {
    "k": "Job class",
-   "n": "ENGINEER I",
+   "n": "Engineer I",
    "c": "063A",
-   "h": "?q=ENGINEER%20I"
+   "h": "?job=063A"
   },
   {
    "k": "Job class",
-   "n": "ENGINEER II",
+   "n": "Engineer II",
    "c": "0631",
-   "h": "?q=ENGINEER%20II"
+   "h": "?job=0631"
   },
   {
    "k": "Job class",
-   "n": "ENGINEERING ASSISTANT",
+   "n": "Engineering Assistant",
    "c": "0661",
-   "h": "?q=ENGINEERING%20ASSISTANT"
+   "h": "?job=0661"
   },
   {
    "k": "Job class",
-   "n": "ENGINEERING TECHNICIAN I",
+   "n": "Engineering Technician I",
    "c": "066A",
-   "h": "?q=ENGINEERING%20TECHNICIAN%20I"
+   "h": "?job=066A"
   },
   {
    "k": "Job class",
-   "n": "ENGINEERING TECHNICIAN II",
+   "n": "Engineering Technician II",
    "c": "0663",
-   "h": "?q=ENGINEERING%20TECHNICIAN%20II"
+   "h": "?job=0663"
   },
   {
    "k": "Job class",
-   "n": "ENGINEERING TECHNICIAN III",
+   "n": "Engineering Technician III",
    "c": "0662",
-   "h": "?q=ENGINEERING%20TECHNICIAN%20III"
+   "h": "?job=0662"
   },
   {
    "k": "Job class",
-   "n": "ENTERPRISE SYSTEMS MANAGER",
+   "n": "Enterprise Systems Manager",
    "c": "0311",
-   "h": "?q=ENTERPRISE%20SYSTEMS%20MANAGER"
+   "h": "?job=0311"
   },
   {
    "k": "Job class",
-   "n": "ENVIRON COMPLIANCE SPECIALIST",
+   "n": "Environ Compliance Specialist",
    "c": "1135",
-   "h": "?q=ENVIRON%20COMPLIANCE%20SPECIALIST"
+   "h": "?job=1135"
   },
   {
    "k": "Job class",
-   "n": "ENVIRON HEALTH SPECIALIST I",
+   "n": "Environ Health Specialist I",
    "c": "080B",
-   "h": "?q=ENVIRON%20HEALTH%20SPECIALIST%20I"
+   "h": "?job=080B"
   },
   {
    "k": "Job class",
-   "n": "ENVIRON HEALTH SPECIALIST II",
+   "n": "Environ Health Specialist II",
    "c": "0806",
-   "h": "?q=ENVIRON%20HEALTH%20SPECIALIST%20II"
+   "h": "?job=0806"
   },
   {
    "k": "Job class",
-   "n": "ENVIRON HEALTH SVCS PROJ MGR",
+   "n": "Environ Health Svcs Proj Mgr",
    "c": "0807",
-   "h": "?q=ENVIRON%20HEALTH%20SVCS%20PROJ%20MGR"
+   "h": "?job=0807"
   },
   {
    "k": "Job class",
-   "n": "EPIDEMIOLOGIST",
+   "n": "Epidemiologist",
    "c": "1037",
-   "h": "?q=EPIDEMIOLOGIST"
+   "h": "?job=1037"
   },
   {
    "k": "Job class",
-   "n": "EPIDEMIOLOGY MANAGER",
+   "n": "Epidemiology Manager",
    "c": "1038",
-   "h": "?q=EPIDEMIOLOGY%20MANAGER"
+   "h": "?job=1038"
   },
   {
    "k": "Job class",
-   "n": "EQUAL EMPLOYMENT OPP DIRECTOR",
+   "n": "Equal Employment Opp Director",
    "c": "0253",
-   "h": "?q=EQUAL%20EMPLOYMENT%20OPP%20DIRECTOR"
+   "h": "?job=0253"
   },
   {
    "k": "Job class",
-   "n": "EQUAL EMPLOYMENT SPECIALIST",
+   "n": "Equal Employment Specialist",
    "c": "0393",
-   "h": "?q=EQUAL%20EMPLOYMENT%20SPECIALIST"
+   "h": "?job=0393"
   },
   {
    "k": "Job class",
-   "n": "EQUIPMENT MAINT SUPERVISOR",
+   "n": "Equipment Maint Supervisor",
    "c": "1115",
-   "h": "?q=EQUIPMENT%20MAINT%20SUPERVISOR"
+   "h": "?job=1115"
   },
   {
    "k": "Job class",
-   "n": "EQUIPMENT SERVICE ASSISTANT",
+   "n": "Equipment Service Assistant",
    "c": "1110",
-   "h": "?q=EQUIPMENT%20SERVICE%20ASSISTANT"
+   "h": "?job=1110"
   },
   {
    "k": "Job class",
-   "n": "EQUIPMENT SERVICE WORKER I",
+   "n": "Equipment Service Worker I",
    "c": "1117",
-   "h": "?q=EQUIPMENT%20SERVICE%20WORKER%20I"
+   "h": "?job=1117"
   },
   {
    "k": "Job class",
-   "n": "EQUITY DIRECTOR",
+   "n": "Equity Director",
    "c": "0198",
-   "h": "?q=EQUITY%20DIRECTOR"
+   "h": "?job=0198"
   },
   {
    "k": "Job class",
-   "n": "EQUITY MANAGER",
+   "n": "Equity Manager",
    "c": "0430",
-   "h": "?q=EQUITY%20MANAGER"
+   "h": "?job=0430"
   },
   {
    "k": "Job class",
-   "n": "ERP SYSTEM ANALYST I",
+   "n": "ERP System Analyst I",
    "c": "030B",
-   "h": "?q=ERP%20SYSTEM%20ANALYST%20I"
+   "h": "?job=030B"
   },
   {
    "k": "Job class",
-   "n": "ESL INSTRUCTOR",
+   "n": "ESL Instructor",
    "c": "1369",
-   "h": "?q=ESL%20INSTRUCTOR"
+   "h": "?job=1369"
   },
   {
    "k": "Job class",
-   "n": "EVENT ATTENDANT",
+   "n": "Event Attendant",
    "c": "1180",
-   "h": "?q=EVENT%20ATTENDANT"
+   "h": "?job=1180"
   },
   {
    "k": "Job class",
-   "n": "EVENT SYSTEMS SUPERVISOR",
+   "n": "Event Systems Supervisor",
    "c": "1193",
-   "h": "?q=EVENT%20SYSTEMS%20SUPERVISOR"
+   "h": "?job=1193"
   },
   {
    "k": "Job class",
-   "n": "EVENT/RENTAL MANAGER",
+   "n": "Event/Rental Manager",
    "c": "1190",
-   "h": "?q=EVENT%2FRENTAL%20MANAGER"
+   "h": "?job=1190"
   },
   {
    "k": "Job class",
-   "n": "EVENTS OPERATIONS MANAGER",
+   "n": "Events Operations Manager",
    "c": "1200",
-   "h": "?q=EVENTS%20OPERATIONS%20MANAGER"
+   "h": "?job=1200"
   },
   {
    "k": "Job class",
-   "n": "EXECUTIVE ASST TO COUNTY EXEC",
+   "n": "Executive Asst to County Exec",
    "c": "1500",
-   "h": "?q=EXECUTIVE%20ASST%20TO%20COUNTY%20EXEC"
+   "h": "?job=1500"
   },
   {
    "k": "Job class",
-   "n": "FACILITIES PLAN & DEV MANAGER",
+   "n": "Facilities Plan & Dev Manager",
    "c": "0334",
-   "h": "?q=FACILITIES%20PLAN%20%26%20DEV%20MANAGER"
+   "h": "?job=0334"
   },
   {
    "k": "Job class",
-   "n": "FAIR COORDINATOR",
+   "n": "Fair Coordinator",
    "c": "1195",
-   "h": "?q=FAIR%20COORDINATOR"
+   "h": "?job=1195"
   },
   {
    "k": "Job class",
-   "n": "FINANCE SERVICES SUPERVISOR",
+   "n": "Finance Services Supervisor",
    "c": "0381",
-   "h": "?q=FINANCE%20SERVICES%20SUPERVISOR"
+   "h": "?job=0381"
   },
   {
    "k": "Job class",
-   "n": "FINANCIAL SYSTEM ANALYST",
+   "n": "Financial System Analyst",
    "c": "0395",
-   "h": "?q=FINANCIAL%20SYSTEM%20ANALYST"
+   "h": "?job=0395"
   },
   {
    "k": "Job class",
-   "n": "FIRE BATTALION CHIEF 40 HOURS",
+   "n": "Fire Battalion Chief 40 Hours",
    "c": "0744",
-   "h": "?q=FIRE%20BATTALION%20CHIEF%2040%20HOURS"
+   "h": "?job=0744"
   },
   {
    "k": "Job class",
-   "n": "FIRE BATTALION CHIEF 56 HOURS",
+   "n": "Fire Battalion Chief 56 Hours",
    "c": "0745",
-   "h": "?q=FIRE%20BATTALION%20CHIEF%2056%20HOURS"
+   "h": "?job=0745"
   },
   {
    "k": "Job class",
-   "n": "FIRE CAPTAIN 40 HOURS",
+   "n": "Fire Captain 40 Hours",
    "c": "0748",
-   "h": "?q=FIRE%20CAPTAIN%2040%20HOURS"
+   "h": "?job=0748"
   },
   {
    "k": "Job class",
-   "n": "FIRE CAPTAIN 56 HOURS",
+   "n": "Fire Captain 56 Hours",
    "c": "0730",
-   "h": "?q=FIRE%20CAPTAIN%2056%20HOURS"
+   "h": "?job=0730"
   },
   {
    "k": "Job class",
-   "n": "FIRE CHIEF",
+   "n": "Fire Chief",
    "c": "0221",
-   "h": "?q=FIRE%20CHIEF"
+   "h": "?job=0221"
   },
   {
    "k": "Job class",
-   "n": "FIRE CREW SUPERINTENDENT",
+   "n": "Fire Crew Superintendent",
    "c": "0736",
-   "h": "?q=FIRE%20CREW%20SUPERINTENDENT"
+   "h": "?job=0736"
   },
   {
    "k": "Job class",
-   "n": "FIRE DISPATCHER",
+   "n": "Fire Dispatcher",
    "c": "0727",
-   "h": "?q=FIRE%20DISPATCHER"
+   "h": "?job=0727"
   },
   {
    "k": "Job class",
-   "n": "FIRE DISPATCHER ASSISTANT",
+   "n": "Fire Dispatcher Assistant",
    "c": "0726",
-   "h": "?q=FIRE%20DISPATCHER%20ASSISTANT"
+   "h": "?job=0726"
   },
   {
    "k": "Job class",
-   "n": "FIRE DISPATCHER TRAINEE",
+   "n": "Fire Dispatcher Trainee",
    "c": "072T",
-   "h": "?q=FIRE%20DISPATCHER%20TRAINEE"
+   "h": "?job=072T"
   },
   {
    "k": "Job class",
-   "n": "FIRE DIVISION CHIEF",
+   "n": "Fire Division Chief",
    "c": "0742",
-   "h": "?q=FIRE%20DIVISION%20CHIEF"
+   "h": "?job=0742"
   },
   {
    "k": "Job class",
-   "n": "FIRE ENGINEER",
+   "n": "Fire Engineer",
    "c": "0737",
-   "h": "?q=FIRE%20ENGINEER"
+   "h": "?job=0737"
   },
   {
    "k": "Job class",
-   "n": "FIRE ENGINEER 40 HOURS",
+   "n": "Fire Engineer 40 Hours",
    "c": "0750",
-   "h": "?q=FIRE%20ENGINEER%2040%20HOURS"
+   "h": "?job=0750"
   },
   {
    "k": "Job class",
-   "n": "FIRE ENGINEER PARAMEDIC",
+   "n": "Fire Engineer Paramedic",
    "c": "0735",
-   "h": "?q=FIRE%20ENGINEER%20PARAMEDIC"
+   "h": "?job=0735"
   },
   {
    "k": "Job class",
-   "n": "FIRE ENGINEER PARAMEDIC 40 HRS",
+   "n": "Fire Engineer Paramedic 40 Hrs",
    "c": "0749",
-   "h": "?q=FIRE%20ENGINEER%20PARAMEDIC%2040%20HRS"
+   "h": "?job=0749"
   },
   {
    "k": "Job class",
-   "n": "FIRE HEAVY EQUIPMENT MECHANIC",
+   "n": "Fire Heavy Equipment Mechanic",
    "c": "0732",
-   "h": "?q=FIRE%20HEAVY%20EQUIPMENT%20MECHANIC"
+   "h": "?job=0732"
   },
   {
    "k": "Job class",
-   "n": "FIRE HEAVY EQUIPMENT OPER 40HR",
+   "n": "Fire Heavy Equipment Oper 40HR",
    "c": "0734",
-   "h": "?q=FIRE%20HEAVY%20EQUIPMENT%20OPER%2040HR"
+   "h": "?job=0734"
   },
   {
    "k": "Job class",
-   "n": "FIRE HEAVY EQUIPMENT OPERATOR",
+   "n": "Fire Heavy Equipment Operator",
    "c": "0731",
-   "h": "?q=FIRE%20HEAVY%20EQUIPMENT%20OPERATOR"
+   "h": "?job=0731"
   },
   {
    "k": "Job class",
-   "n": "FIRE INSPECTOR",
+   "n": "Fire Inspector",
    "c": "0725",
-   "h": "?q=FIRE%20INSPECTOR"
+   "h": "?job=0725"
   },
   {
    "k": "Job class",
-   "n": "FIRE INSPECTOR/PLANS EXAMINER",
+   "n": "Fire Inspector/Plans Examiner",
    "c": "0755",
-   "h": "?q=FIRE%20INSPECTOR%2FPLANS%20EXAMINER"
+   "h": "?job=0755"
   },
   {
    "k": "Job class",
-   "n": "FIRE LOGISTICS SPECIALIST",
+   "n": "Fire Logistics Specialist",
    "c": "0764",
-   "h": "?q=FIRE%20LOGISTICS%20SPECIALIST"
+   "h": "?job=0764"
   },
   {
    "k": "Job class",
-   "n": "FIRE VEG MGMT PROGAM MANAGER",
+   "n": "Fire Veg Mgmt Progam Manager",
    "c": "0762",
-   "h": "?q=FIRE%20VEG%20MGMT%20PROGAM%20MANAGER"
+   "h": "?job=0762"
   },
   {
    "k": "Job class",
-   "n": "FIRE VEG MGMT TECHNICIAN",
+   "n": "Fire Veg Mgmt Technician",
    "c": "0763",
-   "h": "?q=FIRE%20VEG%20MGMT%20TECHNICIAN"
+   "h": "?job=0763"
   },
   {
    "k": "Job class",
-   "n": "FIREFIGHTER",
+   "n": "Firefighter",
    "c": "0733",
-   "h": "?q=FIREFIGHTER"
+   "h": "?job=0733"
   },
   {
    "k": "Job class",
-   "n": "FIREFIGHTER 40 HOURS",
+   "n": "Firefighter 40 Hours",
    "c": "0752",
-   "h": "?q=FIREFIGHTER%2040%20HOURS"
+   "h": "?job=0752"
   },
   {
    "k": "Job class",
-   "n": "FIREFIGHTER PARAMEDIC",
+   "n": "Firefighter Paramedic",
    "c": "0739",
-   "h": "?q=FIREFIGHTER%20PARAMEDIC"
+   "h": "?job=0739"
   },
   {
    "k": "Job class",
-   "n": "FIREFIGHTER PARAMEDIC - 40 HRS",
+   "n": "Firefighter Paramedic - 40 Hrs",
    "c": "0738",
-   "h": "?q=FIREFIGHTER%20PARAMEDIC%20-%2040%20HRS"
+   "h": "?job=0738"
   },
   {
    "k": "Job class",
-   "n": "FIREFIGHTER PARAMEDIC TRAINEE",
+   "n": "Firefighter Paramedic Trainee",
    "c": "073T",
-   "h": "?q=FIREFIGHTER%20PARAMEDIC%20TRAINEE"
+   "h": "?job=073T"
   },
   {
    "k": "Job class",
-   "n": "FIREFIGHTER SEASONAL",
+   "n": "Firefighter Seasonal",
    "c": "0746",
-   "h": "?q=FIREFIGHTER%20SEASONAL"
+   "h": "?job=0746"
   },
   {
    "k": "Job class",
-   "n": "FIREFIGHTER SEASONAL 72 HOURS",
+   "n": "Firefighter Seasonal 72 Hours",
    "c": "0747",
-   "h": "?q=FIREFIGHTER%20SEASONAL%2072%20HOURS"
+   "h": "?job=0747"
   },
   {
    "k": "Job class",
-   "n": "FLEET MANAGER",
+   "n": "Fleet Manager",
    "c": "1111",
-   "h": "?q=FLEET%20MANAGER"
+   "h": "?job=1111"
   },
   {
    "k": "Job class",
-   "n": "FLEET SUPERVISOR",
+   "n": "Fleet Supervisor",
    "c": "1114",
-   "h": "?q=FLEET%20SUPERVISOR"
+   "h": "?job=1114"
   },
   {
    "k": "Job class",
-   "n": "FLOOD CONTROL DISTRICT GEN MGR",
+   "n": "Flood Control District Gen Mgr",
    "c": "0235",
-   "h": "?q=FLOOD%20CONTROL%20DISTRICT%20GEN%20MGR"
+   "h": "?job=0235"
   },
   {
    "k": "Job class",
-   "n": "FOOD & SUPPORT SVCS MANAGER",
+   "n": "Food & Support Svcs Manager",
    "c": "1034",
-   "h": "?q=FOOD%20%26%20SUPPORT%20SVCS%20MANAGER"
+   "h": "?job=1034"
   },
   {
    "k": "Job class",
-   "n": "FOOD SERVICES SUPERVISOR",
+   "n": "Food Services Supervisor",
    "c": "1154",
-   "h": "?q=FOOD%20SERVICES%20SUPERVISOR"
+   "h": "?job=1154"
   },
   {
    "k": "Job class",
-   "n": "FRONT OF HOUSE MANAGER",
+   "n": "Front of House Manager",
    "c": "1194",
-   "h": "?q=FRONT%20OF%20HOUSE%20MANAGER"
+   "h": "?job=1194"
   },
   {
    "k": "Job class",
-   "n": "GIS ANALYST I",
+   "n": "GIS Analyst I",
    "c": "094A",
-   "h": "?q=GIS%20ANALYST%20I"
+   "h": "?job=094A"
   },
   {
    "k": "Job class",
-   "n": "GIS ANALYST II",
+   "n": "GIS Analyst II",
    "c": "0947",
-   "h": "?q=GIS%20ANALYST%20II"
+   "h": "?job=0947"
   },
   {
    "k": "Job class",
-   "n": "H&HS FACILITIES MANAGER",
+   "n": "H&HS Facilities Manager",
    "c": "0338",
-   "h": "?q=H%26HS%20FACILITIES%20MANAGER"
+   "h": "?job=0338"
   },
   {
    "k": "Job class",
-   "n": "HARBORMASTER",
+   "n": "Harbormaster",
    "c": "0130",
-   "h": "?q=HARBORMASTER"
+   "h": "?job=0130"
   },
   {
    "k": "Job class",
-   "n": "HAZARDOUS MAT PROGRAM MANAGER",
+   "n": "Hazardous Mat Program Manager",
    "c": "0812",
-   "h": "?q=HAZARDOUS%20MAT%20PROGRAM%20MANAGER"
+   "h": "?job=0812"
   },
   {
    "k": "Job class",
-   "n": "HAZARDOUS MAT SPECIALIST I",
+   "n": "Hazardous Mat Specialist I",
    "c": "080A",
-   "h": "?q=HAZARDOUS%20MAT%20SPECIALIST%20I"
+   "h": "?job=080A"
   },
   {
    "k": "Job class",
-   "n": "HAZARDOUS MAT SPECIALIST II",
+   "n": "Hazardous Mat Specialist II",
    "c": "0800",
-   "h": "?q=HAZARDOUS%20MAT%20SPECIALIST%20II"
+   "h": "?job=0800"
   },
   {
    "k": "Job class",
-   "n": "HEALTH EDUCATOR",
+   "n": "Health Educator",
    "c": "1025",
-   "h": "?q=HEALTH%20EDUCATOR"
+   "h": "?job=1025"
   },
   {
    "k": "Job class",
-   "n": "HEALTH EDUCATOR BILINGUAL",
+   "n": "Health Educator Bilingual",
    "c": "1032",
-   "h": "?q=HEALTH%20EDUCATOR%20BILINGUAL"
+   "h": "?job=1032"
   },
   {
    "k": "Job class",
-   "n": "HEALTH INFO MANAGEMENT ADMIN",
+   "n": "Health Info Management Admin",
    "c": "1327",
-   "h": "?q=HEALTH%20INFO%20MANAGEMENT%20ADMIN"
+   "h": "?job=1327"
   },
   {
    "k": "Job class",
-   "n": "HEAVY EQUIPMENT MECHANIC",
+   "n": "Heavy Equipment Mechanic",
    "c": "1112",
-   "h": "?q=HEAVY%20EQUIPMENT%20MECHANIC"
+   "h": "?job=1112"
   },
   {
    "k": "Job class",
-   "n": "HHS OPERATIONS DIRECTOR",
+   "n": "HHS Operations Director",
    "c": "0266",
-   "h": "?q=HHS%20OPERATIONS%20DIRECTOR"
+   "h": "?job=0266"
   },
   {
    "k": "Job class",
-   "n": "HOUSEKEEPER",
+   "n": "Housekeeper",
    "c": "1150",
-   "h": "?q=HOUSEKEEPER"
+   "h": "?job=1150"
   },
   {
    "k": "Job class",
-   "n": "HUMAN RESOURCES ANALYST I",
+   "n": "Human Resources Analyst I",
    "c": "032A",
-   "h": "?q=HUMAN%20RESOURCES%20ANALYST%20I"
+   "h": "?job=032A"
   },
   {
    "k": "Job class",
-   "n": "HUMAN RESOURCES ANALYST II",
+   "n": "Human Resources Analyst II",
    "c": "0325",
-   "h": "?q=HUMAN%20RESOURCES%20ANALYST%20II"
+   "h": "?job=0325"
   },
   {
    "k": "Job class",
-   "n": "HUMAN RESOURCES TECH TRAINEE",
+   "n": "Human Resources Tech Trainee",
    "c": "039T",
-   "h": "?q=HUMAN%20RESOURCES%20TECH%20TRAINEE"
+   "h": "?job=039T"
   },
   {
    "k": "Job class",
-   "n": "HUMAN RESOURCES TECHNICIAN",
+   "n": "Human Resources Technician",
    "c": "0386",
-   "h": "?q=HUMAN%20RESOURCES%20TECHNICIAN"
+   "h": "?job=0386"
   },
   {
    "k": "Job class",
-   "n": "INFORMATION TECHNOLOGY MANAGER",
+   "n": "Information Technology Manager",
    "c": "0965",
-   "h": "?q=INFORMATION%20TECHNOLOGY%20MANAGER"
+   "h": "?job=0965"
   },
   {
    "k": "Job class",
-   "n": "INSPECTOR GENERAL",
+   "n": "Inspector General",
    "c": "0199",
-   "h": "?q=INSPECTOR%20GENERAL"
+   "h": "?job=0199"
   },
   {
    "k": "Job class",
-   "n": "INSTALLER",
+   "n": "Installer",
    "c": "0907",
-   "h": "?q=INSTALLER"
+   "h": "?job=0907"
   },
   {
    "k": "Job class",
-   "n": "INVESTIGATIONS ASSISTANT",
+   "n": "Investigations Assistant",
    "c": "1466",
-   "h": "?q=INVESTIGATIONS%20ASSISTANT"
+   "h": "?job=1466"
   },
   {
    "k": "Job class",
-   "n": "JUVENILE CORR OFFICER I",
+   "n": "Juvenile Corr Officer I",
    "c": "158A",
-   "h": "?q=JUVENILE%20CORR%20OFFICER%20I"
+   "h": "?job=158A"
   },
   {
    "k": "Job class",
-   "n": "JUVENILE CORR OFFICER I BIL",
+   "n": "Juvenile Corr Officer I Bil",
    "c": "168A",
-   "h": "?q=JUVENILE%20CORR%20OFFICER%20I%20BIL"
+   "h": "?job=168A"
   },
   {
    "k": "Job class",
-   "n": "JUVENILE CORR OFFICER II",
+   "n": "Juvenile Corr Officer II",
    "c": "1583",
-   "h": "?q=JUVENILE%20CORR%20OFFICER%20II"
+   "h": "?job=1583"
   },
   {
    "k": "Job class",
-   "n": "JUVENILE CORR OFFICER II BIL",
+   "n": "Juvenile Corr Officer II Bil",
    "c": "1683",
-   "h": "?q=JUVENILE%20CORR%20OFFICER%20II%20BIL"
+   "h": "?job=1683"
   },
   {
    "k": "Job class",
-   "n": "JUVENILE CORR OFFICER III",
+   "n": "Juvenile Corr Officer III",
    "c": "1584",
-   "h": "?q=JUVENILE%20CORR%20OFFICER%20III"
+   "h": "?job=1584"
   },
   {
    "k": "Job class",
-   "n": "JUVENILE CORR OFFICER III BIL",
+   "n": "Juvenile Corr Officer III Bil",
    "c": "1684",
-   "h": "?q=JUVENILE%20CORR%20OFFICER%20III%20BIL"
+   "h": "?job=1684"
   },
   {
    "k": "Job class",
-   "n": "LANDSCAPE ARCHITECT DESIGNER",
+   "n": "Landscape Architect Designer",
    "c": "0679",
-   "h": "?q=LANDSCAPE%20ARCHITECT%20DESIGNER"
+   "h": "?job=0679"
   },
   {
    "k": "Job class",
-   "n": "LANDSCAPE SERVICES SUPERVISOR",
+   "n": "Landscape Services Supervisor",
    "c": "1143",
-   "h": "?q=LANDSCAPE%20SERVICES%20SUPERVISOR"
+   "h": "?job=1143"
   },
   {
    "k": "Job class",
-   "n": "LANDSCAPE SERVICES WORKER II",
+   "n": "Landscape Services Worker II",
    "c": "1144",
-   "h": "?q=LANDSCAPE%20SERVICES%20WORKER%20II"
+   "h": "?job=1144"
   },
   {
    "k": "Job class",
-   "n": "LEAD COOK",
+   "n": "Lead Cook",
    "c": "1179",
-   "h": "?q=LEAD%20COOK"
+   "h": "?job=1179"
   },
   {
    "k": "Job class",
-   "n": "LEAD INSTALLER",
+   "n": "Lead Installer",
    "c": "0909",
-   "h": "?q=LEAD%20INSTALLER"
+   "h": "?job=0909"
   },
   {
    "k": "Job class",
-   "n": "LEAD SYSTEMS ENGINEER",
+   "n": "Lead Systems Engineer",
    "c": "0964",
-   "h": "?q=LEAD%20SYSTEMS%20ENGINEER"
+   "h": "?job=0964"
   },
   {
    "k": "Job class",
-   "n": "LEG INTERGOV AFFAIRS DIRECTOR",
+   "n": "Leg Intergov Affairs Director",
    "c": "0197",
-   "h": "?q=LEG%20INTERGOV%20AFFAIRS%20DIRECTOR"
+   "h": "?job=0197"
   },
   {
    "k": "Job class",
-   "n": "LEGAL PROCESS ASSISTANT I",
+   "n": "Legal Process Assistant I",
    "c": "141A",
-   "h": "?q=LEGAL%20PROCESS%20ASSISTANT%20I"
+   "h": "?job=141A"
   },
   {
    "k": "Job class",
-   "n": "LEGAL PROCESS ASSISTANT I BIL",
+   "n": "Legal Process Assistant I Bil",
    "c": "141B",
-   "h": "?q=LEGAL%20PROCESS%20ASSISTANT%20I%20BIL"
+   "h": "?job=141B"
   },
   {
    "k": "Job class",
-   "n": "LEGAL PROCESS ASSISTANT II",
+   "n": "Legal Process Assistant II",
    "c": "1415",
-   "h": "?q=LEGAL%20PROCESS%20ASSISTANT%20II"
+   "h": "?job=1415"
   },
   {
    "k": "Job class",
-   "n": "LEGAL PROCESS ASSISTANT II BIL",
+   "n": "Legal Process Assistant II Bil",
    "c": "1411",
-   "h": "?q=LEGAL%20PROCESS%20ASSISTANT%20II%20BIL"
+   "h": "?job=1411"
   },
   {
    "k": "Job class",
-   "n": "LEGAL PROCESS SPECIALIST",
+   "n": "Legal Process Specialist",
    "c": "1417",
-   "h": "?q=LEGAL%20PROCESS%20SPECIALIST"
+   "h": "?job=1417"
   },
   {
    "k": "Job class",
-   "n": "LEGAL PROCESS SUPERVISOR",
+   "n": "Legal Process Supervisor",
    "c": "1368",
-   "h": "?q=LEGAL%20PROCESS%20SUPERVISOR"
+   "h": "?job=1368"
   },
   {
    "k": "Job class",
-   "n": "LEGAL RESEARCH ASSISTANT",
+   "n": "Legal Research Assistant",
    "c": "1690",
-   "h": "?q=LEGAL%20RESEARCH%20ASSISTANT"
+   "h": "?job=1690"
   },
   {
    "k": "Job class",
-   "n": "LEGAL SECRETARY I",
+   "n": "Legal Secretary I",
    "c": "152C",
-   "h": "?q=LEGAL%20SECRETARY%20I"
+   "h": "?job=152C"
   },
   {
    "k": "Job class",
-   "n": "LEGAL SECRETARY I CONF",
+   "n": "Legal Secretary I Conf",
    "c": "152B",
-   "h": "?q=LEGAL%20SECRETARY%20I%20CONF"
+   "h": "?job=152B"
   },
   {
    "k": "Job class",
-   "n": "LEGAL SECRETARY II",
+   "n": "Legal Secretary II",
    "c": "1524",
-   "h": "?q=LEGAL%20SECRETARY%20II"
+   "h": "?job=1524"
   },
   {
    "k": "Job class",
-   "n": "LEGAL SECRETARY II CONF",
+   "n": "Legal Secretary II Conf",
    "c": "1525",
-   "h": "?q=LEGAL%20SECRETARY%20II%20CONF"
+   "h": "?job=1525"
   },
   {
    "k": "Job class",
-   "n": "LIBRARIAN I",
+   "n": "Librarian I",
    "c": "0405",
-   "h": "?q=LIBRARIAN%20I"
+   "h": "?job=0405"
   },
   {
    "k": "Job class",
-   "n": "LIBRARIAN II",
+   "n": "Librarian II",
    "c": "0404",
-   "h": "?q=LIBRARIAN%20II"
+   "h": "?job=0404"
   },
   {
    "k": "Job class",
-   "n": "LIBRARY AIDE",
+   "n": "Library Aide",
    "c": "1377",
-   "h": "?q=LIBRARY%20AIDE"
+   "h": "?job=1377"
   },
   {
    "k": "Job class",
-   "n": "LIBRARY ASSISTANT I",
+   "n": "Library Assistant I",
    "c": "1376",
-   "h": "?q=LIBRARY%20ASSISTANT%20I"
+   "h": "?job=1376"
   },
   {
    "k": "Job class",
-   "n": "LIBRARY ASSISTANT II",
+   "n": "Library Assistant II",
    "c": "1375",
-   "h": "?q=LIBRARY%20ASSISTANT%20II"
+   "h": "?job=1375"
   },
   {
    "k": "Job class",
-   "n": "LIBRARY DESK SUPERVISOR",
+   "n": "Library Desk Supervisor",
    "c": "1371",
-   "h": "?q=LIBRARY%20DESK%20SUPERVISOR"
+   "h": "?job=1371"
   },
   {
    "k": "Job class",
-   "n": "LIBRARY SERVICES MANAGER",
+   "n": "Library Services Manager",
    "c": "0400",
-   "h": "?q=LIBRARY%20SERVICES%20MANAGER"
+   "h": "?job=0400"
   },
   {
    "k": "Job class",
-   "n": "LIBRARY TECH PROGRAM COORD",
+   "n": "Library Tech Program Coord",
    "c": "1364",
-   "h": "?q=LIBRARY%20TECH%20PROGRAM%20COORD"
+   "h": "?job=1364"
   },
   {
    "k": "Job class",
-   "n": "LIBRARY TECHNICAL ASSISTANT I",
+   "n": "Library Technical Assistant I",
    "c": "136A",
-   "h": "?q=LIBRARY%20TECHNICAL%20ASSISTANT%20I"
+   "h": "?job=136A"
   },
   {
    "k": "Job class",
-   "n": "LIBRARY TECHNICAL ASSISTANT II",
+   "n": "Library Technical Assistant II",
    "c": "1363",
-   "h": "?q=LIBRARY%20TECHNICAL%20ASSISTANT%20II"
+   "h": "?job=1363"
   },
   {
    "k": "Job class",
-   "n": "LIC BEHAVIORAL HEALTH PRAC",
+   "n": "Lic Behavioral Health Prac",
    "c": "1087",
-   "h": "?q=LIC%20BEHAVIORAL%20HEALTH%20PRAC"
+   "h": "?job=1087"
   },
   {
    "k": "Job class",
-   "n": "LIC BEHAVIORAL HEALTH PRAC BIL",
+   "n": "Lic Behavioral Health Prac Bil",
    "c": "1091",
-   "h": "?q=LIC%20BEHAVIORAL%20HEALTH%20PRAC%20BIL"
+   "h": "?job=1091"
   },
   {
    "k": "Job class",
-   "n": "LICENSED CRISIS SPECIALIST",
+   "n": "Licensed Crisis Specialist",
    "c": "1486",
-   "h": "?q=LICENSED%20CRISIS%20SPECIALIST"
+   "h": "?job=1486"
   },
   {
    "k": "Job class",
-   "n": "LIFEGUARD",
+   "n": "Lifeguard",
    "c": "1178",
-   "h": "?q=LIFEGUARD"
+   "h": "?job=1178"
   },
   {
    "k": "Job class",
-   "n": "MAINTENANCE ELECTRICIAN",
+   "n": "Maintenance Electrician",
    "c": "1130",
-   "h": "?q=MAINTENANCE%20ELECTRICIAN"
+   "h": "?job=1130"
   },
   {
    "k": "Job class",
-   "n": "MAINTENANCE EQUIPMENT OPERATOR",
+   "n": "Maintenance Equipment Operator",
    "c": "0649",
-   "h": "?q=MAINTENANCE%20EQUIPMENT%20OPERATOR"
+   "h": "?job=0649"
   },
   {
    "k": "Job class",
-   "n": "MARIN CENTER UTILITY LEAD WKR",
+   "n": "Marin Center Utility Lead Wkr",
    "c": "1149",
-   "h": "?q=MARIN%20CENTER%20UTILITY%20LEAD%20WKR"
+   "h": "?job=1149"
   },
   {
    "k": "Job class",
-   "n": "MARIN CENTER UTILITY WORKER",
+   "n": "Marin Center Utility Worker",
    "c": "1132",
-   "h": "?q=MARIN%20CENTER%20UTILITY%20WORKER"
+   "h": "?job=1132"
   },
   {
    "k": "Job class",
-   "n": "MARINET SYSTEMS ADMINISTRATOR",
+   "n": "Marinet Systems Administrator",
    "c": "0398",
-   "h": "?q=MARINET%20SYSTEMS%20ADMINISTRATOR"
+   "h": "?job=0398"
   },
   {
    "k": "Job class",
-   "n": "MASTER STAGE TECHNICIAN",
+   "n": "Master Stage Technician",
    "c": "1196",
-   "h": "?q=MASTER%20STAGE%20TECHNICIAN"
+   "h": "?job=1196"
   },
   {
    "k": "Job class",
-   "n": "MATERIALS & EQUIPMENT SPEC",
+   "n": "Materials & Equipment Spec",
    "c": "1116",
-   "h": "?q=MATERIALS%20%26%20EQUIPMENT%20SPEC"
+   "h": "?job=1116"
   },
   {
    "k": "Job class",
-   "n": "MECHANIC",
+   "n": "Mechanic",
    "c": "1113",
-   "h": "?q=MECHANIC"
+   "h": "?job=1113"
   },
   {
    "k": "Job class",
-   "n": "MEDIA MANAGER",
+   "n": "Media Manager",
    "c": "0295",
-   "h": "?q=MEDIA%20MANAGER"
+   "h": "?job=0295"
   },
   {
    "k": "Job class",
-   "n": "MEDIA SPECIALIST",
+   "n": "Media Specialist",
    "c": "0294",
-   "h": "?q=MEDIA%20SPECIALIST"
+   "h": "?job=0294"
   },
   {
    "k": "Job class",
-   "n": "MEDIA TECHNICIAN",
+   "n": "Media Technician",
    "c": "0293",
-   "h": "?q=MEDIA%20TECHNICIAN"
+   "h": "?job=0293"
   },
   {
    "k": "Job class",
-   "n": "MEDIATION CASE DEVELOPER",
+   "n": "Mediation Case Developer",
    "c": "1270",
-   "h": "?q=MEDIATION%20CASE%20DEVELOPER"
+   "h": "?job=1270"
   },
   {
    "k": "Job class",
-   "n": "MEDIATION CASE DEVELOPER BIL",
+   "n": "Mediation Case Developer Bil",
    "c": "1272",
-   "h": "?q=MEDIATION%20CASE%20DEVELOPER%20BIL"
+   "h": "?job=1272"
   },
   {
    "k": "Job class",
-   "n": "MEDICAL DIRECTOR MENTAL HEALTH",
+   "n": "Medical Director Mental Health",
    "c": "1072",
-   "h": "?q=MEDICAL%20DIRECTOR%20MENTAL%20HEALTH"
+   "h": "?job=1072"
   },
   {
    "k": "Job class",
-   "n": "MENTAL HEALTH NURSE PRAC",
+   "n": "Mental Health Nurse Prac",
    "c": "1451",
-   "h": "?q=MENTAL%20HEALTH%20NURSE%20PRAC"
+   "h": "?job=1451"
   },
   {
    "k": "Job class",
-   "n": "MENTAL HEALTH REGISTERED NURSE",
+   "n": "Mental Health Registered Nurse",
    "c": "1449",
-   "h": "?q=MENTAL%20HEALTH%20REGISTERED%20NURSE"
+   "h": "?job=1449"
   },
   {
    "k": "Job class",
-   "n": "MOBILE LIBRARY ASSISTANT",
+   "n": "Mobile Library Assistant",
    "c": "1373",
-   "h": "?q=MOBILE%20LIBRARY%20ASSISTANT"
+   "h": "?job=1373"
   },
   {
    "k": "Job class",
-   "n": "NETWORK SERVICES ANALYST I",
+   "n": "Network Services Analyst I",
    "c": "092A",
-   "h": "?q=NETWORK%20SERVICES%20ANALYST%20I"
+   "h": "?job=092A"
   },
   {
    "k": "Job class",
-   "n": "NURSE PRACTITIONER",
+   "n": "Nurse Practitioner",
    "c": "1471",
-   "h": "?q=NURSE%20PRACTITIONER"
+   "h": "?job=1471"
   },
   {
    "k": "Job class",
-   "n": "NURSE PRACTITIONER BIL",
+   "n": "Nurse Practitioner Bil",
    "c": "1447",
-   "h": "?q=NURSE%20PRACTITIONER%20BIL"
+   "h": "?job=1447"
   },
   {
    "k": "Job class",
-   "n": "NURSING SERVICES MANAGER",
+   "n": "Nursing Services Manager",
    "c": "1469",
-   "h": "?q=NURSING%20SERVICES%20MANAGER"
+   "h": "?job=1469"
   },
   {
    "k": "Job class",
-   "n": "OCCUPATIONAL THERAPIST",
+   "n": "Occupational Therapist",
    "c": "1019",
-   "h": "?q=OCCUPATIONAL%20THERAPIST"
+   "h": "?job=1019"
   },
   {
    "k": "Job class",
-   "n": "OFFICE ASSISTANT I",
+   "n": "Office Assistant I",
    "c": "134A",
-   "h": "?q=OFFICE%20ASSISTANT%20I"
+   "h": "?job=134A"
   },
   {
    "k": "Job class",
-   "n": "OFFICE ASSISTANT II",
+   "n": "Office Assistant II",
    "c": "1344",
-   "h": "?q=OFFICE%20ASSISTANT%20II"
+   "h": "?job=1344"
   },
   {
    "k": "Job class",
-   "n": "OFFICE ASSISTANT II BILINGUAL",
+   "n": "Office Assistant II Bilingual",
    "c": "1345",
-   "h": "?q=OFFICE%20ASSISTANT%20II%20BILINGUAL"
+   "h": "?job=1345"
   },
   {
    "k": "Job class",
-   "n": "OFFICE ASSISTANT III",
+   "n": "Office Assistant III",
    "c": "1341",
-   "h": "?q=OFFICE%20ASSISTANT%20III"
+   "h": "?job=1341"
   },
   {
    "k": "Job class",
-   "n": "OFFICE ASSISTANT III BILINGUAL",
+   "n": "Office Assistant III Bilingual",
    "c": "1342",
-   "h": "?q=OFFICE%20ASSISTANT%20III%20BILINGUAL"
+   "h": "?job=1342"
   },
   {
    "k": "Job class",
-   "n": "OFFICE ASSISTANT III CONF",
+   "n": "Office Assistant III Conf",
    "c": "1343",
-   "h": "?q=OFFICE%20ASSISTANT%20III%20CONF"
+   "h": "?job=1343"
   },
   {
    "k": "Job class",
-   "n": "OFFICE SERVICES SUPERVISOR",
+   "n": "Office Services Supervisor",
    "c": "1353",
-   "h": "?q=OFFICE%20SERVICES%20SUPERVISOR"
+   "h": "?job=1353"
   },
   {
    "k": "Job class",
-   "n": "OFFICE SPECIALIST",
+   "n": "Office Specialist",
    "c": "1365",
-   "h": "?q=OFFICE%20SPECIALIST"
+   "h": "?job=1365"
   },
   {
    "k": "Job class",
-   "n": "OPEN SPACE INTERPRT NATURALIST",
+   "n": "Open Space Interprt Naturalist",
    "c": "0614",
-   "h": "?q=OPEN%20SPACE%20INTERPRT%20NATURALIST"
+   "h": "?job=0614"
   },
   {
    "k": "Job class",
-   "n": "OPEN SPACE PARK RANGER",
+   "n": "Open Space Park Ranger",
    "c": "0623",
-   "h": "?q=OPEN%20SPACE%20PARK%20RANGER"
+   "h": "?job=0623"
   },
   {
    "k": "Job class",
-   "n": "OPEN SPACE PLANNER",
+   "n": "Open Space Planner",
    "c": "0598",
-   "h": "?q=OPEN%20SPACE%20PLANNER"
+   "h": "?job=0598"
   },
   {
    "k": "Job class",
-   "n": "PARK EQUIPMENT MECHANIC I",
+   "n": "Park Equipment Mechanic I",
    "c": "112A",
-   "h": "?q=PARK%20EQUIPMENT%20MECHANIC%20I"
+   "h": "?job=112A"
   },
   {
    "k": "Job class",
-   "n": "PARK EQUIPMENT MECHANIC II",
+   "n": "Park Equipment Mechanic II",
    "c": "1121",
-   "h": "?q=PARK%20EQUIPMENT%20MECHANIC%20II"
+   "h": "?job=1121"
   },
   {
    "k": "Job class",
-   "n": "PARK RANGER",
+   "n": "Park Ranger",
    "c": "1157",
-   "h": "?q=PARK%20RANGER"
+   "h": "?job=1157"
   },
   {
    "k": "Job class",
-   "n": "PARK/OPEN SPACE SEASONAL ASST",
+   "n": "Park/Open Space Seasonal Asst",
    "c": "1153",
-   "h": "?q=PARK%2FOPEN%20SPACE%20SEASONAL%20ASST"
+   "h": "?job=1153"
   },
   {
    "k": "Job class",
-   "n": "PARK/OPEN SPACE SUPERINTENDENT",
+   "n": "Park/Open Space Superintendent",
    "c": "1141",
-   "h": "?q=PARK%2FOPEN%20SPACE%20SUPERINTENDENT"
+   "h": "?job=1141"
   },
   {
    "k": "Job class",
-   "n": "PARKING ENFORCEMENT OFFICER I",
+   "n": "Parking Enforcement Officer I",
    "c": "072A",
-   "h": "?q=PARKING%20ENFORCEMENT%20OFFICER%20I"
+   "h": "?job=072A"
   },
   {
    "k": "Job class",
-   "n": "PARKING ENFORCEMENT OFFICER II",
+   "n": "Parking Enforcement Officer II",
    "c": "0724",
-   "h": "?q=PARKING%20ENFORCEMENT%20OFFICER%20II"
+   "h": "?job=0724"
   },
   {
    "k": "Job class",
-   "n": "PAYROLL ACCOUNTING TECH TRAIN",
+   "n": "Payroll Accounting Tech Train",
    "c": "036T",
-   "h": "?q=PAYROLL%20ACCOUNTING%20TECH%20TRAIN"
+   "h": "?job=036T"
   },
   {
    "k": "Job class",
-   "n": "PAYROLL ACCOUNTING TECHNICIAN",
+   "n": "Payroll Accounting Technician",
    "c": "0365",
-   "h": "?q=PAYROLL%20ACCOUNTING%20TECHNICIAN"
+   "h": "?job=0365"
   },
   {
    "k": "Job class",
-   "n": "PAYROLL MANAGER",
+   "n": "Payroll Manager",
    "c": "0387",
-   "h": "?q=PAYROLL%20MANAGER"
+   "h": "?job=0387"
   },
   {
    "k": "Job class",
-   "n": "PERMIT OMBUDSPERSON",
+   "n": "Permit Ombudsperson",
    "c": "0815",
-   "h": "?q=PERMIT%20OMBUDSPERSON"
+   "h": "?job=0815"
   },
   {
    "k": "Job class",
-   "n": "PERMIT SERVICES MANAGER",
+   "n": "Permit Services Manager",
    "c": "0819",
-   "h": "?q=PERMIT%20SERVICES%20MANAGER"
+   "h": "?job=0819"
   },
   {
    "k": "Job class",
-   "n": "PERMIT SERVICES SUPERVISOR",
+   "n": "Permit Services Supervisor",
    "c": "0837",
-   "h": "?q=PERMIT%20SERVICES%20SUPERVISOR"
+   "h": "?job=0837"
   },
   {
    "k": "Job class",
-   "n": "PHYSICAL THERAPIST",
+   "n": "Physical Therapist",
    "c": "1020",
-   "h": "?q=PHYSICAL%20THERAPIST"
+   "h": "?job=1020"
   },
   {
    "k": "Job class",
-   "n": "PLANNER",
+   "n": "Planner",
    "c": "0608",
-   "h": "?q=PLANNER"
+   "h": "?job=0608"
   },
   {
    "k": "Job class",
-   "n": "PLANNING MANAGER",
+   "n": "Planning Manager",
    "c": "0687",
-   "h": "?q=PLANNING%20MANAGER"
+   "h": "?job=0687"
   },
   {
    "k": "Job class",
-   "n": "PRINCIPAL ADMIN ANALYST",
+   "n": "Principal Admin Analyst",
    "c": "0305",
-   "h": "?q=PRINCIPAL%20ADMIN%20ANALYST"
+   "h": "?job=0305"
   },
   {
    "k": "Job class",
-   "n": "PRINCIPAL APPRAISER",
+   "n": "Principal Appraiser",
    "c": "0364",
-   "h": "?q=PRINCIPAL%20APPRAISER"
+   "h": "?job=0364"
   },
   {
    "k": "Job class",
-   "n": "PRINCIPAL AUDITOR APPRAISER",
+   "n": "Principal Auditor Appraiser",
    "c": "0351",
-   "h": "?q=PRINCIPAL%20AUDITOR%20APPRAISER"
+   "h": "?job=0351"
   },
   {
    "k": "Job class",
-   "n": "PRINCIPAL CIVIL ENGINEER",
+   "n": "Principal Civil Engineer",
    "c": "0641",
-   "h": "?q=PRINCIPAL%20CIVIL%20ENGINEER"
+   "h": "?job=0641"
   },
   {
    "k": "Job class",
-   "n": "PRINCIPAL EMERGENCY MGMT COORD",
+   "n": "Principal Emergency Mgmt Coord",
    "c": "0759",
-   "h": "?q=PRINCIPAL%20EMERGENCY%20MGMT%20COORD"
+   "h": "?job=0759"
   },
   {
    "k": "Job class",
-   "n": "PRINCIPAL HUMAN RES ANALYST",
+   "n": "Principal Human Res Analyst",
    "c": "0321",
-   "h": "?q=PRINCIPAL%20HUMAN%20RES%20ANALYST"
+   "h": "?job=0321"
   },
   {
    "k": "Job class",
-   "n": "PRINCIPAL LANDSCAPE ARCHITECT",
+   "n": "Principal Landscape Architect",
    "c": "0677",
-   "h": "?q=PRINCIPAL%20LANDSCAPE%20ARCHITECT"
+   "h": "?job=0677"
   },
   {
    "k": "Job class",
-   "n": "PRINCIPAL PLANNER",
+   "n": "Principal Planner",
    "c": "0606",
-   "h": "?q=PRINCIPAL%20PLANNER"
+   "h": "?job=0606"
   },
   {
    "k": "Job class",
-   "n": "PRINCIPAL SYSTEMS ANALYST",
+   "n": "Principal Systems Analyst",
    "c": "0910",
-   "h": "?q=PRINCIPAL%20SYSTEMS%20ANALYST"
+   "h": "?job=0910"
   },
   {
    "k": "Job class",
-   "n": "PRINCIPAL TRANSPORT PLANNER",
+   "n": "Principal Transport Planner",
    "c": "0647",
-   "h": "?q=PRINCIPAL%20TRANSPORT%20PLANNER"
+   "h": "?job=0647"
   },
   {
    "k": "Job class",
-   "n": "PROBATION DIVISION DIR SAFETY",
+   "n": "Probation Division Dir Safety",
    "c": "1206",
-   "h": "?q=PROBATION%20DIVISION%20DIR%20SAFETY"
+   "h": "?job=1206"
   },
   {
    "k": "Job class",
-   "n": "PROBATION SUPERVISOR SAFETY",
+   "n": "Probation Supervisor Safety",
    "c": "1205",
-   "h": "?q=PROBATION%20SUPERVISOR%20SAFETY"
+   "h": "?job=1205"
   },
   {
    "k": "Job class",
-   "n": "PROCUREMENT MANAGER",
+   "n": "Procurement Manager",
    "c": "1100",
-   "h": "?q=PROCUREMENT%20MANAGER"
+   "h": "?job=1100"
   },
   {
    "k": "Job class",
-   "n": "PROGRAM COORDINATOR",
+   "n": "Program Coordinator",
    "c": "0426",
-   "h": "?q=PROGRAM%20COORDINATOR"
+   "h": "?job=0426"
   },
   {
    "k": "Job class",
-   "n": "PROGRAM SPECIALIST CCS",
+   "n": "Program Specialist CCS",
    "c": "0418",
-   "h": "?q=PROGRAM%20SPECIALIST%20CCS"
+   "h": "?job=0418"
   },
   {
    "k": "Job class",
-   "n": "PROGRAM SPECIALIST CCS BIL",
+   "n": "Program Specialist CCS Bil",
    "c": "0420",
-   "h": "?q=PROGRAM%20SPECIALIST%20CCS%20BIL"
+   "h": "?job=0420"
   },
   {
    "k": "Job class",
-   "n": "PROGRAMMER ANALYST I",
+   "n": "Programmer Analyst I",
    "c": "091A",
-   "h": "?q=PROGRAMMER%20ANALYST%20I"
+   "h": "?job=091A"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC DEF INVESTIGATOR I",
+   "n": "Public Def Investigator I",
    "c": "051B",
-   "h": "?q=PUBLIC%20DEF%20INVESTIGATOR%20I"
+   "h": "?job=051B"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC DEF INVESTIGATOR II",
+   "n": "Public Def Investigator II",
    "c": "0513",
-   "h": "?q=PUBLIC%20DEF%20INVESTIGATOR%20II"
+   "h": "?job=0513"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC DEFENDER",
+   "n": "Public Defender",
    "c": "0213",
-   "h": "?q=PUBLIC%20DEFENDER"
+   "h": "?job=0213"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC GUARDIAN/CONSERVATOR",
+   "n": "Public Guardian/Conservator",
    "c": "1219",
-   "h": "?q=PUBLIC%20GUARDIAN%2FCONSERVATOR"
+   "h": "?job=1219"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH DIVISION DIR",
+   "n": "Public Health Division Dir",
    "c": "1070",
-   "h": "?q=PUBLIC%20HEALTH%20DIVISION%20DIR"
+   "h": "?job=1070"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH INVESTIG I BIL",
+   "n": "Public Health Investig I Bil",
    "c": "080D",
-   "h": "?q=PUBLIC%20HEALTH%20INVESTIG%20I%20BIL"
+   "h": "?job=080D"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH INVESTIG II BIL",
+   "n": "Public Health Investig II Bil",
    "c": "0808",
-   "h": "?q=PUBLIC%20HEALTH%20INVESTIG%20II%20BIL"
+   "h": "?job=0808"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH INVESTIGATOR I",
+   "n": "Public Health Investigator I",
    "c": "080C",
-   "h": "?q=PUBLIC%20HEALTH%20INVESTIGATOR%20I"
+   "h": "?job=080C"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH INVESTIGATOR II",
+   "n": "Public Health Investigator II",
    "c": "0809",
-   "h": "?q=PUBLIC%20HEALTH%20INVESTIGATOR%20II"
+   "h": "?job=0809"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH NURSE I",
+   "n": "Public Health Nurse I",
    "c": "100A",
-   "h": "?q=PUBLIC%20HEALTH%20NURSE%20I"
+   "h": "?job=100A"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH NURSE I BIL",
+   "n": "Public Health Nurse I Bil",
    "c": "100B",
-   "h": "?q=PUBLIC%20HEALTH%20NURSE%20I%20BIL"
+   "h": "?job=100B"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH NURSE II",
+   "n": "Public Health Nurse II",
    "c": "1004",
-   "h": "?q=PUBLIC%20HEALTH%20NURSE%20II"
+   "h": "?job=1004"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH NURSE II BIL",
+   "n": "Public Health Nurse II Bil",
    "c": "1005",
-   "h": "?q=PUBLIC%20HEALTH%20NURSE%20II%20BIL"
+   "h": "?job=1005"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH PROGRAM MANAGER",
+   "n": "Public Health Program Manager",
    "c": "1079",
-   "h": "?q=PUBLIC%20HEALTH%20PROGRAM%20MANAGER"
+   "h": "?job=1079"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC HEALTH UNIT SUPERVISOR",
+   "n": "Public Health Unit Supervisor",
    "c": "0285",
-   "h": "?q=PUBLIC%20HEALTH%20UNIT%20SUPERVISOR"
+   "h": "?job=0285"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC WORKS INSPECTOR",
+   "n": "Public Works Inspector",
    "c": "0665",
-   "h": "?q=PUBLIC%20WORKS%20INSPECTOR"
+   "h": "?job=0665"
   },
   {
    "k": "Job class",
-   "n": "PUBLIC WORKS PROGRAM MANAGER",
+   "n": "Public Works Program Manager",
    "c": "1101",
-   "h": "?q=PUBLIC%20WORKS%20PROGRAM%20MANAGER"
+   "h": "?job=1101"
   },
   {
    "k": "Job class",
-   "n": "PURCHASER I",
+   "n": "Purchaser I",
    "c": "035B",
-   "h": "?q=PURCHASER%20I"
+   "h": "?job=035B"
   },
   {
    "k": "Job class",
-   "n": "PURCHASER II",
+   "n": "Purchaser II",
    "c": "0355",
-   "h": "?q=PURCHASER%20II"
+   "h": "?job=0355"
   },
   {
    "k": "Job class",
-   "n": "QUALITY IMPROVEMENT COORD",
+   "n": "Quality Improvement Coord",
    "c": "0281",
-   "h": "?q=QUALITY%20IMPROVEMENT%20COORD"
+   "h": "?job=0281"
   },
   {
    "k": "Job class",
-   "n": "RADIO SERVICES SUPERVISOR",
+   "n": "Radio Services Supervisor",
    "c": "1118",
-   "h": "?q=RADIO%20SERVICES%20SUPERVISOR"
+   "h": "?job=1118"
   },
   {
    "k": "Job class",
-   "n": "REAL ESTATE MANAGER",
+   "n": "Real Estate Manager",
    "c": "0377",
-   "h": "?q=REAL%20ESTATE%20MANAGER"
+   "h": "?job=0377"
   },
   {
    "k": "Job class",
-   "n": "REAL PROPERTY AGENT I",
+   "n": "Real Property Agent I",
    "c": "040A",
-   "h": "?q=REAL%20PROPERTY%20AGENT%20I"
+   "h": "?job=040A"
   },
   {
    "k": "Job class",
-   "n": "REAL PROPERTY AGENT II",
+   "n": "Real Property Agent II",
    "c": "0378",
-   "h": "?q=REAL%20PROPERTY%20AGENT%20II"
+   "h": "?job=0378"
   },
   {
    "k": "Job class",
-   "n": "REAL PROPERTY AGENT III",
+   "n": "Real Property Agent III",
    "c": "0407",
-   "h": "?q=REAL%20PROPERTY%20AGENT%20III"
+   "h": "?job=0407"
   },
   {
    "k": "Job class",
-   "n": "REGISTERED DENTAL ASSISTANT",
+   "n": "Registered Dental Assistant",
    "c": "1276",
-   "h": "?q=REGISTERED%20DENTAL%20ASSISTANT"
+   "h": "?job=1276"
   },
   {
    "k": "Job class",
-   "n": "REGISTRAR OF VOTERS",
+   "n": "Registrar of Voters",
    "c": "0138",
-   "h": "?q=REGISTRAR%20OF%20VOTERS"
+   "h": "?job=0138"
   },
   {
    "k": "Job class",
-   "n": "REPROGRAPHIC TECHNICIAN",
+   "n": "Reprographic Technician",
    "c": "1122",
-   "h": "?q=REPROGRAPHIC%20TECHNICIAN"
+   "h": "?job=1122"
   },
   {
    "k": "Job class",
-   "n": "RESOURCE SPECIALIST GIS",
+   "n": "Resource Specialist GIS",
    "c": "0618",
-   "h": "?q=RESOURCE%20SPECIALIST%20GIS"
+   "h": "?job=0618"
   },
   {
    "k": "Job class",
-   "n": "RETIREMENT ADMINISTRATOR",
+   "n": "Retirement Administrator",
    "c": "0110",
-   "h": "?q=RETIREMENT%20ADMINISTRATOR"
+   "h": "?job=0110"
   },
   {
    "k": "Job class",
-   "n": "RETIREMENT BENEFITS ASSISTANT",
+   "n": "Retirement Benefits Assistant",
    "c": "0410",
-   "h": "?q=RETIREMENT%20BENEFITS%20ASSISTANT"
+   "h": "?job=0410"
   },
   {
    "k": "Job class",
-   "n": "RETIREMENT BENEFITS SPECIALIST",
+   "n": "Retirement Benefits Specialist",
    "c": "0415",
-   "h": "?q=RETIREMENT%20BENEFITS%20SPECIALIST"
+   "h": "?job=0415"
   },
   {
    "k": "Job class",
-   "n": "RETIREMENT BENEFITS SUPERVISOR",
+   "n": "Retirement Benefits Supervisor",
    "c": "0413",
-   "h": "?q=RETIREMENT%20BENEFITS%20SUPERVISOR"
+   "h": "?job=0413"
   },
   {
    "k": "Job class",
-   "n": "RETIREMENT BENEFITS TECHNICIAN",
+   "n": "Retirement Benefits Technician",
    "c": "0411",
-   "h": "?q=RETIREMENT%20BENEFITS%20TECHNICIAN"
+   "h": "?job=0411"
   },
   {
    "k": "Job class",
-   "n": "RETIREMENT MANAGER",
+   "n": "Retirement Manager",
    "c": "0414",
-   "h": "?q=RETIREMENT%20MANAGER"
+   "h": "?job=0414"
   },
   {
    "k": "Job class",
-   "n": "RISK MANAGER",
+   "n": "Risk Manager",
    "c": "0298",
-   "h": "?q=RISK%20MANAGER"
+   "h": "?job=0298"
   },
   {
    "k": "Job class",
-   "n": "ROAD MAINTENANCE SUPERINTENDNT",
+   "n": "Road Maintenance Superintendnt",
    "c": "1102",
-   "h": "?q=ROAD%20MAINTENANCE%20SUPERINTENDNT"
+   "h": "?job=1102"
   },
   {
    "k": "Job class",
-   "n": "ROAD MAINTENANCE SUPERVISOR",
+   "n": "Road Maintenance Supervisor",
    "c": "1104",
-   "h": "?q=ROAD%20MAINTENANCE%20SUPERVISOR"
+   "h": "?job=1104"
   },
   {
    "k": "Job class",
-   "n": "ROAD MAINTENANCE WORKER I",
+   "n": "Road Maintenance Worker I",
    "c": "110A",
-   "h": "?q=ROAD%20MAINTENANCE%20WORKER%20I"
+   "h": "?job=110A"
   },
   {
    "k": "Job class",
-   "n": "ROAD MAINTENANCE WORKER II",
+   "n": "Road Maintenance Worker II",
    "c": "1106",
-   "h": "?q=ROAD%20MAINTENANCE%20WORKER%20II"
+   "h": "?job=1106"
   },
   {
    "k": "Job class",
-   "n": "SAFETY OFFICER",
+   "n": "Safety Officer",
    "c": "0335",
-   "h": "?q=SAFETY%20OFFICER"
+   "h": "?job=0335"
   },
   {
    "k": "Job class",
-   "n": "SEASONAL BIOLOGICAL TECHNICIAN",
+   "n": "Seasonal Biological Technician",
    "c": "1182",
-   "h": "?q=SEASONAL%20BIOLOGICAL%20TECHNICIAN"
+   "h": "?job=1182"
   },
   {
    "k": "Job class",
-   "n": "SEASONAL LANDSCAPE SVC WORKER",
+   "n": "Seasonal Landscape Svc Worker",
    "c": "1145",
-   "h": "?q=SEASONAL%20LANDSCAPE%20SVC%20WORKER"
+   "h": "?job=1145"
   },
   {
    "k": "Job class",
-   "n": "SEASONAL PARAMEDIC",
+   "n": "Seasonal Paramedic",
    "c": "0753",
-   "h": "?q=SEASONAL%20PARAMEDIC"
+   "h": "?job=0753"
   },
   {
    "k": "Job class",
-   "n": "SENIOR ACCOUNTANT",
+   "n": "Senior Accountant",
    "c": "0373",
-   "h": "?q=SENIOR%20ACCOUNTANT"
+   "h": "?job=0373"
   },
   {
    "k": "Job class",
-   "n": "SENIOR ACCOUNTING ASSISTANT",
+   "n": "Senior Accounting Assistant",
    "c": "1408",
-   "h": "?q=SENIOR%20ACCOUNTING%20ASSISTANT"
+   "h": "?job=1408"
   },
   {
    "k": "Job class",
-   "n": "SENIOR AGRICULTURAL PROG ASST",
+   "n": "Senior Agricultural Prog Asst",
    "c": "0824",
-   "h": "?q=SENIOR%20AGRICULTURAL%20PROG%20ASST"
+   "h": "?job=0824"
   },
   {
    "k": "Job class",
-   "n": "SENIOR ASSESS REC CTY CLK TECH",
+   "n": "Senior Assess Rec Cty Clk Tech",
    "c": "0346",
-   "h": "?q=SENIOR%20ASSESS%20REC%20CTY%20CLK%20TECH"
+   "h": "?job=0346"
   },
   {
    "k": "Job class",
-   "n": "SENIOR AUDITOR",
+   "n": "Senior Auditor",
    "c": "0368",
-   "h": "?q=SENIOR%20AUDITOR"
+   "h": "?job=0368"
   },
   {
    "k": "Job class",
-   "n": "SENIOR AUDITOR APPRAISER",
+   "n": "Senior Auditor Appraiser",
    "c": "0353",
-   "h": "?q=SENIOR%20AUDITOR%20APPRAISER"
+   "h": "?job=0353"
   },
   {
    "k": "Job class",
-   "n": "SENIOR BUILDING INSPECTOR",
+   "n": "Senior Building Inspector",
    "c": "0811",
-   "h": "?q=SENIOR%20BUILDING%20INSPECTOR"
+   "h": "?job=0811"
   },
   {
    "k": "Job class",
-   "n": "SENIOR BUILDING PERMT TECH",
+   "n": "Senior Building Permt Tech",
    "c": "0834",
-   "h": "?q=SENIOR%20BUILDING%20PERMT%20TECH"
+   "h": "?job=0834"
   },
   {
    "k": "Job class",
-   "n": "SENIOR CHILD WELFARE WORKER",
+   "n": "Senior Child Welfare Worker",
    "c": "1257",
-   "h": "?q=SENIOR%20CHILD%20WELFARE%20WORKER"
+   "h": "?job=1257"
   },
   {
    "k": "Job class",
-   "n": "SENIOR CIVIL ENGINEER",
+   "n": "Senior Civil Engineer",
    "c": "0629",
-   "h": "?q=SENIOR%20CIVIL%20ENGINEER"
+   "h": "?job=0629"
   },
   {
    "k": "Job class",
-   "n": "SENIOR CODE COMPLIANCE SPEC",
+   "n": "Senior Code Compliance Spec",
    "c": "0682",
-   "h": "?q=SENIOR%20CODE%20COMPLIANCE%20SPEC"
+   "h": "?job=0682"
   },
   {
    "k": "Job class",
-   "n": "SENIOR COLLECTIONS OFFICER",
+   "n": "Senior Collections Officer",
    "c": "0331",
-   "h": "?q=SENIOR%20COLLECTIONS%20OFFICER"
+   "h": "?job=0331"
   },
   {
    "k": "Job class",
-   "n": "SENIOR COMMUNICATIONS TECH",
+   "n": "Senior Communications Tech",
    "c": "0901",
-   "h": "?q=SENIOR%20COMMUNICATIONS%20TECH"
+   "h": "?job=0901"
   },
   {
    "k": "Job class",
-   "n": "SENIOR CUSTODIAN",
+   "n": "Senior Custodian",
    "c": "1137",
-   "h": "?q=SENIOR%20CUSTODIAN"
+   "h": "?job=1137"
   },
   {
    "k": "Job class",
-   "n": "SENIOR DEP PROBATION OFFCR BIL",
+   "n": "Senior Dep Probation Offcr Bil",
    "c": "1297",
-   "h": "?q=SENIOR%20DEP%20PROBATION%20OFFCR%20BIL"
+   "h": "?job=1297"
   },
   {
    "k": "Job class",
-   "n": "SENIOR DEP PROBATION OFFICER",
+   "n": "Senior Dep Probation Officer",
    "c": "1289",
-   "h": "?q=SENIOR%20DEP%20PROBATION%20OFFICER"
+   "h": "?job=1289"
   },
   {
    "k": "Job class",
-   "n": "SENIOR DEPARTMENT ANALYST",
+   "n": "Senior Department Analyst",
    "c": "0391",
-   "h": "?q=SENIOR%20DEPARTMENT%20ANALYST"
+   "h": "?job=0391"
   },
   {
    "k": "Job class",
-   "n": "SENIOR DETENTION REG NURSE",
+   "n": "Senior Detention Reg Nurse",
    "c": "1473",
-   "h": "?q=SENIOR%20DETENTION%20REG%20NURSE"
+   "h": "?job=1473"
   },
   {
    "k": "Job class",
-   "n": "SENIOR EMERGENCY MGMT COORD",
+   "n": "Senior Emergency Mgmt Coord",
    "c": "0761",
-   "h": "?q=SENIOR%20EMERGENCY%20MGMT%20COORD"
+   "h": "?job=0761"
   },
   {
    "k": "Job class",
-   "n": "SENIOR ENVIRON HEALTH SPEC",
+   "n": "Senior Environ Health Spec",
    "c": "0804",
-   "h": "?q=SENIOR%20ENVIRON%20HEALTH%20SPEC"
+   "h": "?job=0804"
   },
   {
    "k": "Job class",
-   "n": "SENIOR EQUIPMENT SERVICES WRKR",
+   "n": "Senior Equipment Services Wrkr",
    "c": "1128",
-   "h": "?q=SENIOR%20EQUIPMENT%20SERVICES%20WRKR"
+   "h": "?job=1128"
   },
   {
    "k": "Job class",
-   "n": "SENIOR FIRE CAPTAIN",
+   "n": "Senior Fire Captain",
    "c": "0728",
-   "h": "?q=SENIOR%20FIRE%20CAPTAIN"
+   "h": "?job=0728"
   },
   {
    "k": "Job class",
-   "n": "SENIOR GIS ANALYST",
+   "n": "Senior GIS Analyst",
    "c": "0948",
-   "h": "?q=SENIOR%20GIS%20ANALYST"
+   "h": "?job=0948"
   },
   {
    "k": "Job class",
-   "n": "SENIOR HUMAN RESOURCES ANALYST",
+   "n": "Senior Human Resources Analyst",
    "c": "0324",
-   "h": "?q=SENIOR%20HUMAN%20RESOURCES%20ANALYST"
+   "h": "?job=0324"
   },
   {
    "k": "Job class",
-   "n": "SENIOR HUMAN RESOURCES TECH",
+   "n": "Senior Human Resources Tech",
    "c": "0385",
-   "h": "?q=SENIOR%20HUMAN%20RESOURCES%20TECH"
+   "h": "?job=0385"
   },
   {
    "k": "Job class",
-   "n": "SENIOR LANDSCAPE ARCH/DESIGN",
+   "n": "Senior Landscape Arch/Design",
    "c": "0678",
-   "h": "?q=SENIOR%20LANDSCAPE%20ARCH%2FDESIGN"
+   "h": "?job=0678"
   },
   {
    "k": "Job class",
-   "n": "SENIOR LIBRARIAN",
+   "n": "Senior Librarian",
    "c": "0402",
-   "h": "?q=SENIOR%20LIBRARIAN"
+   "h": "?job=0402"
   },
   {
    "k": "Job class",
-   "n": "SENIOR LIFEGUARD",
+   "n": "Senior Lifeguard",
    "c": "1176",
-   "h": "?q=SENIOR%20LIFEGUARD"
+   "h": "?job=1176"
   },
   {
    "k": "Job class",
-   "n": "SENIOR MAINTENANCE ELECTRICIAN",
+   "n": "Senior Maintenance Electrician",
    "c": "1127",
-   "h": "?q=SENIOR%20MAINTENANCE%20ELECTRICIAN"
+   "h": "?job=1127"
   },
   {
    "k": "Job class",
-   "n": "SENIOR NUTRITIONIST",
+   "n": "Senior Nutritionist",
    "c": "1027",
-   "h": "?q=SENIOR%20NUTRITIONIST"
+   "h": "?job=1027"
   },
   {
    "k": "Job class",
-   "n": "SENIOR OPEN SPACE PLANNER",
+   "n": "Senior Open Space Planner",
    "c": "0599",
-   "h": "?q=SENIOR%20OPEN%20SPACE%20PLANNER"
+   "h": "?job=0599"
   },
   {
    "k": "Job class",
-   "n": "SENIOR PAYROLL ACCOUNTING TECH",
+   "n": "Senior Payroll Accounting Tech",
    "c": "0367",
-   "h": "?q=SENIOR%20PAYROLL%20ACCOUNTING%20TECH"
+   "h": "?job=0367"
   },
   {
    "k": "Job class",
-   "n": "SENIOR PAYROLL ANALYST",
+   "n": "Senior Payroll Analyst",
    "c": "0383",
-   "h": "?q=SENIOR%20PAYROLL%20ANALYST"
+   "h": "?job=0383"
   },
   {
    "k": "Job class",
-   "n": "SENIOR PLANNER",
+   "n": "Senior Planner",
    "c": "0607",
-   "h": "?q=SENIOR%20PLANNER"
+   "h": "?job=0607"
   },
   {
    "k": "Job class",
-   "n": "SENIOR PROGRAM COORDINATOR",
+   "n": "Senior Program Coordinator",
    "c": "0427",
-   "h": "?q=SENIOR%20PROGRAM%20COORDINATOR"
+   "h": "?job=0427"
   },
   {
    "k": "Job class",
-   "n": "SENIOR PUBLIC HEALTH NURSE",
+   "n": "Senior Public Health Nurse",
    "c": "1002",
-   "h": "?q=SENIOR%20PUBLIC%20HEALTH%20NURSE"
+   "h": "?job=1002"
   },
   {
    "k": "Job class",
-   "n": "SENIOR PUBLIC HEALTH NURSE BIL",
+   "n": "Senior Public Health Nurse Bil",
    "c": "1031",
-   "h": "?q=SENIOR%20PUBLIC%20HEALTH%20NURSE%20BIL"
+   "h": "?job=1031"
   },
   {
    "k": "Job class",
-   "n": "SENIOR REGISTERED DENTAL ASST",
+   "n": "Senior Registered Dental Asst",
    "c": "1277",
-   "h": "?q=SENIOR%20REGISTERED%20DENTAL%20ASST"
+   "h": "?job=1277"
   },
   {
    "k": "Job class",
-   "n": "SENIOR REGISTERED NURSE",
+   "n": "Senior Registered Nurse",
    "c": "1009",
-   "h": "?q=SENIOR%20REGISTERED%20NURSE"
+   "h": "?job=1009"
   },
   {
    "k": "Job class",
-   "n": "SENIOR RETIREMENT BENEFIT TECH",
+   "n": "Senior Retirement Benefit Tech",
    "c": "0412",
-   "h": "?q=SENIOR%20RETIREMENT%20BENEFIT%20TECH"
+   "h": "?job=0412"
   },
   {
    "k": "Job class",
-   "n": "SENIOR ROAD MAINT SUPERVISOR",
+   "n": "Senior Road Maint Supervisor",
    "c": "1103",
-   "h": "?q=SENIOR%20ROAD%20MAINT%20SUPERVISOR"
+   "h": "?job=1103"
   },
   {
    "k": "Job class",
-   "n": "SENIOR ROAD MAINTENANCE WORKER",
+   "n": "Senior Road Maintenance Worker",
    "c": "1105",
-   "h": "?q=SENIOR%20ROAD%20MAINTENANCE%20WORKER"
+   "h": "?job=1105"
   },
   {
    "k": "Job class",
-   "n": "SENIOR SHERIFF SERVICES ASST",
+   "n": "Senior Sheriff Services Asst",
    "c": "0698",
-   "h": "?q=SENIOR%20SHERIFF%20SERVICES%20ASST"
+   "h": "?job=0698"
   },
   {
    "k": "Job class",
-   "n": "SENIOR SOCIAL SERVICE WORKER",
+   "n": "Senior Social Service Worker",
    "c": "1252",
-   "h": "?q=SENIOR%20SOCIAL%20SERVICE%20WORKER"
+   "h": "?job=1252"
   },
   {
    "k": "Job class",
-   "n": "SENIOR SUPPORT SERVICE WKR BIL",
+   "n": "Senior Support Service Wkr Bil",
    "c": "1232",
-   "h": "?q=SENIOR%20SUPPORT%20SERVICE%20WKR%20BIL"
+   "h": "?job=1232"
   },
   {
    "k": "Job class",
-   "n": "SENIOR SUPPORT SERVICE WORKER",
+   "n": "Senior Support Service Worker",
    "c": "1230",
-   "h": "?q=SENIOR%20SUPPORT%20SERVICE%20WORKER"
+   "h": "?job=1230"
   },
   {
    "k": "Job class",
-   "n": "SENIOR SYSTEMS ENGINEER",
+   "n": "Senior Systems Engineer",
    "c": "0963",
-   "h": "?q=SENIOR%20SYSTEMS%20ENGINEER"
+   "h": "?job=0963"
   },
   {
    "k": "Job class",
-   "n": "SENIOR THERAPIST",
+   "n": "Senior Therapist",
    "c": "1017",
-   "h": "?q=SENIOR%20THERAPIST"
+   "h": "?job=1017"
   },
   {
    "k": "Job class",
-   "n": "SENIOR TRANSPORTATION PLANNER",
+   "n": "Senior Transportation Planner",
    "c": "0648",
-   "h": "?q=SENIOR%20TRANSPORTATION%20PLANNER"
+   "h": "?job=0648"
   },
   {
    "k": "Job class",
-   "n": "SENIOR TREASURY ANALYST",
+   "n": "Senior Treasury Analyst",
    "c": "0374",
-   "h": "?q=SENIOR%20TREASURY%20ANALYST"
+   "h": "?job=0374"
   },
   {
    "k": "Job class",
-   "n": "SHERIFF-CORONER",
+   "n": "Sheriff-Coroner",
    "c": "0127",
-   "h": "?q=SHERIFF-CORONER"
+   "h": "?job=0127"
   },
   {
    "k": "Job class",
-   "n": "SHERIFF'S CAPTAIN",
+   "n": "Sheriff's Captain",
    "c": "0701",
-   "h": "?q=SHERIFF'S%20CAPTAIN"
+   "h": "?job=0701"
   },
   {
    "k": "Job class",
-   "n": "SHERIFF'S LIEUTENANT",
+   "n": "Sheriff's Lieutenant",
    "c": "0703",
-   "h": "?q=SHERIFF'S%20LIEUTENANT"
+   "h": "?job=0703"
   },
   {
    "k": "Job class",
-   "n": "SHERIFF'S PROPERTY EVID TECH",
+   "n": "Sheriff's Property Evid Tech",
    "c": "0714",
-   "h": "?q=SHERIFF'S%20PROPERTY%20EVID%20TECH"
+   "h": "?job=0714"
   },
   {
    "k": "Job class",
-   "n": "SHERIFF'S SERGEANT",
+   "n": "Sheriff's Sergeant",
    "c": "0706",
-   "h": "?q=SHERIFF'S%20SERGEANT"
+   "h": "?job=0706"
   },
   {
    "k": "Job class",
-   "n": "SHERIFF'S SERVICE ASSISTANT",
+   "n": "Sheriff's Service Assistant",
    "c": "0700",
-   "h": "?q=SHERIFF'S%20SERVICE%20ASSISTANT"
+   "h": "?job=0700"
   },
   {
    "k": "Job class",
-   "n": "SHERIFF'S SR PROPERTY EVD TECH",
+   "n": "Sheriff's Sr Property Evd Tech",
    "c": "0715",
-   "h": "?q=SHERIFF'S%20SR%20PROPERTY%20EVD%20TECH"
+   "h": "?job=0715"
   },
   {
    "k": "Job class",
-   "n": "SHIPPING & RECEIVING CLERK",
+   "n": "Shipping & Receiving Clerk",
    "c": "1326",
-   "h": "?q=SHIPPING%20%26%20RECEIVING%20CLERK"
+   "h": "?job=1326"
   },
   {
    "k": "Job class",
-   "n": "SIGN FABRICATOR",
+   "n": "Sign Fabricator",
    "c": "1109",
-   "h": "?q=SIGN%20FABRICATOR"
+   "h": "?job=1109"
   },
   {
    "k": "Job class",
-   "n": "SOCIAL SERVICE DIVISION DIR",
+   "n": "Social Service Division Dir",
    "c": "0274",
-   "h": "?q=SOCIAL%20SERVICE%20DIVISION%20DIR"
+   "h": "?job=0274"
   },
   {
    "k": "Job class",
-   "n": "SOCIAL SERVICE PROGRAM MANAGER",
+   "n": "Social Service Program Manager",
    "c": "0352",
-   "h": "?q=SOCIAL%20SERVICE%20PROGRAM%20MANAGER"
+   "h": "?job=0352"
   },
   {
    "k": "Job class",
-   "n": "SOCIAL SERVICE UNIT SUPERVISOR",
+   "n": "Social Service Unit Supervisor",
    "c": "0275",
-   "h": "?q=SOCIAL%20SERVICE%20UNIT%20SUPERVISOR"
+   "h": "?job=0275"
   },
   {
    "k": "Job class",
-   "n": "SOCIAL SERVICE WORKER I",
+   "n": "Social Service Worker I",
    "c": "1241",
-   "h": "?q=SOCIAL%20SERVICE%20WORKER%20I"
+   "h": "?job=1241"
   },
   {
    "k": "Job class",
-   "n": "SOCIAL SERVICE WORKER I BIL",
+   "n": "Social Service Worker I Bil",
    "c": "1233",
-   "h": "?q=SOCIAL%20SERVICE%20WORKER%20I%20BIL"
+   "h": "?job=1233"
   },
   {
    "k": "Job class",
-   "n": "SOCIAL SERVICE WORKER II",
+   "n": "Social Service Worker II",
    "c": "1239",
-   "h": "?q=SOCIAL%20SERVICE%20WORKER%20II"
+   "h": "?job=1239"
   },
   {
    "k": "Job class",
-   "n": "SOCIAL SERVICE WORKER II BIL",
+   "n": "Social Service Worker II Bil",
    "c": "1234",
-   "h": "?q=SOCIAL%20SERVICE%20WORKER%20II%20BIL"
+   "h": "?job=1234"
   },
   {
    "k": "Job class",
-   "n": "SPECIAL APPOINTMENT",
+   "n": "Special Appointment",
    "c": "3001",
-   "h": "?q=SPECIAL%20APPOINTMENT"
+   "h": "?job=3001"
   },
   {
    "k": "Job class",
-   "n": "SPOTLIGHT OPERATOR",
+   "n": "Spotlight Operator",
    "c": "1198",
-   "h": "?q=SPOTLIGHT%20OPERATOR"
+   "h": "?job=1198"
   },
   {
    "k": "Job class",
-   "n": "SPVG AG W&M INSPECTOR",
+   "n": "Spvg Ag W&M Inspector",
    "c": "0829",
-   "h": "?q=SPVG%20AG%20W%26M%20INSPECTOR"
+   "h": "?job=0829"
   },
   {
    "k": "Job class",
-   "n": "SPVG BEHAVIORAL HEALTH NURSE",
+   "n": "Spvg Behavioral Health Nurse",
    "c": "1448",
-   "h": "?q=SPVG%20BEHAVIORAL%20HEALTH%20NURSE"
+   "h": "?job=1448"
   },
   {
    "k": "Job class",
-   "n": "SPVG CHILD SUPPORT OFFICER",
+   "n": "Spvg Child Support Officer",
    "c": "1349",
-   "h": "?q=SPVG%20CHILD%20SUPPORT%20OFFICER"
+   "h": "?job=1349"
   },
   {
    "k": "Job class",
-   "n": "SPVG CODE COMPLIANCE SPEC",
+   "n": "Spvg Code Compliance Spec",
    "c": "0684",
-   "h": "?q=SPVG%20CODE%20COMPLIANCE%20SPEC"
+   "h": "?job=0684"
   },
   {
    "k": "Job class",
-   "n": "SPVG COMM DISPATCHER",
+   "n": "Spvg Comm Dispatcher",
    "c": "0905",
-   "h": "?q=SPVG%20COMM%20DISPATCHER"
+   "h": "?job=0905"
   },
   {
    "k": "Job class",
-   "n": "SPVG COMMUNICATIONS TECHNICIAN",
+   "n": "Spvg Communications Technician",
    "c": "0903",
-   "h": "?q=SPVG%20COMMUNICATIONS%20TECHNICIAN"
+   "h": "?job=0903"
   },
   {
    "k": "Job class",
-   "n": "SPVG DA INVESTIGATOR",
+   "n": "Spvg DA Investigator",
    "c": "0521",
-   "h": "?q=SPVG%20DA%20INVESTIGATOR"
+   "h": "?job=0521"
   },
   {
    "k": "Job class",
-   "n": "SPVG EMPLOYMENT DEV COUNSELOR",
+   "n": "Spvg Employment Dev Counselor",
    "c": "1224",
-   "h": "?q=SPVG%20EMPLOYMENT%20DEV%20COUNSELOR"
+   "h": "?job=1224"
   },
   {
    "k": "Job class",
-   "n": "SPVG ENVIRON HEALTH SPECIALIST",
+   "n": "Spvg Environ Health Specialist",
    "c": "0803",
-   "h": "?q=SPVG%20ENVIRON%20HEALTH%20SPECIALIST"
+   "h": "?job=0803"
   },
   {
    "k": "Job class",
-   "n": "SPVG EQUIPMENT OPERATOR",
+   "n": "Spvg Equipment Operator",
    "c": "0650",
-   "h": "?q=SPVG%20EQUIPMENT%20OPERATOR"
+   "h": "?job=0650"
   },
   {
    "k": "Job class",
-   "n": "SPVG LIBRARY TECHNICAL ASST",
+   "n": "Spvg Library Technical Asst",
    "c": "1374",
-   "h": "?q=SPVG%20LIBRARY%20TECHNICAL%20ASST"
+   "h": "?job=1374"
   },
   {
    "k": "Job class",
-   "n": "SPVG OPEN SPACE PARK RANGER",
+   "n": "Spvg Open Space Park Ranger",
    "c": "0624",
-   "h": "?q=SPVG%20OPEN%20SPACE%20PARK%20RANGER"
+   "h": "?job=0624"
   },
   {
    "k": "Job class",
-   "n": "SPVG PARK RANGER",
+   "n": "Spvg Park Ranger",
    "c": "1156",
-   "h": "?q=SPVG%20PARK%20RANGER"
+   "h": "?job=1156"
   },
   {
    "k": "Job class",
-   "n": "SPVG PEDIATRIC THERAPIST",
+   "n": "Spvg Pediatric Therapist",
    "c": "1018",
-   "h": "?q=SPVG%20PEDIATRIC%20THERAPIST"
+   "h": "?job=1018"
   },
   {
    "k": "Job class",
-   "n": "SPVG PUBLIC HEALTH NURSE",
+   "n": "Spvg Public Health Nurse",
    "c": "1003",
-   "h": "?q=SPVG%20PUBLIC%20HEALTH%20NURSE"
+   "h": "?job=1003"
   },
   {
    "k": "Job class",
-   "n": "SPVG PURCHASER",
+   "n": "Spvg Purchaser",
    "c": "0356",
-   "h": "?q=SPVG%20PURCHASER"
+   "h": "?job=0356"
   },
   {
    "k": "Job class",
-   "n": "SPVG REPROGRAPHIC TECHNICIAN",
+   "n": "Spvg Reprographic Technician",
    "c": "1125",
-   "h": "?q=SPVG%20REPROGRAPHIC%20TECHNICIAN"
+   "h": "?job=1125"
   },
   {
    "k": "Job class",
-   "n": "SPVG TECHNOLOGY SYSTEMS SPEC",
+   "n": "Spvg Technology Systems Spec",
    "c": "0955",
-   "h": "?q=SPVG%20TECHNOLOGY%20SYSTEMS%20SPEC"
+   "h": "?job=0955"
   },
   {
    "k": "Job class",
-   "n": "SR RETIREMENT BEN SPECIALIST",
+   "n": "Sr Retirement Ben Specialist",
    "c": "0416",
-   "h": "?q=SR%20RETIREMENT%20BEN%20SPECIALIST"
+   "h": "?job=0416"
   },
   {
    "k": "Job class",
-   "n": "STAFF PSYCHIATRIST",
+   "n": "Staff Psychiatrist",
    "c": "1081",
-   "h": "?q=STAFF%20PSYCHIATRIST"
+   "h": "?job=1081"
   },
   {
    "k": "Job class",
-   "n": "STAGEHAND",
+   "n": "Stagehand",
    "c": "1197",
-   "h": "?q=STAGEHAND"
+   "h": "?job=1197"
   },
   {
    "k": "Job class",
-   "n": "STATIONARY ENGINEER",
+   "n": "Stationary Engineer",
    "c": "1131",
-   "h": "?q=STATIONARY%20ENGINEER"
+   "h": "?job=1131"
   },
   {
    "k": "Job class",
-   "n": "STORMWATER PROGRAM ADMIN",
+   "n": "Stormwater Program Admin",
    "c": "0818",
-   "h": "?q=STORMWATER%20PROGRAM%20ADMIN"
+   "h": "?job=0818"
   },
   {
    "k": "Job class",
-   "n": "STUDENT INTERN - GRADUATE",
+   "n": "Student Intern - Graduate",
    "c": "3005",
-   "h": "?q=STUDENT%20INTERN%20-%20GRADUATE"
+   "h": "?job=3005"
   },
   {
    "k": "Job class",
-   "n": "STUDENT INTERN - HIGH SCHOOL",
+   "n": "Student Intern - High School",
    "c": "3003",
-   "h": "?q=STUDENT%20INTERN%20-%20HIGH%20SCHOOL"
+   "h": "?job=3003"
   },
   {
    "k": "Job class",
-   "n": "STUDENT INTERN - SPECIAL ASSGN",
+   "n": "Student Intern - Special Assgn",
    "c": "3006",
-   "h": "?q=STUDENT%20INTERN%20-%20SPECIAL%20ASSGN"
+   "h": "?job=3006"
   },
   {
    "k": "Job class",
-   "n": "STUDENT INTERN - UNDERGRADUATE",
+   "n": "Student Intern - Undergraduate",
    "c": "3004",
-   "h": "?q=STUDENT%20INTERN%20-%20UNDERGRADUATE"
+   "h": "?job=3004"
   },
   {
    "k": "Job class",
-   "n": "SUPERVISING FIRE DISPATCHER",
+   "n": "Supervising Fire Dispatcher",
    "c": "0722",
-   "h": "?q=SUPERVISING%20FIRE%20DISPATCHER"
+   "h": "?job=0722"
   },
   {
    "k": "Job class",
-   "n": "SUPPORT SERVICE WORKER I",
+   "n": "Support Service Worker I",
    "c": "1225",
-   "h": "?q=SUPPORT%20SERVICE%20WORKER%20I"
+   "h": "?job=1225"
   },
   {
    "k": "Job class",
-   "n": "SUPPORT SERVICE WORKER I BIL",
+   "n": "Support Service Worker I Bil",
    "c": "1226",
-   "h": "?q=SUPPORT%20SERVICE%20WORKER%20I%20BIL"
+   "h": "?job=1226"
   },
   {
    "k": "Job class",
-   "n": "SUPPORT SERVICE WORKER II",
+   "n": "Support Service Worker II",
    "c": "1227",
-   "h": "?q=SUPPORT%20SERVICE%20WORKER%20II"
+   "h": "?job=1227"
   },
   {
    "k": "Job class",
-   "n": "SUPPORT SERVICE WORKER II BIL",
+   "n": "Support Service Worker II Bil",
    "c": "1229",
-   "h": "?q=SUPPORT%20SERVICE%20WORKER%20II%20BIL"
+   "h": "?job=1229"
   },
   {
    "k": "Job class",
-   "n": "SUSTAINABILITY AND CLIMATE DIR",
+   "n": "Sustainability and Climate Dir",
    "c": "0196",
-   "h": "?q=SUSTAINABILITY%20AND%20CLIMATE%20DIR"
+   "h": "?job=0196"
   },
   {
    "k": "Job class",
-   "n": "SYSTEMS ENGINEER",
+   "n": "Systems Engineer",
    "c": "0961",
-   "h": "?q=SYSTEMS%20ENGINEER"
+   "h": "?job=0961"
   },
   {
    "k": "Job class",
-   "n": "SYSTEMS SUPPORT ANALYST I",
+   "n": "Systems Support Analyst I",
    "c": "093A",
-   "h": "?q=SYSTEMS%20SUPPORT%20ANALYST%20I"
+   "h": "?job=093A"
   },
   {
    "k": "Job class",
-   "n": "SYSTEMS TECHNICIAN",
+   "n": "Systems Technician",
    "c": "0951",
-   "h": "?q=SYSTEMS%20TECHNICIAN"
+   "h": "?job=0951"
   },
   {
    "k": "Job class",
-   "n": "TECHNOLOGY SYSTEMS COORDINATOR",
+   "n": "Technology Systems Coordinator",
    "c": "0956",
-   "h": "?q=TECHNOLOGY%20SYSTEMS%20COORDINATOR"
+   "h": "?job=0956"
   },
   {
    "k": "Job class",
-   "n": "TECHNOLOGY SYSTEMS SPEC I",
+   "n": "Technology Systems Spec I",
    "c": "095A",
-   "h": "?q=TECHNOLOGY%20SYSTEMS%20SPEC%20I"
+   "h": "?job=095A"
   },
   {
    "k": "Job class",
-   "n": "TECHNOLOGY SYSTEMS SPEC II",
+   "n": "Technology Systems Spec II",
    "c": "0953",
-   "h": "?q=TECHNOLOGY%20SYSTEMS%20SPEC%20II"
+   "h": "?job=0953"
   },
   {
    "k": "Job class",
-   "n": "TECHNOLOGY SYSTEMS SPEC III",
+   "n": "Technology Systems Spec III",
    "c": "0954",
-   "h": "?q=TECHNOLOGY%20SYSTEMS%20SPEC%20III"
+   "h": "?job=0954"
   },
   {
    "k": "Job class",
-   "n": "THERAPY AIDE",
+   "n": "Therapy Aide",
    "c": "1023",
-   "h": "?q=THERAPY%20AIDE"
+   "h": "?job=1023"
   },
   {
    "k": "Job class",
-   "n": "TRAFFIC SAFETY MAINT WORKER",
+   "n": "Traffic Safety Maint Worker",
    "c": "1188",
-   "h": "?q=TRAFFIC%20SAFETY%20MAINT%20WORKER"
+   "h": "?job=1188"
   },
   {
    "k": "Job class",
-   "n": "TRAFFIC SFTY MAINT SUPERVISOR",
+   "n": "Traffic Sfty Maint Supervisor",
    "c": "1108",
-   "h": "?q=TRAFFIC%20SFTY%20MAINT%20SUPERVISOR"
+   "h": "?job=1108"
   },
   {
    "k": "Job class",
-   "n": "TRANSIT PLANNING MANAGER",
+   "n": "Transit Planning Manager",
    "c": "0636",
-   "h": "?q=TRANSIT%20PLANNING%20MANAGER"
+   "h": "?job=0636"
   },
   {
    "k": "Job class",
-   "n": "UNDERSHERIFF",
+   "n": "Undersheriff",
    "c": "0128",
-   "h": "?q=UNDERSHERIFF"
+   "h": "?job=0128"
   },
   {
    "k": "Job class",
-   "n": "VEGETATION & FIRE ECOLOGIST",
+   "n": "Vegetation & Fire Ecologist",
    "c": "0617",
-   "h": "?q=VEGETATION%20%26%20FIRE%20ECOLOGIST"
+   "h": "?job=0617"
   },
   {
    "k": "Job class",
-   "n": "VETERANS SERVICE OFFICER",
+   "n": "Veterans Service Officer",
    "c": "1218",
-   "h": "?q=VETERANS%20SERVICE%20OFFICER"
+   "h": "?job=1218"
   },
   {
    "k": "Job class",
-   "n": "VETERANS SERVICES REP",
+   "n": "Veterans Services Rep",
    "c": "1222",
-   "h": "?q=VETERANS%20SERVICES%20REP"
+   "h": "?job=1222"
   },
   {
    "k": "Job class",
-   "n": "VICTIM WITNESS PROG SUPERVISOR",
+   "n": "Victim Witness Prog Supervisor",
    "c": "1215",
-   "h": "?q=VICTIM%20WITNESS%20PROG%20SUPERVISOR"
+   "h": "?job=1215"
   },
   {
    "k": "Job class",
-   "n": "VICTIM/WITNESS ADVOCATE",
+   "n": "Victim/Witness Advocate",
    "c": "1220",
-   "h": "?q=VICTIM%2FWITNESS%20ADVOCATE"
+   "h": "?job=1220"
   },
   {
    "k": "Job class",
-   "n": "VICTIM/WITNESS ADVOCATE BIL",
+   "n": "Victim/Witness Advocate Bil",
    "c": "1221",
-   "h": "?q=VICTIM%2FWITNESS%20ADVOCATE%20BIL"
+   "h": "?job=1221"
   },
   {
    "k": "Job class",
-   "n": "VITAL STATISTICS CLERK",
+   "n": "Vital Statistics Clerk",
    "c": "0333",
-   "h": "?q=VITAL%20STATISTICS%20CLERK"
+   "h": "?job=0333"
   },
   {
    "k": "Job class",
-   "n": "VOLUNTEER PROGRAM COORDINATOR",
+   "n": "Volunteer Program Coordinator",
    "c": "0611",
-   "h": "?q=VOLUNTEER%20PROGRAM%20COORDINATOR"
+   "h": "?job=0611"
   },
   {
    "k": "Job class",
-   "n": "WASTE MANAGEMENT SPECIALIST",
+   "n": "Waste Management Specialist",
    "c": "0601",
-   "h": "?q=WASTE%20MANAGEMENT%20SPECIALIST"
+   "h": "?job=0601"
   },
   {
    "k": "Job class",
-   "n": "WATER & IRRIGATION SPECIALIST",
+   "n": "Water & Irrigation Specialist",
    "c": "1170",
-   "h": "?q=WATER%20%26%20IRRIGATION%20SPECIALIST"
+   "h": "?job=1170"
   },
   {
    "k": "Job class",
-   "n": "WATER RESOURCES MANAGER",
+   "n": "Water Resources Manager",
    "c": "0689",
-   "h": "?q=WATER%20RESOURCES%20MANAGER"
+   "h": "?job=0689"
   },
   {
    "k": "Job class",
-   "n": "WELFARE FRAUD INVESTIGATOR",
+   "n": "Welfare Fraud Investigator",
    "c": "1384",
-   "h": "?q=WELFARE%20FRAUD%20INVESTIGATOR"
+   "h": "?job=1384"
   },
   {
    "k": "Job class",
-   "n": "WIC BREASTFEED PEER COUNSELOR",
+   "n": "WIC Breastfeed Peer Counselor",
    "c": "0997",
-   "h": "?q=WIC%20BREASTFEED%20PEER%20COUNSELOR"
+   "h": "?job=0997"
   },
   {
    "k": "Job class",
-   "n": "WIC LACTATION COUNSELOR",
+   "n": "WIC Lactation Counselor",
    "c": "0996",
-   "h": "?q=WIC%20LACTATION%20COUNSELOR"
+   "h": "?job=0996"
   },
   {
    "k": "Job class",
-   "n": "WILDFIRE DEF SPACE INSPECTOR",
+   "n": "Wildfire Def Space Inspector",
    "c": "0751",
-   "h": "?q=WILDFIRE%20DEF%20SPACE%20INSPECTOR"
+   "h": "?job=0751"
   },
   {
    "k": "Job class",
-   "n": "WORKER'S COMPENSATION ANALYST",
+   "n": "Worker's Compensation Analyst",
    "c": "0337",
-   "h": "?q=WORKER'S%20COMPENSATION%20ANALYST"
+   "h": "?job=0337"
   },
   {
    "k": "Job class",
-   "n": "ZWM EXECUTIVE DIRECTOR",
+   "n": "ZWM Executive Director",
    "c": "0424",
-   "h": "?q=ZWM%20EXECUTIVE%20DIRECTOR"
+   "h": "?job=0424"
   }
  ]
 }
