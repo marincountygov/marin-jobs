@@ -17,5 +17,3 @@
 .job-summary strong { color: var(--app-text); }
 /* The record on a job class's page wraps, so nothing scrolls sideways. */
 .job-record { padding: .75rem 1rem; white-space: pre-wrap; overflow-wrap: anywhere; }
-/* Large text on a narrow screen: the button's words wrap. */
-#job-more { max-width: 100%; white-space: normal; }
