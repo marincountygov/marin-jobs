@@ -49,7 +49,7 @@
       <div id="job-list" class="search-layout">
         <div class="search-side" data-filter-column="filters.json" data-filter-name="job-classes"></div>
         <div class="search-results">
-          <p id="job-results-count" class="search-results-count app-help-text" data-filter-results>Loading job classes and pay rates…</p>
+          <marin-results id="job-results-count" for="#job-results"></marin-results>
           <div id="job-summary" class="job-summary" hidden><span><strong id="job-total">0</strong> job classes</span><span><strong id="job-pay-schedules">0</strong> biweekly schedules</span><span><strong id="job-step-patterns">0</strong> step patterns</span><span><strong id="job-highest">—</strong> highest yearly maximum</span></div>
           <div class="action-toolbar">
             <marin-sort id="job-sort" for="#job-results" choices="az za high low" field="Maximum yearly pay"></marin-sort>

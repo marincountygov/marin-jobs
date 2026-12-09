@@ -1,10 +1,6 @@
 /*
-  Search results list. The panel, search field and filter groups are the shell's.
+  The panel, search field, filter groups and results line are the shell's.
 */
-.search-results-count {
-  margin: 0 0 1rem;
-}
-
 /* The search panel and results layout are supplied by the shared MarinOS styles. */
 .job-summary {
   display: flex;
