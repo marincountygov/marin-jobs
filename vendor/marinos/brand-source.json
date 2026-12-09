@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "marinUiVersion": "2.1.2",
+  "marinUiVersion": "2.2.0",
   "upstream": "https://github.com/marincountygov/marin-ui",
   "provenance": {
     "source": "Explicitly imported local marin-ui checkout",
-    "gitCommit": "ab514e7d787dd7b00199ec0de229b8e7b32fce8b"
+    "gitCommit": "703e59256abd8000b5c3c23c469cee77396298ed"
   },
   "files": {
     "vendor/icons/lucide/LICENSE": {
@@ -359,18 +359,18 @@
     },
     "vendor/marin-ui/app-brand.css": {
       "source": "shared/app-brand.css",
-      "bytes": 59724,
-      "sha256": "161e82bfeab4172f37e59a737ae6dfb131c81148e54a9a9926edb8cc6d3d8123"
+      "bytes": 60598,
+      "sha256": "6b37bbd6be83e5b5995d463029b31d16582e11334895bb74bd336958293b0b5d"
     },
     "vendor/marin-ui/card.js": {
       "source": "shared/card.js",
-      "bytes": 7244,
-      "sha256": "665803856bf3ec173e1a576df7eefb4c83d2f071622afa3cb8a45a921acc4f07"
+      "bytes": 7717,
+      "sha256": "dd12b63e19b395e5a42ec894e1d6581d2bd071f0f24826be44965ec80c8dd84a"
     },
     "vendor/marin-ui/card.schema.json": {
       "source": "schemas/card.schema.json",
-      "bytes": 5184,
-      "sha256": "270f798c4f64a0774772644bbe3ee1fcf9322136c7fb78ce5cddcd09c9dbd00a"
+      "bytes": 5532,
+      "sha256": "1ccc7ab62707a4b4bffb19a865a000f95d07b633d0ba316c823cc56c66d8a917"
     },
     "vendor/marin-ui/filter-panel.schema.json": {
       "source": "schemas/filter-panel.schema.json",
