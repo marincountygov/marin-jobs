@@ -16,6 +16,16 @@ This is a static, zero-build MarinOS app made from marin-app-template. It uses t
 - The shell draws the cards (`marinCard`), and a job class's page (`?job=` and its class code) and the comparison (`marinRecordPage`); `cardOf`, `jobPageOf` and `COMPARE_FIELDS` in `assets/app.js` say what is on each. Their layout is Marin UI's ("The page of a thing" in its `docs/components.md`): change it there, not here. Do not draw the list again on Back, or the card loses focus.
 - Titles show as `row.name` (`displayName` in `assets/job-pay-core.js`). Downloads keep `row.title`, the dataset's own words.
 
+## Outside code
+
+Do not add a library, package, font, GitHub Action, container, outside script or copied code on your own. This goes for people and tools, tests included.
+
+1. Try without it: the browser, Node or Python, the App Shell, Marin UI, or something already on `marin-digital-standards/security/approved-dependencies.json`.
+2. If that does not work, stop. Fill in the request form in `marin-digital-standards/security/dependencies.md` and give it to the platform owner.
+3. Add it only after the list has it, at the exact version listed.
+
+`.github/workflows/shared-checks.yml` checks every pull request against the list. Never change that file, or hide a file from the check, to make it pass.
+
 ## Before finishing
 
 Run `bash scripts/check.sh` and, when Playwright is available, `bash scripts/check.sh --browser`. Do not claim a security or accessibility review that has not happened.
