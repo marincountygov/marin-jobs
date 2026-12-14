@@ -143,7 +143,7 @@ The emitter uses Python's standard library, makes no network requests, and edits
 The supplied internal profile has been adjusted explicitly for the enabled shell features:
 
 ```text
-connect-src 'self' https://marincountygov.github.io/marin-os/catalog.json https://marincountygov.github.io/marin-os/data/lighthouse.json https://marincountygov.github.io/marin-os/data/tech.json https://api.github.com
+connect-src 'self' https://marincountygov.github.io/marin-os/catalog.json https://marincountygov.github.io/marin-data/data/ https://api.github.com
 img-src 'self' data:
 ```
 
@@ -166,7 +166,7 @@ python3 tests/browser_security.py --in-memory
 
 The first deliberately removes CSP from its in-memory document to inject component-test scripts/styles; it is not a security test. The second keeps the exact shipped meta tags and tests real browser CSP decisions against intercepted fixture responses. Its opaque-origin document cannot verify same-origin assets or Referer header delivery. Neither fixture substitutes for `bash scripts/check.sh --browser` and a real browser review of the deployed app. No test requires live GitHub/catalog access.
 
-When an app is served from `localhost`, the shell reads the Accessibility score and Tech data from a local MarinOS server at `http://localhost:8935` instead of the deployed MarinOS. The app's CSP blocks that origin on purpose, so the console shows a blocked request and the sections say they couldn't load. This is expected during local development; the browser tests ignore it. Use the deployed app to check those sections.
+When an app is served from `localhost`, the shell reads the Accessibility score and Tech data from marin-data's local server at `http://localhost:8050/data/` instead of the published data address. The app's CSP blocks that origin on purpose, so the console shows a blocked request and the sections say they couldn't load. This is expected during local development; the browser tests ignore it. Use the deployed app to check those sections.
 
 Reference behavior: [CSP meta delivery](https://www.w3.org/TR/CSP3/#meta-element) and [referrer-policy meta delivery](https://www.w3.org/TR/referrer-policy/#referrer-policy-delivery-meta).
 
