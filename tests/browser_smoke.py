@@ -94,10 +94,10 @@ def configure(context, base_url: str) -> tuple[list[str], list[str]]:
     context.route("**/*", intercept)
 
     # When served from localhost, the shell reads the Accessibility score and Tech data from a
-    # local MarinOS dev server (http://localhost:8935) instead of the deployed marin-os. The
+    # local copy of the data address (http://localhost:8050, marin-data's server) instead of the published one. The
     # app's CSP correctly blocks that origin, and the shell shows its "couldn't load" message.
     # That is expected here, so these console messages are not app errors.
-    local_dev_data = ("localhost:8935", "loadScore", "loadTech")
+    local_dev_data = ("localhost:8050", "loadScore", "loadTech")
 
     def observe(page) -> None:
         page.on("pageerror", lambda error: problems.append(str(error)))
