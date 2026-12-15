@@ -61,7 +61,6 @@
         "'self'",
         "https://marincountygov.github.io/marin-os/catalog.json",
         "https://marincountygov.github.io/marin-data/data/",
-        "https://api.github.com",
         "https://data.marincounty.gov"
       ],
       "object-src": [
@@ -90,7 +89,6 @@
     "externalDataSources": [
       "https://marincountygov.github.io/marin-os/catalog.json",
       "https://marincountygov.github.io/marin-data/data/",
-      "https://api.github.com",
       "https://data.marincounty.gov"
     ]
   },

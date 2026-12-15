@@ -143,11 +143,11 @@ The emitter uses Python's standard library, makes no network requests, and edits
 The supplied internal profile has been adjusted explicitly for the enabled shell features:
 
 ```text
-connect-src 'self' https://marincountygov.github.io/marin-os/catalog.json https://marincountygov.github.io/marin-data/data/ https://api.github.com
+connect-src 'self' https://marincountygov.github.io/marin-os/catalog.json https://marincountygov.github.io/marin-data/data/
 img-src 'self' data:
 ```
 
-The three MarinOS URLs are path-scoped rather than allowing every resource on that external origin: the catalog feeds the banner menu, `lighthouse.json` feeds the Accessibility section's score, and `tech.json` feeds the Tech section. Without the last two, those sections show "couldn't load" on the deployed app. The GitHub API origin supports the configurable repository used by Updates. Same-origin requests cover the app's `security.json`. `data:` is allowed for images only, supporting the current SVG favicon and Pico's embedded control icons. The external feeds are also recorded in `data.externalDataSources`. These are request destinations, not permission for external JavaScript.
+The two MarinOS addresses are path-scoped rather than allowing every resource on that external origin: the catalog feeds the banner menu, and the data address (its trailing `/` covers every file under it) feeds the Accessibility section's score, the Tech section and Updates, which reads `updates/<repo>.json`, saved every day by marin-data. Without it, those sections show "couldn't load" on the deployed app. No visitor's browser calls GitHub. Same-origin requests cover the app's `security.json`. `data:` is allowed for images only, supporting the current SVG favicon and Pico's embedded control icons. The external feeds are also recorded in `data.externalDataSources`. These are request destinations, not permission for external JavaScript.
 
 `default-src`, `script-src`, `style-src`, and `font-src` remain `'self'`. The starter adds neither `'unsafe-inline'`, `'unsafe-eval'`, nor wildcard origins. Objects remain blocked, while base URLs and form targets remain same-origin. Narrow the allowed destinations when removing shell features; review and declare additional destinations when adding app features. Do not fix a blocked resource by broadly allowing all origins or inline scripts.
 
