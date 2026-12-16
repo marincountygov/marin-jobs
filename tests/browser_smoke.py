@@ -17,15 +17,16 @@ from urllib.parse import urlsplit
 from html_fixture import remove_from_html
 
 ROOT = Path(__file__).resolve().parents[1]
+SITES = {site["id"]: site["url"] for site in json.loads((ROOT / "vendor/marinos/sites.json").read_text(encoding="utf-8"))}  # the catalog copy the shell ships
 PREFIX = "/template-test/"
 MANIFEST = json.loads((ROOT / "vendor/marinos/manifest.json").read_text(encoding="utf-8"))
 SECURITY = json.loads((ROOT / "security.json").read_text(encoding="utf-8"))
-CATALOG = [{"name": "Smoke Test App", "url": "https://marincountygov.github.io/smoke-test/"}]
+CATALOG = [{"name": "Smoke Test App", "url": SITES["marin-os"].rsplit("/", 2)[0] + "/smoke-test/"}]
 # The page is served under this name, not 127.0.0.1, so the shell reads the published data address, which the app's
 # content policy allows (on localhost it reads marin-data's local server, which that policy blocks). Chromium sends any
 # *.localhost name to this machine and treats it as secure, like the live https site.
 TEST_HOST = "app.localhost"
-DATA_URL = "https://marincountygov.github.io/marin-data/data/"
+DATA_URL = SITES["marin-data"] + "data/"
 # The daily updates file at the data address (updates/<repo>.json, saved by marin-data). The score and Tech files are
 # empty, so those sections say there is nothing yet.
 PULLS = {'repo': 'marin-test-fixture',

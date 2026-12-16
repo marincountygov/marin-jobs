@@ -80,8 +80,10 @@ def platform_shell(text: str) -> str:
         elif current is not None:
             current.append(line)
     require(len(blocks) == 1, "marin.yml must have one plain platform mapping")
-    require(len(blocks[0]) == 1, "platform must contain only the pinned shell entry")
-    match = re.fullmatch(r"  shell:\s+([\"']?)(\d+\.\d+\.\d+)\1\s*(?:#.*)?", blocks[0][0])
+    # platform.catalog-built (App Shell 3.15.0) lists files a script builds from the MarinOS catalog copy.
+    entries = [line for line in blocks[0] if not line.startswith("  catalog-built:")]
+    require(len(entries) == 1, "platform must contain the pinned shell entry and, at most, catalog-built")
+    match = re.fullmatch(r"  shell:\s+([\"']?)(\d+\.\d+\.\d+)\1\s*(?:#.*)?", entries[0])
     require(match is not None, "Use platform: followed by a two-space shell: x.y.z entry")
     return match.group(2)  # type: ignore[union-attr]
 
