@@ -1,0 +1,16 @@
+{
+  "id": "marin-jobs",
+  "name": "Marin Jobs",
+  "type": "app",
+  "url": "https://marincountygov.github.io/marin-jobs/",
+  "description": "Search County job classes and pay rates",
+  "audience": "staff",
+  "status": "alpha",
+  "owner": "County of Marin",
+  "featured": 6,
+  "searchIndex": "https://marincountygov.github.io/marin-jobs/search-index.json",
+  "icon": {
+    "viewBox": "0 0 24 24",
+    "markup": "<path d=\"M3 7h18M6 7v13h12V7M9 7V4h6v3M9 12h6M9 16h4\"/>"
+  }
+}
